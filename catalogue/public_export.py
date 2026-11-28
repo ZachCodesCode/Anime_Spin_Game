@@ -51,8 +51,15 @@ def materialize(db,target,policy,sha):
    if not name:excluded_sources['invalid_source_name']+=1;continue
    # Do not republish a canonical name or anime credits obtained from Tenrai.
    appearances=[]
-   raw_apps=((row.get('profile') or {}).get('appearances') or []) if provider=='ACDB' else ((row.get('identity') or {}).get('appearances',[]) if (row.get('identity') or {}).get('sourceProvider')=='Wikidata' else [])
+   raw_apps=((row.get('profile') or {}).get('appearances') or []) if provider=='ACDB' else ((row.get('profile') or {})['appearances'] if isinstance((row.get('profile') or {}).get('appearances'),list) else ((row.get('identity') or {}).get('appearances',[]) if (row.get('identity') or {}).get('sourceProvider')=='Wikidata' else []))
    for a in raw_apps:
+    if provider=='Wikidata' and isinstance((row.get('profile') or {}).get('appearances'),list):
+     qid=pid.removeprefix('wikidata-character-')
+     if type(a.get('workRevision')) is not int or a.get('workRevision',0)<1:continue
+     if a.get('property')=='P674':
+      work=a.get('wikidataId','')
+      if not re.fullmatch(r'Q[1-9]\d*',work) or a.get('direction')!='work_to_character' or a.get('sourceEntityId')!=work or a.get('entityRevision')!=a['workRevision'] or a.get('characterEntityId')!=qid or a.get('characterRevision')!=row.get('sourceRevision') or not re.fullmatch(re.escape(work)+r'\$[A-Za-z0-9-]+',str(a.get('statementId','')),re.IGNORECASE):continue
+     elif a.get('sourceEntityId')!=qid or a.get('entityRevision')!=row.get('sourceRevision') or not re.fullmatch(re.escape(qid)+r'\$[A-Za-z0-9-]+',str(a.get('statementId','')),re.IGNORECASE):continue
     native=str(a.get('externalTitleId','')) if provider=='ACDB' else a.get('wikidataId','')
     if a.get('media')!='anime' or not clean(a.get('title')) or not (native.isdecimal() if provider=='ACDB' else re.fullmatch(r'Q\d+',native)):continue
     appearances.append({'id':('acdb-title-' if provider=='ACDB' else 'wikidata-title-')+native,'name':a['title'].strip(),'sourceProvider':provider,'sourceId':native,'media':'anime'})
