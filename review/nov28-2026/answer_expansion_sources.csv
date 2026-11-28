@@ -1,0 +1,306 @@
+question_id,answer,aliases,rarity,source_url,basis
+timed-v4-wide-ascent-18-ice,Kusuo Saiki,[],55,https://www.wikidata.org/w/index.php?title=Q89122679&oldid=2559507252,ability.element=ice; anime: The Disastrous Life of Saiki K. 2
+timed-v4-wide-ascent-18-ice,Slushy,[],55,https://www.wikidata.org/w/index.php?title=Q125889186&oldid=2530963680,ability.element=ice; anime: Stitch!
+timed-v4-wide-ascent-18-ice,Cirno,[],55,https://www.wikidata.org/w/index.php?title=Q16549259&oldid=2541290907,ability.element=ice; anime: Gensou Mangekyou: The Memories of Phantasm
+timed-v4-wide-ascent-18-ice,Tsurara Shirayuki,[],55,https://www.wikidata.org/w/index.php?title=Q6153574&oldid=2540157905,ability.element=ice; anime: Rosario + Vampire
+timed-v4-wide-ascent-18-ice,Hanabusa Aidou,[],55,https://www.wikidata.org/wiki/Q7487034,ability.named_power=cryokinesis; anime: Vampire Knight Guilty
+timed-v4-wide-ascent-18-ice,The Freeze,[],55,https://www.wikidata.org/wiki/Q47101279,ability.named_power=cryokinesis; anime: Cardcaptor Sakura
+timed-v4-wide-ascent-18-royalty,Zanoba Shirone,[],55,https://www.wikidata.org/wiki/Q109888274,occupation.named_role=royalty; anime: Mushoku Tensei: Jobless Reincarnation Season 2
+timed-v4-wide-ascent-18-illusions,Camie Utsushimi,[],55,https://www.wikidata.org/wiki/Q142103300,ability.named_power=Illusion; anime: My Hero Academia
+timed-v4-wide-ascent-18-illusions,Sousuke Aizen,[],55,https://www.wikidata.org/wiki/Q554163,ability.named_power=hypnosis; anime: Bleach
+timed-v4-descent-9-hats,Koharu Utatane,[],55,https://www.wikidata.org/wiki/acdb-character-10823,appearance.accessory=hat; anime: Naruto Shippuden
+timed-v4-descent-9-hats,Weather Report,[],55,https://www.wikidata.org/wiki/Q131274311,appearance.accessory=hat; anime: JoJo's Bizarre Adventure: Stone Ocean
+timed-v4-descent-9-hats,Yayoi Akikawa,[],55,https://www.wikidata.org/wiki/Q107208764,appearance.accessory=hat; anime: Uma Musume Pretty Derby 1st Anniversary Special Animation
+timed-v4-descent-9-hats,Kirin,[],55,https://www.wikidata.org/wiki/Q130876507,appearance.accessory=hat; anime: Fairy Tail: 100 Years Quest
+timed-v4-descent-9-hats,Elaina,[],55,https://www.wikidata.org/wiki/Q115429122,appearance.clothing=witch hat; anime: Wandering Witch: The Journey of Elaina
+timed-v4-descent-9-hats,Schierke,[],55,https://www.wikidata.org/wiki/Q125635098,appearance.clothing=witch hat; anime: Berserk (2016)
+timed-v4-descent-9-hats,Yukari Sendo,[],55,https://www.wikidata.org/wiki/Q4023196,appearance.clothing=witch hat; anime: Rosario + Vampire Capu 2
+timed-v4-descent-9-hats,Marisa Kirisame,[],55,https://www.wikidata.org/wiki/Q3293703,appearance.clothing=witch hat; anime: Gensou Mangekyou: The Memories of Phantasm
+timed-v4-descent-9-hats,Professor Hershel Layton,[],55,https://www.wikidata.org/wiki/Q3922591,appearance.clothing=top hat; anime: Layton's Mystery Detective Agency: Kat's Mystery-Solving Files
+timed-v4-descent-9-hats,Outlook III,[],55,https://www.wikidata.org/wiki/Q110276450,appearance.clothing=top hat; anime: One Piece
+timed-v4-descent-9-martial-arts,Akane Tendou,[],55,https://www.wikidata.org/wiki/Q2755010,occupation.named_role=martial artist; anime: Ranma 1/2 Season 2
+timed-v4-descent-9-martial-arts,Mr. Satan,[],55,https://www.wikidata.org/wiki/Q2294767,occupation.named_role=martial artist; anime: Dragon Ball Super
+timed-v4-descent-9-martial-arts,Ling Yao,[],55,https://www.wikidata.org/wiki/Q3241247,occupation.named_role=martial artist; anime: Fullmetal Alchemist: Brotherhood
+timed-v4-descent-9-martial-arts,May Chang,[],55,https://www.wikidata.org/wiki/Q3302874,occupation.named_role=martial artist; anime: Fullmetal Alchemist: Brotherhood
+timed-v4-descent-9-martial-arts,Shuuji Kurosu,[],55,https://www.wikidata.org/wiki/Q11103385,occupation.named_role=martial artist; anime: Mobile Fighter G Gundam
+timed-v4-descent-9-martial-arts,Sai Saici,[],55,https://www.wikidata.org/wiki/Q11304276,occupation.named_role=martial artist; anime: Mobile Fighter G Gundam
+timed-v4-descent-9-martial-arts,Domon Kasshu,[],55,https://www.wikidata.org/wiki/Q8191666,occupation.named_role=martial artist; anime: Mobile Fighter G Gundam
+timed-v4-descent-9-martial-arts,Ox-King,[],55,https://www.wikidata.org/wiki/Q3769818,occupation.named_role=martial artist; anime: Dragon Ball
+timed-v4-descent-9-martial-arts,General Blue,[],55,https://www.wikidata.org/wiki/Q28794204,occupation.named_role=martial artist; anime: Dragon Ball
+timed-v4-descent-9-martial-arts,Aoshi Shinomori,[],55,https://www.wikidata.org/wiki/Q935364,occupation.named_role=martial artist; anime: Rurouni Kenshin
+timed-v4-descent-9-martial-arts,Kaoru Kamiya,[],55,https://www.wikidata.org/wiki/Q1090273,occupation.named_role=martial artist; anime: Rurouni Kenshin
+timed-v4-descent-9-martial-arts,Sanosuke Sagara,[],55,https://www.wikidata.org/wiki/Q696766,occupation.named_role=martial artist; anime: Rurouni Kenshin
+timed-v4-descent-9-martial-arts,Hannya,[],55,https://www.wikidata.org/wiki/Q3126882,occupation.named_role=martial artist; anime: Rurouni Kenshin
+timed-v4-descent-9-martial-arts,Misao Makimachi,[],55,https://www.wikidata.org/wiki/Q338368,occupation.named_role=martial artist; anime: Rurouni Kenshin
+timed-v4-descent-9-martial-arts,Catwoman,[],55,https://www.wikidata.org/wiki/Q158952,occupation.named_role=martial artist; anime: Batman Ninja
+timed-v4-descent-9-medical-professionals,Shouko Ieiri,[],55,https://www.wikidata.org/wiki/Q105152950,occupation.role=doctor; anime: Jujutsu Kaisen 2nd Season
+timed-v4-descent-9-medical-professionals,Vanitas,[],55,https://www.wikidata.org/wiki/Q113467977,occupation.role=doctor; anime: The Case Study of Vanitas
+timed-v4-descent-9-medical-professionals,Gorou Amemiya,[],55,https://www.wikidata.org/wiki/Q138799019,occupation.role=doctor; anime: Oshi no Ko
+timed-v4-descent-9-medical-professionals,Johann Faust VIII,[],55,https://www.wikidata.org/wiki/Q3067453,occupation.role=doctor; anime: Shaman King
+timed-v4-descent-9-medical-professionals,Mari Kurokawa,[],55,https://www.wikidata.org/wiki/Q138789613,occupation.role=doctor; anime: Gate
+timed-v4-descent-9-medical-professionals,Robert Stewart,[],55,https://www.wikidata.org/wiki/Q16027672,occupation.role=doctor; anime: F-Zero GP Legend
+timed-v4-descent-9-medical-professionals,Hana Inuzuka,[],55,https://www.wikidata.org/wiki/Q142188047,occupation.role=doctor; anime: Naruto
+timed-v4-descent-9-medical-professionals,Megumi Takani,[],55,https://www.wikidata.org/wiki/Q2736119,occupation.role=doctor; anime: Rurouni Kenshin
+timed-v4-descent-9-medical-professionals,Hou,[],55,https://www.wikidata.org/wiki/Q107982618,occupation.role=doctor; anime: One Piece
+timed-v4-descent-9-medical-professionals,Hongou,[],55,https://www.wikidata.org/wiki/Q123995745,occupation.role=doctor; anime: One Piece
+timed-v4-descent-9-medical-professionals,Tomoaki Araide,[],55,https://www.wikidata.org/wiki/Q55979952,occupation.role=doctor; anime: Detective Conan
+timed-v4-descent-9-medical-professionals,Cee,[],55,https://www.wikidata.org/wiki/Q142188326,occupation.role=doctor; anime: Naruto: Shippūden
+timed-v4-descent-9-superhuman-strength,Kaname Kuran,[],55,https://www.wikidata.org/w/index.php?title=Q1962134&oldid=2533055991,ability.effect=superhuman_strength; anime: Vampire Knight Guilty
+timed-v4-descent-9-superhuman-strength,Alucard,[],55,https://www.wikidata.org/w/index.php?title=Q282514&oldid=2536081991,ability.effect=superhuman_strength; anime: Hellsing
+timed-v4-descent-9-superhuman-strength,Seras Victoria,[],55,https://www.wikidata.org/w/index.php?title=Q3479120&oldid=2570014649,ability.effect=superhuman_strength; anime: Hellsing
+timed-v4-descent-9-superhuman-strength,Alexander Anderson,[],55,https://www.wikidata.org/w/index.php?title=Q3482136&oldid=2569711868,ability.effect=superhuman_strength; anime: Hellsing
+timed-v4-descent-9-superhuman-strength,Eric Brooks,[],55,https://www.wikidata.org/w/index.php?title=Q881024&oldid=2571625660,ability.effect=superhuman_strength; anime: Marvel Disk Wars: The Avengers
+timed-v4-descent-9-superhuman-strength,Maru,[],55,https://www.wikidata.org/w/index.php?title=Q121863275&oldid=2536682494,ability.effect=superhuman_strength; anime: Heavenly Delusion
+timed-v4-descent-9-superhuman-strength,Hank McCoy,[],55,https://www.wikidata.org/w/index.php?title=Q302186&oldid=2571625333,ability.effect=superhuman_strength; anime: Marvel Anime: X-Men
+timed-v4-descent-9-superhuman-strength,Ignia,[],55,https://www.wikidata.org/w/index.php?title=Q130374082&oldid=2531114160,ability.effect=superhuman_strength; anime: Fairy Tail 100 Years Quest
+timed-v4-descent-9-superhuman-strength,Mizore Shirayuki,[],55,https://www.wikidata.org/w/index.php?title=Q9300456&oldid=2540150664,ability.effect=superhuman_strength; anime: Rosario + Vampire Capu 2
+timed-v4-descent-9-superhuman-strength,Moka Akashiya,[],55,https://www.wikidata.org/w/index.php?title=Q3860183&oldid=2540153825,ability.effect=superhuman_strength; anime: Rosario + Vampire Capu 2
+timed-v4-descent-9-superhuman-strength,Saya Kisaragi,[],55,https://www.wikidata.org/w/index.php?title=Q110969267&oldid=2531054878,ability.effect=superhuman_strength; anime: Blood-C
+timed-v4-descent-9-superhuman-strength,Morgiana,[],55,https://www.wikidata.org/w/index.php?title=Q137164538&oldid=2570664651,ability.effect=superhuman_strength; anime: Magi: The Kingdom of Magic
+timed-v4-descent-9-superhuman-strength,Miia,[],55,https://www.wikidata.org/w/index.php?title=Q59341835&oldid=2540153850,ability.effect=superhuman_strength; anime: Monster Musume
+timed-v4-descent-9-superhuman-strength,Akira Fudo,[],55,https://www.wikidata.org/w/index.php?title=Q3607341&oldid=2570018797,ability.effect=superhuman_strength; anime: Devilman
+timed-v4-descent-9-superhuman-strength,Tanjirou Kamado,[],55,https://www.wikidata.org/w/index.php?title=Q85805158&oldid=2562940362,ability.effect=superhuman_strength; anime: Kimetsu no Yaiba Mugen Train Arc
+timed-v4-descent-9-superhuman-strength,Marugori,[],55,https://www.wikidata.org/w/index.php?title=Q63437486&oldid=2532737080,ability.effect=superhuman_strength; anime: One Punch Man
+timed-v4-descent-9-superhuman-strength,Sonic the Hedgehog,[],55,https://www.wikidata.org/w/index.php?title=Q123862770&oldid=2572941352,ability.effect=superhuman_strength; anime: Sonic X
+timed-v4-descent-9-superhuman-strength,Wolverine,[],55,https://www.wikidata.org/w/index.php?title=Q186422&oldid=2573195105,ability.effect=superhuman_strength; anime: Marvel Anime
+timed-v4-descent-9-superhuman-strength,Omega Red,[],55,https://www.wikidata.org/w/index.php?title=Q2420335&oldid=2570083662,ability.effect=superhuman_strength; anime: Marvel Anime
+timed-v4-descent-9-superhuman-strength,Tsurara Shirayuki,[],55,https://www.wikidata.org/w/index.php?title=Q6153574&oldid=2540157905,ability.effect=superhuman_strength; anime: Rosario + Vampire
+timed-v4-descent-9-superhuman-strength,Mercphobia,[],55,https://www.wikidata.org/wiki/Q130381294,ability.named_power=superhuman strength; anime: Fairy Tail 100 Years Quest
+timed-v4-descent-9-superhuman-strength,Oden Kozuki,[],55,https://www.wikidata.org/wiki/Q105462372,ability.named_power=superhuman strength; anime: One Piece
+timed-v4-descent-9-superhuman-strength,Stitch,[],55,https://www.wikidata.org/wiki/Q602854,ability.named_power=superhuman strength; anime: Stitch!
+timed-v4-descent-9-robots-androids,CZ2128 Delta,[],55,https://www.wikidata.org/wiki/Q127735125,identity.species=robot; anime: Overlord IV
+timed-v4-descent-9-robots-androids,Emet,[],55,https://www.wikidata.org/wiki/Q128315163,identity.species=robot; anime: One Piece
+timed-v4-descent-9-robots-androids,Emerl,[],55,https://www.wikidata.org/wiki/Q3724138,identity.species=robot; anime: Sonic X
+timed-v4-descent-9-robots-androids,Aiko,[],55,https://www.wikidata.org/wiki/Q131828129,identity.classification=fictional android; anime: Renkin 3-kyuu Magical ? Pokaan
+timed-v4-descent-9-robots-androids,Melfina,[],55,https://www.wikidata.org/wiki/Q96067515,identity.classification=fictional android; anime: Outlaw Star
+timed-v4-descent-9-robots-androids,Super 17,[],55,https://www.wikidata.org/wiki/Q123566755,identity.classification=fictional android; anime: Dragon Ball GT
+timed-v4-descent-9-robots-androids,Ex-Machina,[],55,https://www.wikidata.org/wiki/Q141973904,identity.classification=fictional android; anime: No Game No Life
+timed-v4-descent-9-robots-androids,Proto,[],55,https://www.wikidata.org/wiki/Q29478092,identity.classification=fictional android; anime: Ghost in the Shell: Stand Alone Complex
+timed-v4-wide-ascent-18-music,The Anthem of the Heart,['Kokoro ga Sakebitagatterun da.'],55,https://anilist.co/anime/20968/,AniList Music genre
+timed-v4-wide-ascent-18-music,Umamusume: Pretty Derby,[],55,https://anilist.co/anime/98514/,AniList Music genre
+timed-v4-wide-ascent-18-music,One Piece Film: Red,[],55,https://anilist.co/anime/141902/,AniList Music genre
+timed-v4-wide-ascent-18-music,Cosmic Princess Kaguya!,['Chou Kaguya-hime!'],55,https://anilist.co/anime/201903/,AniList Music genre
+timed-v4-wide-ascent-18-music,Aggretsuko,['Aggressive Retsuko'],55,https://anilist.co/anime/101571/,AniList Music genre
+timed-v4-wide-ascent-18-music,K-ON!: Live House!,[],55,https://anilist.co/anime/6862/,AniList Music genre
+timed-v4-wide-ascent-18-music,Tamon's B-Side,['Tamon-kun Ima Docchi!?'],55,https://anilist.co/anime/178005/,AniList Music genre
+timed-v4-wide-ascent-18-music,Sound of the Sky,['So Ra No Wo To'],55,https://anilist.co/anime/6802/,AniList Music genre
+timed-v4-wide-ascent-18-music,Back Street Girls -GOKUDOLS-,[],55,https://anilist.co/anime/100665/,AniList Music genre
+timed-v4-wide-ascent-18-music,K-ON! Season 2: Plan!,['K-ON!!: Keikaku!'],55,https://anilist.co/anime/9734/,AniList Music genre
+timed-v4-wide-ascent-18-music,Aggretsuko: Season 2,['Aggressive Retsuko Season 2'],55,https://anilist.co/anime/105200/,AniList Music genre
+timed-v4-wide-ascent-18-music,Sound! Euphonium: The Movie - Our Promise: A Brand New Day,['Hibike! Euphonium: Chikai no Finale'],55,https://anilist.co/anime/101992/,AniList Music genre
+timed-v4-wide-ascent-18-music,Your lie in April: Moments,['Shigatsu wa Kimi no Uso: MOMENTS'],55,https://anilist.co/anime/21039/,AniList Music genre
+timed-v4-wide-ascent-18-music,RahXephon,[],55,https://anilist.co/anime/165/,AniList Music genre
+timed-v4-wide-ascent-18-music,Aggretsuko: Season 3,['Aggressive Retsuko Season 3'],55,https://anilist.co/anime/110857/,AniList Music genre
+timed-v4-wide-ascent-18-music,The Colors Within,['Kimi no Iro'],55,https://anilist.co/anime/158166/,AniList Music genre
+timed-v4-wide-ascent-18-music,Yuri on Ice Side Story: Welcome to The Madness,['Yuri Plisetsky GPF in Barcelona EX “Welcome to The Madness”'],55,https://anilist.co/anime/102167/,AniList Music genre
+timed-v4-wide-ascent-18-music,BOCCHI THE ROCK! Recap Part 1,['Bocchi the Rock! Re:'],55,https://anilist.co/anime/165253/,AniList Music genre
+timed-v4-wide-ascent-18-music,"Sound! Euphonium: Ready, Set, Monaka",['Hibike! Euphonium: Kakedasu Monaka'],55,https://anilist.co/anime/21376/,AniList Music genre
+timed-v4-wide-ascent-18-music,HYPNOSISMIC -Division Rap Battle- Rhyme Anima,[],55,https://anilist.co/anime/113652/,AniList Music genre
+timed-v4-wide-ascent-18-music,THE IDOLM@STER CINDERELLA GIRLS,[],55,https://anilist.co/anime/20693/,AniList Music genre
+timed-v4-wide-ascent-18-music,Heroines Run the Show,['Heroine Tarumono!: Kiraware Heroine to Naisho no Oshigoto'],55,https://anilist.co/anime/138459/,AniList Music genre
+timed-v4-wide-ascent-18-music,Haruchika - Haruta & Chika,['Haruchika: Haruta to Chika wa Seishun Suru'],55,https://anilist.co/anime/21213/,AniList Music genre
+timed-v4-wide-ascent-18-music,COLORFUL STAGE! The Movie: A Miku Who Can't Sing,['Project Sekai: Kowareta SEKAI to Utaenai MIKU'],55,https://anilist.co/anime/179878/,AniList Music genre
+timed-v4-wide-ascent-18-music,Lu Over the Wall,['Yoake Tsugeru Lu no Uta'],55,https://anilist.co/anime/98249/,AniList Music genre
+timed-v4-wide-ascent-18-music,Soni-Ani: SUPER SONICO THE ANIMATION,[],55,https://anilist.co/anime/20455/,AniList Music genre
+timed-v4-wide-ascent-18-music,given The Movie: Hiiragi Mix,['Given: Hiiragi mix'],55,https://anilist.co/anime/162987/,AniList Music genre
+timed-v4-wide-ascent-18-music,Interstella 5555: The 5tory of the 5ecret 5tar 5ystem,[],55,https://anilist.co/anime/731/,AniList Music genre
+timed-v4-wide-ascent-18-music,Sound! Euphonium: Ensemble Contest,['Tokubetsu-hen Hibike! Euphonium: Ensemble Contest'],55,https://anilist.co/anime/150429/,AniList Music genre
+timed-v4-wide-ascent-18-music,"If My Favorite Pop Idol Made It to the Budokan, I Would Die",['Oshi ga Budoukan Ittekuretara Shinu'],55,https://anilist.co/anime/104391/,AniList Music genre
+timed-v4-wide-ascent-18-music,My Hero Academia: I am a hero too,['Boku no Hero Academia: I am a hero too'],55,https://anilist.co/anime/211711/,AniList Music genre
+timed-v4-wide-ascent-18-music,Angel's 3Piece!,['Tenshi no 3P!'],55,https://anilist.co/anime/97683/,AniList Music genre
+timed-v4-wide-ascent-18-music,Aggretsuko: Season 4,['Aggressive Retsuko Season 4'],55,https://anilist.co/anime/127619/,AniList Music genre
+timed-v4-wide-ascent-18-music,YOHANE THE PARHELION -SUNSHINE in the MIRROR-,['Genjitsu no Yohane: SUNSHINE in the MIRROR'],55,https://anilist.co/anime/151513/,AniList Music genre
+timed-v4-wide-ascent-18-music,Love Live! School idol project OVA,[],55,https://anilist.co/anime/20554/,AniList Music genre
+timed-v4-wide-ascent-18-music,Japan Anima(tor)’s Exhibition,['Nihon Animator Mihonichi'],55,https://anilist.co/anime/20947/,AniList Music genre
+timed-v4-wide-ascent-18-music,LOST SONG,[],55,https://anilist.co/anime/98073/,AniList Music genre
+timed-v4-wide-ascent-18-music,Aggretsuko: We Wish You A Metal Christmas,['Aggressive Retsuko: We Wish You A Metal Christmas'],55,https://anilist.co/anime/106494/,AniList Music genre
+timed-v4-wide-ascent-18-music,Sekko Boys,['Sekkou Boys'],55,https://anilist.co/anime/21329/,AniList Music genre
+timed-v4-wide-ascent-18-music,Magic-Kyun! Renaissance,[],55,https://anilist.co/anime/21850/,AniList Music genre
+timed-v4-wide-ascent-18-music,given The Movie: To the Sea,['Given: Umi e'],55,https://anilist.co/anime/175199/,AniList Music genre
+timed-v4-wide-ascent-18-music,Sound! Euphonium Shorts,['Hibike! Euphonium: Suisougaku-bu no Nichijou'],55,https://anilist.co/anime/21255/,AniList Music genre
+timed-v4-wide-ascent-18-music,BOCCHI THE ROCK! Recap Part 2,['Bocchi the Rock! Re:Re:'],55,https://anilist.co/anime/171099/,AniList Music genre
+timed-v4-wide-ascent-18-music,A Hundred Scenes of AWAJIMA,['Awajima Hyakkei'],55,https://anilist.co/anime/177501/,AniList Music genre
+timed-v4-wide-ascent-18-music,I Want to Deliver Your Voice,['Kimi no Koe wo Todoketai'],55,https://anilist.co/anime/21683/,AniList Music genre
+timed-v4-wide-ascent-18-music,Miss Monochrome - The Animation,[],55,https://anilist.co/anime/20033/,AniList Music genre
+timed-v4-wide-ascent-18-music,Lost in Starlight,['I Byeore Piryohan'],55,https://anilist.co/anime/192002/,AniList Music genre
+timed-v4-wide-ascent-18-music,Key the Metal Idol,[],55,https://anilist.co/anime/1457/,AniList Music genre
+timed-v4-wide-ascent-18-music,Sound! Euphonium The Movie — May the melody reach you! —,['Hibike! Euphonium: Todoketai Melody'],55,https://anilist.co/anime/98876/,AniList Music genre
+timed-v4-wide-ascent-18-music,WHITE ALBUM 2nd Season,[],55,https://anilist.co/anime/6165/,AniList Music genre
+timed-v4-wide-ascent-18-music,Genius Party,[],55,https://anilist.co/anime/3508/,AniList Music genre
+timed-v4-wide-ascent-18-music,Aggretsuko: Season 5,['Aggressive Retsuko Season 5'],55,https://anilist.co/anime/154983/,AniList Music genre
+timed-v4-wide-ascent-18-music,La Corda D'Oro: Primo Passo,['Kiniro no Corda: primo passo'],55,https://anilist.co/anime/1579/,AniList Music genre
+timed-v4-wide-ascent-18-music,Detective Conan: Full Score of Fear,['Meitantei Conan: Senritsu no Full Score'],55,https://anilist.co/anime/4447/,AniList Music genre
+timed-v4-wide-ascent-18-music,Sound! Euphonium The Movie: Welcome to the Kitauji High School Concert Band,['Hibike! Euphonium: Kitauji Koukou Suisougaku-bu e Youkoso'],55,https://anilist.co/anime/21638/,AniList Music genre
+timed-v4-wide-ascent-18-music,Trapezium,[],55,https://anilist.co/anime/171291/,AniList Music genre
+timed-v4-wide-ascent-18-music,PuraOre! ~Pride of Orange~,[],55,https://anilist.co/anime/126793/,AniList Music genre
+timed-v4-wide-ascent-18-music,Sound! Euphonium 2 Shorts,['Hibike! Euphonium 2 Specials'],55,https://anilist.co/anime/98338/,AniList Music genre
+timed-v4-wide-ascent-18-music,Let's Go Karaoke!,['Karaoke Iko!'],55,https://anilist.co/anime/183127/,AniList Music genre
+timed-v4-wide-ascent-18-music,Magical☆Star Kanon 100%,[],75,https://anilist.co/anime/17725/,AniList Music genre
+timed-v4-wide-ascent-18-music,THE IDOLM@STER MOVIE: Kagayaki no Mukougawa e!,[],75,https://anilist.co/anime/17437/,AniList Music genre
+timed-v4-wide-ascent-18-music,Nodame Cantabile Finale Special,[],75,https://anilist.co/anime/8038/,AniList Music genre
+timed-v4-wide-ascent-18-music,Phantom of the Idol,['Kami Kuzu☆Idol'],75,https://anilist.co/anime/142095/,AniList Music genre
+timed-v4-wide-ascent-18-music,THE IDOLM@STER CINDERELLA GIRLS U149,[],75,https://anilist.co/anime/146975/,AniList Music genre
+timed-v4-wide-ascent-18-music,League of Nations Air Force Aviation Magic Band Luminous Witches,['Renmei Kuugun Koukuu Mahou Ongakutai: Luminous Witches'],75,https://anilist.co/anime/103118/,AniList Music genre
+timed-v4-wide-ascent-18-music,Professor Layton and the Eternal Diva,['Layton Kyouju to Eien no Utahime'],75,https://anilist.co/anime/6172/,AniList Music genre
+timed-v4-wide-ascent-18-music,Sound of the Sky OVA,['So Ra No Wo To OVA'],75,https://anilist.co/anime/8197/,AniList Music genre
+timed-v4-wide-ascent-18-music,The Idolm@ster: 765 Pro to Iu Monogatari,[],75,https://anilist.co/anime/11889/,AniList Music genre
+timed-v4-wide-ascent-18-music,DAICON III Opening Animation,[],75,https://anilist.co/anime/2724/,AniList Music genre
+timed-v4-wide-ascent-18-music,Kowarekake no Orgel,[],75,https://anilist.co/anime/9213/,AniList Music genre
+timed-v4-wide-ascent-18-music,ef: a tale of memories. - prologue,[],75,https://anilist.co/anime/6361/,AniList Music genre
+timed-v4-wide-ascent-18-music,THE IDOLM@STER Side M,[],75,https://anilist.co/anime/98310/,AniList Music genre
+timed-v4-wide-ascent-18-music,"Wake Up, Girls! The Movie","['Wake Up, Girls! Shichinin no Idol']",75,https://anilist.co/anime/20512/,AniList Music genre
+timed-v4-wide-ascent-18-music,W'z,[],75,https://anilist.co/anime/101337/,AniList Music genre
+timed-v4-wide-ascent-18-music,Kizuna no Allele,[],75,https://anilist.co/anime/156896/,AniList Music genre
+timed-v4-wide-ascent-18-music,Macross Frontier: The Wings of Farewell,['Macross Frontier: Sayonara no Tsubasa'],75,https://anilist.co/anime/7222/,AniList Music genre
+timed-v4-wide-ascent-18-music,Kirarin Revolution,[],75,https://anilist.co/anime/1516/,AniList Music genre
+timed-v4-wide-ascent-18-music,The Idolm@ster: Shiny Festa,[],75,https://anilist.co/anime/14835/,AniList Music genre
+timed-v4-wide-ascent-18-music,Sweat Punch,[],75,https://anilist.co/anime/1072/,AniList Music genre
+timed-v4-wide-ascent-18-music,Genius Party Beyond,[],75,https://anilist.co/anime/6795/,AniList Music genre
+timed-v4-wide-ascent-18-music,Saishuu Gakushou Hibike! Euphonium - Zenpen,[],75,https://anilist.co/anime/188035/,AniList Music genre
+timed-v4-wide-ascent-18-music,BanG Dream! OVA,['BanG Dream!: Asonjatta!'],75,https://anilist.co/anime/98847/,AniList Music genre
+timed-v4-wide-ascent-18-music,Vivy: Fluorite Eye’s Song - PILOT MOVIE,[],75,https://anilist.co/anime/138345/,AniList Music genre
+timed-v4-wide-ascent-18-music,Pendulum,['Furiko'],75,https://anilist.co/anime/13629/,AniList Music genre
+timed-v4-wide-ascent-18-music,Samurai Jam-Bakumatsu Rock,['Bakumatsu Rock'],75,https://anilist.co/anime/20649/,AniList Music genre
+timed-v4-wide-ascent-18-music,Magical Angel Creamy Mami,['Mahou no Tenshi Creamy Mami'],75,https://anilist.co/anime/2044/,AniList Music genre
+timed-v4-wide-ascent-18-music,Nodame Cantabile OVA 2,[],75,https://anilist.co/anime/8190/,AniList Music genre
+timed-v4-wide-ascent-18-music,Suu-funkan no Yell wo,[],75,https://anilist.co/anime/173935/,AniList Music genre
+timed-v4-wide-ascent-18-music,Suite Precure♪,[],75,https://anilist.co/anime/9893/,AniList Music genre
+timed-v4-wide-ascent-18-music,Puella Magi Sonico Magica,['Mahou Shoujo Sonico☆Magica'],75,https://anilist.co/anime/10519/,AniList Music genre
+timed-v4-wide-ascent-18-music,Love Live! Nijigasaki High School Idol Club: NEXT SKY,['Love Live! Nijigasaki Gakuen School Idol Doukoukai: NEXT SKY'],75,https://anilist.co/anime/157654/,AniList Music genre
+timed-v4-wide-ascent-18-music,Aki no Kanade,[],75,https://anilist.co/anime/21069/,AniList Music genre
+timed-v4-wide-ascent-18-music,Gauche the Cellist,['Cello Hiki no Gauche'],75,https://anilist.co/anime/1049/,AniList Music genre
+timed-v4-wide-ascent-18-music,COLORs,[],75,https://anilist.co/anime/159730/,AniList Music genre
+timed-v4-wide-ascent-18-music,Music Girls,['Ongaku Shoujo (TV)'],75,https://anilist.co/anime/101309/,AniList Music genre
+timed-v4-wide-ascent-18-music,THE IDOLM@STER CINDERELLA GIRLS Theater,['Cinderella Girls Gekijou'],75,https://anilist.co/anime/97765/,AniList Music genre
+timed-v4-wide-ascent-18-music,Cipher,[],75,https://anilist.co/anime/11867/,AniList Music genre
+timed-v4-wide-ascent-18-music,Polyphonica,['Shinkyoku Soukai Polyphonica'],75,https://anilist.co/anime/1727/,AniList Music genre
+timed-v4-wide-ascent-18-music,Nodame Cantabile: Nodame to Chiaki no Umi Monogatari,[],75,https://anilist.co/anime/3965/,AniList Music genre
+timed-v4-wide-ascent-18-music,NIJIYON ANIMATION,[],75,https://anilist.co/anime/154785/,AniList Music genre
+timed-v4-wide-ascent-18-music,Macross Plus Movie Edition,[],75,https://anilist.co/anime/1211/,AniList Music genre
+timed-v4-wide-ascent-18-music,Miss Monochrome - The Animation - 2,[],75,https://anilist.co/anime/21113/,AniList Music genre
+timed-v4-wide-ascent-18-music,Shoujo☆Kageki Revue Starlight: Rondo Rondo Rondo,[],75,https://anilist.co/anime/113023/,AniList Music genre
+timed-v4-wide-ascent-18-music,BanG Dream! Girls Band Party!☆PICO～OHMORI～,['BanG Dream! Garupa☆Pico: Oomori'],75,https://anilist.co/anime/113906/,AniList Music genre
+timed-v4-wide-ascent-18-music,THE IDOLM@STER Million Live!,[],75,https://anilist.co/anime/120755/,AniList Music genre
+timed-v4-wide-ascent-18-music,Nodame Cantabile OVA,[],75,https://anilist.co/anime/6187/,AniList Music genre
+timed-v4-wide-ascent-18-music,Magical Sisters LuluttoLilly,['Mahou no Shimai LuluttoLilly'],75,https://anilist.co/anime/178749/,AniList Music genre
+timed-v4-wide-ascent-18-music,THE iDOLM@STER SHINY COLORS,[],75,https://anilist.co/anime/162889/,AniList Music genre
+timed-v4-wide-ascent-18-music,Revue Starlight Specials,['Shoujo☆Kageki Revue Starlight Specials'],75,https://anilist.co/anime/103254/,AniList Music genre
+timed-v4-wide-ascent-18-music,Voice of Fox,['Hu Li Zhi Sheng'],75,https://anilist.co/anime/102385/,AniList Music genre
+timed-v4-wide-ascent-18-music,Symphogear G: Non-Songs of the Valkyries,['Senki Zesshou Symphogear G: Senki Zesshou Shinai Symphogear'],75,https://anilist.co/anime/20452/,AniList Music genre
+timed-v4-wide-ascent-18-music,DEEMO: Memorial Keys,"['DEEMO: Sakura no Oto - Anata no Kanadeta Oto ga, Ima mo Hibiku']",75,https://anilist.co/anime/113345/,AniList Music genre
+timed-v4-wide-ascent-18-music,IDOLiSH7 Third BEAT! Part 2,[],75,https://anilist.co/anime/128890/,AniList Music genre
+timed-v4-wide-ascent-18-music,Princess-Session Orchestra,[],75,https://anilist.co/anime/178052/,AniList Music genre
+timed-v4-wide-ascent-18-music,Idol Incidents,['Idol Jihen'],75,https://anilist.co/anime/97618/,AniList Music genre
+timed-v4-wide-ascent-18-music,Macross Dynamite 7,[],75,https://anilist.co/anime/1398/,AniList Music genre
+timed-v4-wide-ascent-18-music,Blood Lad: Kanketsu Kinen,[],75,https://anilist.co/anime/100502/,AniList Music genre
+timed-v4-wide-ascent-18-music,Pop in Q,[],75,https://anilist.co/anime/21412/,AniList Music genre
+timed-v4-wide-ascent-18-music,Love Live! Nijigasaki High School Idol Club The Movie – Finale – Chapter 1,['Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen 1'],75,https://anilist.co/anime/166476/,AniList Music genre
+timed-v4-wide-ascent-18-music,Garden of Remembrance,[],75,https://anilist.co/anime/151017/,AniList Music genre
+timed-v4-wide-ascent-18-music,Macross Delta: Zettai Live!!!!!!,['Macross Δ: Zettai LIVE!!!!!!'],75,https://anilist.co/anime/118126/,AniList Music genre
+timed-v4-wide-ascent-18-music,GIRLS BAND CRY: Seishun Kyousoukyoku,[],75,https://anilist.co/anime/186714/,AniList Music genre
+timed-v4-wide-ascent-18-music,Macross Delta: Passionate Walküre,['Macross Δ: Gekijou no Walküre'],75,https://anilist.co/anime/101126/,AniList Music genre
+timed-v4-wide-ascent-18-music,La corda d’oro -Blue Sky-,['Kiniro no Corda: Blue♪Sky'],75,https://anilist.co/anime/20492/,AniList Music genre
+timed-v4-wide-ascent-18-music,Tonkatsu DJ Agetaro,['Tonkatsu DJ Agetarou'],75,https://anilist.co/anime/21297/,AniList Music genre
+timed-v4-wide-ascent-18-music,Polyphonica Crimson S,['Shinkyoku Soukai Polyphonica crimson S'],75,https://anilist.co/anime/5504/,AniList Music genre
+timed-v4-wide-ascent-18-music,Ongaku Shoujo,[],75,https://anilist.co/anime/21071/,AniList Music genre
+timed-v4-wide-ascent-18-music,Detroit Metal City: Birth of the Metal Devil,[],75,https://anilist.co/anime/5065/,AniList Music genre
+timed-v4-wide-ascent-18-music,Fancy Lala,['Mahou no Stage Fancy Lala'],75,https://anilist.co/anime/604/,AniList Music genre
+timed-v4-wide-ascent-18-music,Puchimas!: Petit iDOLM@STER,[],75,https://anilist.co/anime/15649/,AniList Music genre
+timed-v4-wide-ascent-18-music,Kowarekake no Orgel (Movie),[],75,https://anilist.co/anime/10918/,AniList Music genre
+timed-v4-wide-ascent-18-music,The Super Dimension Fortress Macross II: Lovers Again,['Macross II: Lovers Again'],75,https://anilist.co/anime/1262/,AniList Music genre
+timed-v4-wide-ascent-18-music,WIXOSS DIVA(A)LIVE,[],75,https://anilist.co/anime/116944/,AniList Music genre
+timed-v4-wide-ascent-18-music,Miss Monochrome - The Animation - 3,[],75,https://anilist.co/anime/21332/,AniList Music genre
+timed-v4-wide-ascent-18-music,La Corda D'Oro: Secondo Passo,['Kiniro no Corda: secondo passo'],75,https://anilist.co/anime/5717/,AniList Music genre
+timed-v4-wide-ascent-18-music,Nurse Witch KOMUGI R,['Nurse Witch Komugi-chan R'],75,https://anilist.co/anime/21440/,AniList Music genre
+timed-v4-descent-9-fantasy-world,Mushoku Tensei: Jobless Reincarnation Cour 2,['Mushoku Tensei: Isekai Ittara Honki Dasu Part 2'],55,https://anilist.co/anime/127720/,AniList Isekai tag rank 97
+timed-v4-descent-9-fantasy-world,KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson,['Kono Subarashii Sekai ni Shukufuku wo! Kurenai Densetsu'],55,https://anilist.co/anime/102976/,AniList Isekai tag rank 95
+timed-v4-descent-9-fantasy-world,The Eminence in Shadow Season 2,['Kage no Jitsuryokusha ni Naritakute! 2nd season'],55,https://anilist.co/anime/161964/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,Gate,"['GATE: Jieitai Kanochi nite, Kaku Tatakaeri']",55,https://anilist.co/anime/20994/,AniList Isekai tag rank 92
+timed-v4-descent-9-fantasy-world,Mushoku Tensei: Jobless Reincarnation Season 3,['Mushoku Tensei III: Isekai Ittara Honki Dasu'],55,https://anilist.co/anime/178789/,AniList Isekai tag rank 91
+timed-v4-descent-9-fantasy-world,"So I'm a Spider, So What?","['Kumo desu ga, Nani ka?']",55,https://anilist.co/anime/103632/,AniList Isekai tag rank 97
+timed-v4-descent-9-fantasy-world,That Time I Got Reincarnated as a Slime Season 4,['Tensei Shitara Slime Datta Ken 4th Season Part 1 & 2'],55,https://anilist.co/anime/182205/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,Seirei Gensouki: Spirit Chronicles,['Seirei Gensouki'],55,https://anilist.co/anime/126546/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,How a Realist Hero Rebuilt the Kingdom,['Genjitsu Shugi Yuusha no Oukoku Saikenki'],55,https://anilist.co/anime/117612/,AniList Isekai tag rank 92
+timed-v4-descent-9-fantasy-world,Arifureta: From Commonplace to World's Strongest Season 2,['Arifureta Shokugyou de Sekai Saikyou 2nd season'],55,https://anilist.co/anime/112323/,AniList Isekai tag rank 95
+timed-v4-descent-9-fantasy-world,DRIFTERS,[],55,https://anilist.co/anime/21123/,AniList Isekai tag rank 97
+timed-v4-descent-9-fantasy-world,Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs,['Otomege Sekai wa Mob ni Kibishii Sekai desu'],55,https://anilist.co/anime/142074/,AniList Isekai tag rank 90
+timed-v4-descent-9-fantasy-world,KONOSUBA -God's blessing on this wonderful world!: God's Blessings On This Wonderful Choker!,['Kono Subarashii Sekai ni Shukufuku wo!: Kono Subarashii Choker ni Shukufuku wo!'],55,https://anilist.co/anime/21574/,AniList Isekai tag rank 94
+timed-v4-descent-9-fantasy-world,Gate 2,"['GATE: Jieitai Kanochi nite, Kaku Tatakaeri Part 2']",55,https://anilist.co/anime/21364/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,TSUKIMICHI -Moonlit Fantasy- Season 2,['Tsuki ga Michibiku Isekai Douchuu 2nd Season'],55,https://anilist.co/anime/139518/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,"Problem Children Are Coming From Another World, Aren't They?",['Mondaiji-tachi ga Isekai kara Kuru Sou desu yo?'],55,https://anilist.co/anime/15315/,AniList Isekai tag rank 97
+timed-v4-descent-9-fantasy-world,Isekai Quartet,[],55,https://anilist.co/anime/104454/,AniList Isekai tag rank 92
+timed-v4-descent-9-fantasy-world,That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond,['Tensei Shitara Slime Datta Ken: Guren no Kizuna-hen'],55,https://anilist.co/anime/139498/,AniList Isekai tag rank 92
+timed-v4-descent-9-fantasy-world,Chillin' in Another World with Level 2 Super Cheat Powers,['Lv2 Kara Cheat datta Moto Yuusha Kouho no Mattari Isekai Life'],55,https://anilist.co/anime/170130/,AniList Isekai tag rank 97
+timed-v4-descent-9-fantasy-world,I'm Standing on a Million Lives,['100-man no Inochi no Ue ni Ore wa Tatteiru'],55,https://anilist.co/anime/116242/,AniList Isekai tag rank 94
+timed-v4-descent-9-fantasy-world,Black Summoner,['Kuro no Shoukanshi'],55,https://anilist.co/anime/145260/,AniList Isekai tag rank 99
+timed-v4-descent-9-fantasy-world,Failure Frame: I Became the Strongest and Annihilated Everything with Low-Level Spells,['Hazure Waku no [Joutai Ijou Skill] de Saikyou ni Natta Ore ga Subete wo Juurin Suru made'],55,https://anilist.co/anime/173694/,AniList Isekai tag rank 90
+timed-v4-descent-9-fantasy-world,The Water Magician,['Mizu Zokusei no Mahou Tsukai'],55,https://anilist.co/anime/186052/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,No Longer Allowed in Another World,['Isekai Shikkaku'],55,https://anilist.co/anime/152137/,AniList Isekai tag rank 96
+timed-v4-descent-9-fantasy-world,How a Realist Hero Rebuilt the Kingdom Part 2,['Genjitsu Shugi Yuusha no Oukoku Saikenki Part 2'],55,https://anilist.co/anime/139648/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World!,"['Tensei Kenja no Isekai Life: Daini no Shokugyou wo Ete, Sekai Saikyou ni Narimashita']",55,https://anilist.co/anime/129192/,AniList Isekai tag rank 95
+timed-v4-descent-9-fantasy-world,High School Prodigies Have It Easy Even In Another World,['Choujin Koukousei-tachi wa Isekai demo Yoyuu de Ikinuku you desu!'],55,https://anilist.co/anime/108388/,AniList Isekai tag rank 95
+timed-v4-descent-9-fantasy-world,That Time I Got Reincarnated as a Slime OAD,['Tensei Shitara Slime Datta Ken OVA'],55,https://anilist.co/anime/106509/,AniList Isekai tag rank 95
+timed-v4-descent-9-fantasy-world,Outbreak Company,[],55,https://anilist.co/anime/19369/,AniList Isekai tag rank 96
+timed-v4-descent-9-fantasy-world,My Instant Death Ability is Overpowered,"['Sokushi Cheat ga Saikyou Sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.']",55,https://anilist.co/anime/158028/,AniList Isekai tag rank 98
+timed-v4-descent-9-fantasy-world,Sword Art Online EXTRA EDITION,[],55,https://anilist.co/anime/20021/,AniList Isekai tag rank 100
+timed-v4-descent-9-fantasy-world,"Demon Lord, Retry!","['Maou-sama, Retry!']",55,https://anilist.co/anime/104252/,AniList Isekai tag rank 94
+timed-v4-descent-9-fantasy-world,"The Familiar of Zero: ""Rondo"" of Princesses",['Zero no Tsukaima: Princesses no Rondo'],55,https://anilist.co/anime/3712/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,Handyman Saitou in Another World,"['Benriya Saitou-san, Isekai ni Iku']",55,https://anilist.co/anime/144092/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,Ascendance of a Bookworm Part 2,['Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen 2nd Season'],55,https://anilist.co/anime/113693/,AniList Isekai tag rank 91
+timed-v4-descent-9-fantasy-world,Seirei Gensouki: Spirit Chronicles Season 2,['Seirei Gensouki 2'],55,https://anilist.co/anime/141182/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,ZENSHU,['Zenshuu.'],55,https://anilist.co/anime/176273/,AniList Isekai tag rank 96
+timed-v4-descent-9-fantasy-world,Digimon: Digital Monsters,['Digimon Adventure'],55,https://anilist.co/anime/552/,AniList Isekai tag rank 100
+timed-v4-descent-9-fantasy-world,Isekai Quartet 2,[],55,https://anilist.co/anime/110178/,AniList Isekai tag rank 96
+timed-v4-descent-9-fantasy-world,Life With an Ordinary Guy Who Reincarnated Into a Total Fantasy Knockout,['Fantasy Bishoujo Juniku Oji-san to'],55,https://anilist.co/anime/134252/,AniList Isekai tag rank 96
+timed-v4-descent-9-fantasy-world,Suicide Squad ISEKAI,['Isekai Suicide Squad'],55,https://anilist.co/anime/166710/,AniList Isekai tag rank 97
+timed-v4-descent-9-fantasy-world,Kuma Kuma Kuma Bear,[],55,https://anilist.co/anime/114340/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2,['Otomege Sekai wa Mob ni Kibishii Sekai desu 2'],55,https://anilist.co/anime/159309/,AniList Isekai tag rank 100
+timed-v4-descent-9-fantasy-world,HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing,['Hell Mode: Yarikomi-zuki no Gamer wa Haisettei no Isekai de Musou Suru'],55,https://anilist.co/anime/185262/,AniList Isekai tag rank 90
+timed-v4-descent-9-fantasy-world,Kemono Michi: Rise Up,['Hataage! Kemono Michi'],55,https://anilist.co/anime/107339/,AniList Isekai tag rank 92
+timed-v4-descent-9-fantasy-world,Apocalypse Bringer Mynoghra: World Conquest Starts with the Civilization of Ruin,['Isekai Mokushiroku Mynoghra: Hametsu no Bunmei de Hajimeru Sekai Seifuku'],55,https://anilist.co/anime/178433/,AniList Isekai tag rank 93
+timed-v4-descent-9-fantasy-world,Farming Life in Another World 2,['Isekai Nonbiri Nouka 2'],55,https://anilist.co/anime/197824/,AniList Isekai tag rank 90
+timed-v4-descent-9-fantasy-world,I'm Standing on a Million Lives Season 2,['100-man no Inochi no Ue ni Ore wa Tatteiru 2nd Season'],55,https://anilist.co/anime/127366/,AniList Isekai tag rank 95
+timed-v4-descent-9-fantasy-world,A Wild Last Boss Appeared!,['Yasei no Last Boss ga Arawareta!'],55,https://anilist.co/anime/180523/,AniList Isekai tag rank 97
+timed-v4-descent-9-fantasy-world,The Daily Life of a Middle-Aged Online Shopper in Another World,['Arafou Otoko no Isekai Tsuuhan Seikatsu'],55,https://anilist.co/anime/180292/,AniList Isekai tag rank 91
+timed-v4-descent-9-fantasy-world,The Beginning After the End Season 2,"['Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru? 2nd Season']",55,https://anilist.co/anime/194317/,AniList Isekai tag rank 96
+timed-v4-descent-9-fantasy-world,That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea,['Tensei Shitara Slime Datta Ken: Soukai no Namida-hen'],55,https://anilist.co/anime/182206/,AniList Isekai tag rank 100
+timed-v4-descent-9-fantasy-world,By the Grace of the Gods 2,['Kamitachi ni Hirowareta Otoko 2'],55,https://anilist.co/anime/135102/,AniList Isekai tag rank 90
+timed-v4-descent-9-fantasy-world,My One-Hit Kill Sister,['Isekai One Turn Kill Nee-san: Ane Douhan no Isekai Seikatsu Hajimemashita'],55,https://anilist.co/anime/146234/,AniList Isekai tag rank 92
+timed-v4-descent-9-fantasy-world,"The Fruit of Evolution: Before I Knew It, My Life Had It Made Season 2",['Shin Shinka no Mi: Shiranai Uchi ni Kachigumi Jinsei'],55,https://anilist.co/anime/146954/,AniList Isekai tag rank 94
+timed-v4-descent-9-fantasy-world,She Professed Herself Pupil of the Wise Man,['Kenja no Deshi wo Nanoru Kenja'],55,https://anilist.co/anime/119056/,AniList Isekai tag rank 92
+timed-v4-descent-9-fantasy-world,A Journey Through Another World: Raising Kids While Adventuring,['Isekai Yururi Kikou: Kosodate Shinagara Boukensha Shimasu'],55,https://anilist.co/anime/171031/,AniList Isekai tag rank 90
+timed-v4-descent-9-time-travel,Rascal Does Not Dream of a Dreaming Girl,['Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai'],55,https://anilist.co/anime/104157/,AniList Time Manipulation tag; editorially screened for story time travel
+timed-v4-descent-9-time-travel,Ragna Crimson,[],55,https://anilist.co/anime/146493/,AniList Time Manipulation tag; editorially screened for story time travel
+timed-v4-descent-9-time-travel,Blast of Tempest,['Zetsuen no Tempest'],55,https://anilist.co/anime/14075/,AniList Time Manipulation tag; editorially screened for story time travel
+timed-v4-descent-9-time-travel,IRODUKU: The World in Colors,['Irozuku Sekai no Ashita kara'],55,https://anilist.co/anime/101316/,AniList Time Manipulation tag; editorially screened for story time travel
+timed-v4-descent-9-time-travel,When They Cry Kai,['Higurashi no Naku Koro ni Kai'],55,https://anilist.co/anime/1889/,AniList Time Manipulation tag; editorially screened for story time travel
+timed-v4-descent-9-time-travel,The Future Diary: Redial,['Mirai Nikki: Redial'],55,https://anilist.co/anime/16762/,AniList Time Manipulation tag; editorially screened for story time travel
+timed-v4-descent-9-time-travel,Steins;Gate 0: 23β -Divide by Zero-,['Steins;Gate: Kyoukaimenjou no Missing Link - Divide By Zero'],55,https://anilist.co/anime/21624/,AniList Time Manipulation tag; editorially screened for story time travel
+timed-v4-descent-9-time-travel,Fate/Grand Order Absolute Demonic Front: Babylonia,['Fate/Grand Order: Zettai Majuu Sensen Babylonia'],55,https://anilist.co/anime/103275/,AniList Time Manipulation tag; editorially screened for story time travel
+timed-v4-descent-9-time-travel,Fate/Grand Order: First Order,[],55,https://anilist.co/anime/97815/,AniList Time Manipulation tag; editorially screened for story time travel
+timed-v4-wide-ascent-18-vampires,JoJo's Bizarre Adventure (TV),['JoJo no Kimyou na Bouken (TV)'],55,https://anilist.co/anime/14719/,AniList Vampire tag rank 87; major-character lead
+timed-v4-wide-ascent-18-vampires,Bungo Stray Dogs 5,['Bungou Stray Dogs 5th Season'],55,https://anilist.co/anime/163263/,AniList Vampire tag rank 83; major-character lead
+timed-v4-wide-ascent-18-vampires,The Demon Sword Master of Excalibur Academy,['Seiken Gakuin no Maken Tsukai'],55,https://anilist.co/anime/140501/,AniList Vampire tag rank 83; major-character lead
+timed-v4-wide-ascent-18-vampires,Carnival Phantasm,[],55,https://anilist.co/anime/10012/,AniList Vampire tag rank 85; major-character lead
+timed-v4-wide-ascent-18-vampires,A Dark Rabbit has Seven Lives,['Itsuka Tenma no Kuro Usagi'],55,https://anilist.co/anime/9750/,AniList Vampire tag rank 85; major-character lead
+timed-v4-wide-ascent-18-vampires,Li'l Miss Vampire Can't Suck Right,['Chanto Suenai Kyuuketsuki-chan'],55,https://anilist.co/anime/186524/,AniList Vampire tag rank 100; major-character lead
+timed-v4-wide-ascent-18-vampires,Vampire Vixen,['Itadaki! Seieki♥'],55,https://anilist.co/anime/21067/,AniList Vampire tag rank 98; major-character lead
+timed-v4-wide-ascent-18-vampires,The Case Book of Arne,['Arne no Jikenbo'],55,https://anilist.co/anime/183984/,AniList Vampire tag rank 86; major-character lead
+timed-v4-wide-ascent-18-vampires,Renkin San-kyuu Magical? Pokaan,[],55,https://anilist.co/anime/941/,AniList Vampire tag rank 95; major-character lead
+timed-v4-wide-ascent-18-vampires,Blade,[],55,https://anilist.co/anime/6920/,AniList Vampire tag rank 100; major-character lead
+timed-v4-wide-ascent-18-vampires,Yofukashi no Uta Mini,[],55,https://anilist.co/anime/150583/,AniList Vampire tag rank 90; major-character lead
+timed-v4-wide-ascent-18-vampires,Midnight Vampire,[],55,https://anilist.co/anime/180336/,AniList Vampire tag rank 88; major-character lead
+timed-v4-wide-ascent-18-scar,Asta,[],55,https://www.fandomspot.com/anime-characters-with-scars/,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-scar,Hakuryuu Ren,[],55,https://www.fandomspot.com/anime-characters-with-scars/,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-scar,Mu-Jin Park,[],55,https://www.fandomspot.com/anime-characters-with-scars/,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-scar,Juuzou Suzuya,[],55,https://www.fandomspot.com/anime-characters-with-scars/,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-scar,Yuu Otosaka,[],55,https://www.fandomspot.com/anime-characters-with-scars/,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-scar,Tahomaru,[],55,https://www.fandomspot.com/anime-characters-with-scars/,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-scar,Nice Holystone,[],55,https://www.fandomspot.com/anime-characters-with-scars/,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-scar,Tsukuyo,[],55,https://www.fandomspot.com/anime-characters-with-scars/,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-scar,Najenda,[],55,https://www.fandomspot.com/anime-characters-with-scars/,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-scar,Kenshiro,[],55,https://www.fandomspot.com/anime-characters-with-scars/,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-animal-companion,Makoto Kowata,[],55,https://www.animenewsnetwork.com/news/2016-02-28/flying-witch-anime-announces-cast-for-familiar-characters/.99197,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-animal-companion,Chiyo Mihama,[],55,https://en.wikipedia.org/wiki/List_of_Azumanga_Daioh_characters,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-animal-companion,Sakaki,[],55,https://en.wikipedia.org/wiki/List_of_Azumanga_Daioh_characters,Published character/companion list; editorial follow-up needed
+timed-v4-wide-ascent-18-animal-companion,Yamcha,[],55,https://en.wikipedia.org/wiki/Puar,Published character/companion list; editorial follow-up needed
