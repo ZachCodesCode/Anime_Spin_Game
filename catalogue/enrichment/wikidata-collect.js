@@ -1,7 +1,7 @@
 'use strict';
 // Scoped, checkpointed acquisition only. Existing adapters/store do normalization and persistence.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),S=require('../traits/importer/store');
-const properties=['P4085','P7013'],factProperties=['P31','P106','P21','P1884','P1340','P2563','P463','P102','P108','P69','P1876','P2283','P4675','P9652','P569','P2048','P25','P22','P40','P3373','P26','P451','P1066','P3342','P1080','P1441','P3828','P1552','P1416'];
+const properties=['P4085','P7013'],factProperties=['P31','P106','P21','P1884','P1340','P2563','P463','P102','P108','P69','P1876','P2283','P4675','P9652','P569','P2048','P25','P22','P40','P3373','P26','P451','P1066','P3342','P1080','P1441','P3828','P1552','P1416','P1559','P3150','P520','P7047','P27','P1412','P551','P1853','P39','P1477','P742','P1449'];
 const UA='AnimeAscentKnowledge/1.0 (https://www.shonenspin.com/; offline character enrichment)';
 const sha=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex'),pause=ms=>new Promise(r=>setTimeout(r,ms));
 function write(file,data){const temp=file+'.tmp';fs.writeFileSync(temp,JSON.stringify(data),{mode:0o600});fs.renameSync(temp,file);}
@@ -29,7 +29,7 @@ async function collect(directory,fetcher=fetch){
   async function batches(list,phase,props){for(let start=0;start<list.length;start+=40){const batch=list.slice(start,start+40),file=path.join(directory,phase+'-'+sha(batch).slice(0,24)+'.json');let packet;if(fs.existsSync(file))packet=JSON.parse(fs.readFileSync(file));else{packet=await get('https://www.wikidata.org/w/api.php?'+new URLSearchParams({action:'wbgetentities',ids:batch.join('|'),props,languages:'en|ja|mul',format:'json',maxlag:'5'}),fetcher);if(!packet.entities)throw Error('Missing entity data');write(file,packet);}Object.assign(entities,packet.entities);if(start%400===0||start+40>=list.length)console.log('Fetched',phase,Math.min(start+40,list.length),list.length);}}
   await batches(ids,'characters','claims|labels|aliases|info');
   for(const cached of fs.readdirSync(directory).filter(f=>/^(values|classes)-.*\.json$/.test(f)))Object.assign(entities,JSON.parse(fs.readFileSync(path.join(directory,cached))).entities);
-  const targets=new Set();for(const id of ids)for(const property of factProperties)for(const s of entities[id]?.claims?.[property]||[]){const value=s.mainsnak?.datavalue?.value;if(value?.id)targets.add(value.id);for(const snaks of Object.values(s.qualifiers||{}))for(const snak of snaks)if(snak.datavalue?.value?.id)targets.add(snak.datavalue.value.id);}
+  const targets=new Set();for(const id of ids)for(const property of factProperties)for(const s of entities[id]?.claims?.[property]||[]){const value=s.mainsnak?.datavalue?.value;if(value?.id)targets.add(value.id);if(value?.unit?.startsWith('http://www.wikidata.org/entity/'))targets.add(value.unit.split('/').at(-1));for(const snaks of Object.values(s.qualifiers||{}))for(const snak of snaks)if(snak.datavalue?.value?.id)targets.add(snak.datavalue.value.id);}
   await batches([...targets].filter(id=>!entities[id]).sort(),'values','claims|labels|aliases|info');
   const ancestors=new Set();for(const id of targets)for(const property of ['P31','P279'])for(const s of entities[id]?.claims?.[property]||[])if(s.mainsnak?.datavalue?.value?.id)ancestors.add(s.mainsnak.datavalue.value.id);
   await batches([...ancestors].filter(id=>!entities[id]).sort(),'classes','labels|claims|info');

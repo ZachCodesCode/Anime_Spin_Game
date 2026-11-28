@@ -34,7 +34,8 @@
     "daily:inventory": "node catalogue/content/cli.js inventory",
     "daily:confirm-usage": "node catalogue/content/cli.js confirm-usage",
     "ascent:release-check": "node power-level/versioning/cli.js release-check",
-    "descent:preview": "node power-level/descent-preview.js"
+    "descent:preview": "node power-level/descent-preview.js",
+    "catalogue:query": "node catalogue/universal/cli.js"
   },
   "devDependencies": {
     "n3": "1.26.0"

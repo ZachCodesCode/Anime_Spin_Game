@@ -1,0 +1,845 @@
+[
+  {
+    "id": "weapon.firearm",
+    "label": "firearms",
+    "category": "weapon",
+    "aliases": [
+      "gun",
+      "guns",
+      "firearm",
+      "firearms"
+    ]
+  },
+  {
+    "id": "weapon.pistol",
+    "label": "pistols",
+    "category": "weapon",
+    "aliases": [
+      "pistol",
+      "pistols"
+    ],
+    "parents": [
+      "weapon.handgun"
+    ]
+  },
+  {
+    "id": "weapon.revolver",
+    "label": "revolvers",
+    "category": "weapon",
+    "aliases": [
+      "revolver",
+      "revolvers"
+    ],
+    "parents": [
+      "weapon.handgun"
+    ]
+  },
+  {
+    "id": "weapon.rifle",
+    "label": "rifles",
+    "category": "weapon",
+    "aliases": [
+      "rifle",
+      "rifles"
+    ],
+    "parents": [
+      "weapon.firearm"
+    ]
+  },
+  {
+    "id": "weapon.assault_rifle",
+    "label": "assault rifles",
+    "category": "weapon",
+    "aliases": [
+      "assault rifle",
+      "assault rifles"
+    ],
+    "parents": [
+      "weapon.rifle"
+    ]
+  },
+  {
+    "id": "weapon.sniper_rifle",
+    "label": "sniper rifles",
+    "category": "weapon",
+    "aliases": [
+      "sniper rifle",
+      "sniper rifles"
+    ],
+    "parents": [
+      "weapon.rifle"
+    ]
+  },
+  {
+    "id": "weapon.shotgun",
+    "label": "shotguns",
+    "category": "weapon",
+    "aliases": [
+      "shotgun",
+      "shotguns"
+    ],
+    "parents": [
+      "weapon.firearm"
+    ]
+  },
+  {
+    "id": "weapon.sword",
+    "label": "swords",
+    "category": "weapon",
+    "aliases": [
+      "sword",
+      "swords"
+    ]
+  },
+  {
+    "id": "weapon.katana",
+    "label": "katanas",
+    "category": "weapon",
+    "aliases": [
+      "katana",
+      "katanas"
+    ],
+    "parents": [
+      "weapon.sword"
+    ]
+  },
+  {
+    "id": "weapon.scythe",
+    "label": "scythes",
+    "category": "weapon",
+    "aliases": [
+      "scythe",
+      "scythes"
+    ]
+  },
+  {
+    "id": "weapon.spear",
+    "label": "spears",
+    "category": "weapon",
+    "aliases": [
+      "spear",
+      "spears"
+    ]
+  },
+  {
+    "id": "weapon.bow",
+    "label": "bows",
+    "category": "weapon",
+    "aliases": [
+      "bow",
+      "bows",
+      "bow and arrow",
+      "bow and arrows"
+    ]
+  },
+  {
+    "id": "weapon.dagger",
+    "label": "daggers",
+    "category": "weapon",
+    "aliases": [
+      "dagger",
+      "daggers"
+    ]
+  },
+  {
+    "id": "weapon.hammer",
+    "label": "hammers",
+    "category": "weapon",
+    "aliases": [
+      "hammer",
+      "hammers"
+    ]
+  },
+  {
+    "id": "weapon.axe",
+    "label": "axes",
+    "category": "weapon",
+    "aliases": [
+      "axe",
+      "axes",
+      "ax"
+    ]
+  },
+  {
+    "id": "weapon.dual_wielding",
+    "label": "dual wielding",
+    "category": "weapon",
+    "aliases": [
+      "dual wielding",
+      "dual weapons",
+      "dual-wield weapon"
+    ]
+  },
+  {
+    "id": "feature.hat",
+    "label": "hats",
+    "category": "accessory",
+    "aliases": [
+      "hat",
+      "hats"
+    ]
+  },
+  {
+    "id": "feature.wings",
+    "label": "wings",
+    "category": "physical",
+    "aliases": [
+      "wings",
+      "winged"
+    ]
+  },
+  {
+    "id": "feature.prosthetic_limbs",
+    "label": "prosthetic limbs",
+    "category": "physical",
+    "aliases": [
+      "prosthetic limb",
+      "prosthetic limbs",
+      "artificial limb",
+      "artificial limbs",
+      "prosthetic arm",
+      "prosthetic leg"
+    ]
+  },
+  {
+    "id": "feature.eyebrows",
+    "label": "eyebrows",
+    "category": "physical",
+    "aliases": [
+      "eyebrows"
+    ],
+    "explicitNegativeLabels": [
+      "no eyebrows"
+    ]
+  },
+  {
+    "id": "power.fire_manipulation",
+    "label": "fire manipulation",
+    "category": "power",
+    "aliases": [
+      "fire manipulation",
+      "fire control",
+      "pyrokinesis",
+      "pyrokinetic",
+      "firebender"
+    ],
+    "knowledge": [
+      [
+        "ability.element",
+        "fire"
+      ]
+    ]
+  },
+  {
+    "id": "power.water_manipulation",
+    "label": "water manipulation",
+    "category": "power",
+    "aliases": [
+      "water manipulation",
+      "water control",
+      "hydrokinesis",
+      "hydrokinetic",
+      "waterbender"
+    ],
+    "knowledge": [
+      [
+        "ability.element",
+        "water"
+      ]
+    ]
+  },
+  {
+    "id": "power.ice_manipulation",
+    "label": "ice manipulation",
+    "category": "power",
+    "aliases": [
+      "ice manipulation",
+      "ice control",
+      "cryokinesis",
+      "cryokinetic"
+    ],
+    "knowledge": [
+      [
+        "ability.element",
+        "ice"
+      ]
+    ]
+  },
+  {
+    "id": "power.lightning_manipulation",
+    "label": "lightning manipulation",
+    "category": "power",
+    "aliases": [
+      "lightning manipulation",
+      "lightning control",
+      "thunder control"
+    ],
+    "knowledge": [
+      [
+        "ability.element",
+        "lightning"
+      ]
+    ]
+  },
+  {
+    "id": "power.electricity_manipulation",
+    "label": "electricity manipulation",
+    "category": "power",
+    "aliases": [
+      "electricity manipulation",
+      "electrokinesis",
+      "electrokinetic"
+    ],
+    "knowledge": [
+      [
+        "ability.element",
+        "electricity"
+      ]
+    ]
+  },
+  {
+    "id": "power.wind_manipulation",
+    "label": "wind manipulation",
+    "category": "power",
+    "aliases": [
+      "wind manipulation",
+      "wind control",
+      "aerokinesis",
+      "airbender"
+    ],
+    "knowledge": [
+      [
+        "ability.element",
+        "wind"
+      ]
+    ]
+  },
+  {
+    "id": "power.earth_manipulation",
+    "label": "earth manipulation",
+    "category": "power",
+    "aliases": [
+      "earth manipulation",
+      "earth control",
+      "geokinesis",
+      "earthbender"
+    ]
+  },
+  {
+    "id": "power.teleportation",
+    "label": "teleportation",
+    "category": "power",
+    "aliases": [
+      "teleportation",
+      "teleport",
+      "teleporter"
+    ],
+    "knowledge": [
+      [
+        "ability.effect",
+        "teleportation"
+      ]
+    ]
+  },
+  {
+    "id": "power.dimensional_travel",
+    "label": "dimensional travel",
+    "category": "power",
+    "aliases": [
+      "dimensional travel",
+      "interdimensional travel"
+    ]
+  },
+  {
+    "id": "power.time_manipulation",
+    "label": "time manipulation",
+    "category": "power",
+    "aliases": [
+      "time manipulation",
+      "chronokinesis"
+    ]
+  },
+  {
+    "id": "power.time_stop",
+    "label": "time stop",
+    "category": "power",
+    "aliases": [
+      "time stop",
+      "stopping time"
+    ],
+    "parents": [
+      "power.time_manipulation"
+    ]
+  },
+  {
+    "id": "power.time_travel",
+    "label": "time travel",
+    "category": "power",
+    "aliases": [
+      "time travel"
+    ]
+  },
+  {
+    "id": "power.spatial_manipulation",
+    "label": "spatial manipulation",
+    "category": "power",
+    "aliases": [
+      "spatial manipulation",
+      "space manipulation"
+    ]
+  },
+  {
+    "id": "power.telekinesis",
+    "label": "telekinesis",
+    "category": "power",
+    "aliases": [
+      "telekinesis",
+      "telekinetic"
+    ]
+  },
+  {
+    "id": "power.telepathy",
+    "label": "telepathy",
+    "category": "power",
+    "aliases": [
+      "telepathy",
+      "telepath"
+    ],
+    "knowledge": [
+      [
+        "ability.effect",
+        "telepathy"
+      ]
+    ]
+  },
+  {
+    "id": "power.mind_reading",
+    "label": "mind reading",
+    "category": "power",
+    "aliases": [
+      "mind reading",
+      "mind reader"
+    ]
+  },
+  {
+    "id": "power.mind_control",
+    "label": "mind control",
+    "category": "power",
+    "aliases": [
+      "mind control"
+    ]
+  },
+  {
+    "id": "power.precognition",
+    "label": "precognition",
+    "category": "power",
+    "aliases": [
+      "precognition",
+      "precog"
+    ]
+  },
+  {
+    "id": "power.energy_projection",
+    "label": "energy projection",
+    "category": "power",
+    "aliases": [
+      "energy projection"
+    ]
+  },
+  {
+    "id": "power.energy_absorption",
+    "label": "energy absorption",
+    "category": "power",
+    "aliases": [
+      "energy absorption"
+    ]
+  },
+  {
+    "id": "power.energy_manipulation",
+    "label": "energy manipulation",
+    "category": "power",
+    "aliases": [
+      "energy manipulation"
+    ]
+  },
+  {
+    "id": "power.barrier",
+    "label": "barriers",
+    "category": "power",
+    "aliases": [
+      "barrier",
+      "barriers"
+    ]
+  },
+  {
+    "id": "power.regeneration",
+    "label": "regeneration",
+    "category": "power",
+    "aliases": [
+      "regeneration",
+      "healing factor",
+      "regenerative healing"
+    ]
+  },
+  {
+    "id": "power.immortality",
+    "label": "immortality",
+    "category": "power",
+    "aliases": [
+      "immortality",
+      "immortal",
+      "immortality in fiction"
+    ]
+  },
+  {
+    "id": "power.shapeshifting",
+    "label": "shapeshifting",
+    "category": "power",
+    "aliases": [
+      "shapeshifting",
+      "shapeshifter",
+      "shapeshift"
+    ]
+  },
+  {
+    "id": "power.enhanced_senses",
+    "label": "enhanced senses",
+    "category": "power",
+    "aliases": [
+      "enhanced senses",
+      "superhuman senses"
+    ]
+  },
+  {
+    "id": "power.flight",
+    "label": "flight",
+    "category": "power",
+    "aliases": [
+      "flight",
+      "flying",
+      "can fly"
+    ]
+  },
+  {
+    "id": "power.invisibility",
+    "label": "invisibility",
+    "category": "power",
+    "aliases": [
+      "invisibility",
+      "invisible"
+    ]
+  },
+  {
+    "id": "power.possession",
+    "label": "possession",
+    "category": "power",
+    "aliases": [
+      "possession"
+    ],
+    "sourceBindings": [
+      "http://mediagraph.link/vndb/trait/1288"
+    ],
+    "knowledge": [
+      [
+        "profile.activity",
+        "possession"
+      ]
+    ]
+  },
+  {
+    "id": "power.necromancy",
+    "label": "necromancy",
+    "category": "power",
+    "aliases": [
+      "necromancy"
+    ]
+  },
+  {
+    "id": "power.soul_manipulation",
+    "label": "soul manipulation",
+    "category": "power",
+    "aliases": [
+      "soul manipulation"
+    ]
+  },
+  {
+    "id": "power.martial_arts",
+    "label": "martial arts",
+    "category": "power",
+    "aliases": [
+      "martial arts",
+      "unarmed fighting"
+    ]
+  },
+  {
+    "id": "power.super_strength",
+    "label": "superhuman strength",
+    "category": "power",
+    "aliases": [
+      "superhuman strength",
+      "superstrength",
+      "super strength"
+    ],
+    "knowledge": [
+      [
+        "ability.effect",
+        "superhuman_strength"
+      ]
+    ]
+  },
+  {
+    "id": "power.super_speed",
+    "label": "superhuman speed",
+    "category": "power",
+    "aliases": [
+      "superhuman speed",
+      "superspeed",
+      "super speed"
+    ]
+  },
+  {
+    "id": "power.super_reflexes",
+    "label": "superhuman reflexes",
+    "category": "power",
+    "aliases": [
+      "superhuman reflexes",
+      "enhanced reflexes",
+      "superhuman agility / reflexes"
+    ]
+  },
+  {
+    "id": "power.invulnerability",
+    "label": "invulnerability",
+    "category": "power",
+    "aliases": [
+      "invulnerability"
+    ]
+  },
+  {
+    "id": "power.damage_resistance",
+    "label": "damage resistance",
+    "category": "power",
+    "aliases": [
+      "damage resistance",
+      "superhuman durability"
+    ]
+  },
+  {
+    "id": "power.explosions",
+    "label": "explosions",
+    "category": "power",
+    "aliases": [
+      "explosion manipulation",
+      "explosions"
+    ]
+  },
+  {
+    "id": "power.poison_manipulation",
+    "label": "poison manipulation",
+    "category": "power",
+    "aliases": [
+      "poison manipulation",
+      "poison control",
+      "toxikinesis"
+    ]
+  },
+  {
+    "id": "power.sound_manipulation",
+    "label": "sound manipulation",
+    "category": "power",
+    "aliases": [
+      "sound manipulation",
+      "sound control",
+      "sonokinesis"
+    ]
+  },
+  {
+    "id": "weapon.machine_gun",
+    "label": "machine guns",
+    "category": "weapon",
+    "aliases": [
+      "machine gun",
+      "machine guns"
+    ],
+    "parents": [
+      "weapon.firearm"
+    ]
+  },
+  {
+    "id": "weapon.submachine_gun",
+    "label": "submachine guns",
+    "category": "weapon",
+    "aliases": [
+      "submachine gun",
+      "submachine guns"
+    ],
+    "parents": [
+      "weapon.firearm"
+    ]
+  },
+  {
+    "id": "weapon.minigun",
+    "label": "miniguns",
+    "category": "weapon",
+    "aliases": [
+      "minigun",
+      "miniguns"
+    ],
+    "parents": [
+      "weapon.machine_gun"
+    ]
+  },
+  {
+    "id": "weapon.greatsword",
+    "label": "greatswords",
+    "category": "weapon",
+    "aliases": [
+      "greatsword",
+      "greatswords"
+    ],
+    "parents": [
+      "weapon.sword"
+    ]
+  },
+  {
+    "id": "weapon.longsword",
+    "label": "longswords",
+    "category": "weapon",
+    "aliases": [
+      "longsword",
+      "longswords"
+    ],
+    "parents": [
+      "weapon.sword"
+    ]
+  },
+  {
+    "id": "weapon.rapier",
+    "label": "rapiers",
+    "category": "weapon",
+    "aliases": [
+      "rapier",
+      "rapiers"
+    ],
+    "parents": [
+      "weapon.sword"
+    ]
+  },
+  {
+    "id": "weapon.saber",
+    "label": "sabers",
+    "category": "weapon",
+    "aliases": [
+      "saber",
+      "sabers"
+    ],
+    "parents": [
+      "weapon.sword"
+    ]
+  },
+  {
+    "id": "weapon.ninjato",
+    "label": "ninjato",
+    "category": "weapon",
+    "aliases": [
+      "ninjato"
+    ],
+    "parents": [
+      "weapon.sword"
+    ]
+  },
+  {
+    "id": "weapon.nodachi",
+    "label": "nodachi",
+    "category": "weapon",
+    "aliases": [
+      "nodachi",
+      "no-dachi"
+    ],
+    "parents": [
+      "weapon.sword"
+    ]
+  },
+  {
+    "id": "weapon.handgun",
+    "label": "handguns",
+    "category": "weapon",
+    "aliases": [
+      "handgun",
+      "handguns"
+    ],
+    "parents": [
+      "weapon.firearm"
+    ]
+  },
+  {
+    "id": "power.force_field",
+    "label": "force fields",
+    "category": "power",
+    "aliases": [
+      "force field",
+      "force fields"
+    ],
+    "parents": [
+      "power.barrier"
+    ]
+  },
+  {
+    "id": "power.benevolent_possession",
+    "label": "benevolent possession",
+    "category": "power",
+    "aliases": [
+      "benevolent possession"
+    ],
+    "parents": [
+      "power.possession"
+    ],
+    "sourceBindings": [
+      "http://mediagraph.link/vndb/trait/1289"
+    ],
+    "knowledge": [
+      [
+        "profile.activity",
+        "benevolent_possession"
+      ]
+    ]
+  },
+  {
+    "id": "power.malevolent_possession",
+    "label": "malevolent possession",
+    "category": "power",
+    "aliases": [
+      "malevolent possession"
+    ],
+    "parents": [
+      "power.possession"
+    ],
+    "sourceBindings": [
+      "http://mediagraph.link/vndb/trait/1290"
+    ],
+    "knowledge": [
+      [
+        "profile.activity",
+        "malevolent_possession"
+      ]
+    ]
+  },
+  {
+    "id": "power.hypnotism",
+    "label": "hypnotism",
+    "category": "power",
+    "aliases": [
+      "hypnotism",
+      "hypnosis"
+    ],
+    "sourceBindings": [
+      "http://mediagraph.link/vndb/trait/266"
+    ],
+    "knowledge": [
+      [
+        "profile.activity",
+        "hypnotism"
+      ]
+    ]
+  }
+]
