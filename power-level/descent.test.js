@@ -75,7 +75,13 @@ test('browser and server share the same pinned schedule and new question bank',(
  assert.deepEqual([...november25],D.select([...bank,...require('./descent-questions')],'2026-11-25'));
  const november27=vm.runInContext("PowerLevelDescent.select([...POWER_LEVEL_QUESTIONS,...PowerLevelDescentQuestions],'2026-11-27')",context);
  assert.deepEqual([...november27],D.select([...bank,...require('./descent-questions')],'2026-11-27'));
- assert.throws(()=>D.select([...bank,...require('./descent-questions')],'2026-11-29'),/Missing assignment/);
+ const november29=vm.runInContext("PowerLevelDescent.select([...POWER_LEVEL_QUESTIONS,...PowerLevelDescentQuestions],'2026-11-29')",context);
+ assert.deepEqual([...november29],D.select([...bank,...require('./descent-questions')],'2026-11-29'));
+ const assignments=require('./descent-assignments').assignments;
+ assert.deepEqual([...november29],assignments['2026-11-29']);
+ const last=Object.keys(assignments).sort().at(-1);
+ const next=new Date(Date.parse(last+'T00:00:00Z')+864e5).toISOString().slice(0,10);
+ assert.throws(()=>D.select([...bank,...require('./descent-questions')],next),/Missing assignment/);
 });
 
 test('Toronto midnight changes the day across daylight saving time',()=>{
