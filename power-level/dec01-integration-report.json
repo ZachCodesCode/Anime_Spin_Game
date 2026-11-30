@@ -1,0 +1,262 @@
+[
+  {
+    "mode": "ascent",
+    "id": "timed-v4-wide-ascent-21-heavy-weapons",
+    "question": "Name any anime character who fights with a hammer, axe, club or mace.",
+    "original": 19,
+    "added": 185,
+    "excluded": 16,
+    "final": 204,
+    "exclusion_reasons": {
+      "merged_with_existing_identity": 1,
+      "existing_canonical_or_alias_match": 15
+    },
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Fodder": 6,
+      "Side Character": 23,
+      "Rare": 117,
+      "Limit Break": 1,
+      "Deep Cut": 57
+    }
+  },
+  {
+    "mode": "ascent",
+    "id": "timed-v4-wide-ascent-21-armour",
+    "question": "Name any anime character who wears armour.",
+    "original": 38,
+    "added": 792,
+    "excluded": 21,
+    "final": 830,
+    "exclusion_reasons": {
+      "existing_canonical_or_alias_match": 19,
+      "merged_with_existing_identity": 2
+    },
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Fodder": 12,
+      "Side Character": 45,
+      "Rare": 400,
+      "Limit Break": 1,
+      "Deep Cut": 372
+    }
+  },
+  {
+    "mode": "ascent",
+    "id": "timed-v4-wide-ascent-21-2010s",
+    "question": "Name any anime that first aired in the 2010s.",
+    "original": 91,
+    "added": 2088,
+    "excluded": 0,
+    "final": 2179,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Fodder": 253,
+      "Side Character": 690,
+      "Rare": 699,
+      "Limit Break": 1,
+      "Deep Cut": 536
+    }
+  },
+  {
+    "mode": "ascent",
+    "id": "timed-v4-wide-ascent-21-regeneration",
+    "question": "Name any anime character who can regenerate from injuries.",
+    "original": 44,
+    "added": 201,
+    "excluded": 11,
+    "final": 245,
+    "exclusion_reasons": {
+      "existing_canonical_or_alias_match": 11
+    },
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Fodder": 9,
+      "Side Character": 53,
+      "Rare": 118,
+      "Limit Break": 1,
+      "Deep Cut": 64
+    }
+  },
+  {
+    "mode": "ascent",
+    "id": "timed-v4-wide-ascent-21-transformations",
+    "question": "Name any transformation or power-up form from any anime.",
+    "original": 49,
+    "added": 251,
+    "excluded": 0,
+    "final": 300,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Fodder": 18,
+      "Side Character": 76,
+      "Rare": 142,
+      "Limit Break": 1,
+      "Deep Cut": 63
+    }
+  },
+  {
+    "mode": "ascent",
+    "id": "timed-v4-wide-ascent-21-harem",
+    "question": "Name any harem anime.",
+    "original": 31,
+    "added": 472,
+    "excluded": 0,
+    "final": 503,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Fodder": 46,
+      "Side Character": 183,
+      "Rare": 213,
+      "Limit Break": 1,
+      "Deep Cut": 60
+    }
+  },
+  {
+    "mode": "ascent",
+    "id": "timed-v4-wide-ascent-21-reformed-villains",
+    "question": "Name any anime character who was a villain and later became an ally.",
+    "original": 57,
+    "added": 68,
+    "excluded": 0,
+    "final": 125,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Fodder": 13,
+      "Side Character": 56,
+      "Rare": 42,
+      "Limit Break": 1,
+      "Deep Cut": 13
+    }
+  },
+  {
+    "mode": "descent",
+    "id": "timed-v4-descent-12-deities",
+    "question": "Name any anime god or goddess.",
+    "original": 41,
+    "added": 123,
+    "excluded": 0,
+    "final": 164,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Limit Break": 1,
+      "Deep Cut": 4,
+      "Rare": 20,
+      "Side Character": 54,
+      "Fodder": 85
+    }
+  },
+  {
+    "mode": "descent",
+    "id": "timed-v4-descent-12-bounty-hunters",
+    "question": "Name any anime mercenary or bounty hunter.",
+    "original": 30,
+    "added": 116,
+    "excluded": 0,
+    "final": 146,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Limit Break": 1,
+      "Deep Cut": 5,
+      "Rare": 13,
+      "Side Character": 39,
+      "Fodder": 88
+    }
+  },
+  {
+    "mode": "descent",
+    "id": "timed-v4-descent-12-colour-titles",
+    "question": "Name any anime with a colour in its English title.",
+    "original": 31,
+    "added": 198,
+    "excluded": 0,
+    "final": 229,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Limit Break": 1,
+      "Deep Cut": 16,
+      "Rare": 68,
+      "Side Character": 97,
+      "Fodder": 47
+    }
+  },
+  {
+    "mode": "descent",
+    "id": "timed-v4-descent-12-mind-control",
+    "question": "Name any anime character who can control minds.",
+    "original": 21,
+    "added": 54,
+    "excluded": 0,
+    "final": 75,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Limit Break": 1,
+      "Deep Cut": 6,
+      "Rare": 19,
+      "Side Character": 29,
+      "Fodder": 20
+    }
+  },
+  {
+    "mode": "descent",
+    "id": "timed-v4-descent-12-foods",
+    "question": "Name any food or dish from an anime.",
+    "original": 28,
+    "added": 200,
+    "excluded": 0,
+    "final": 228,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Limit Break": 1,
+      "Deep Cut": 3,
+      "Rare": 19,
+      "Side Character": 55,
+      "Fodder": 150
+    }
+  },
+  {
+    "mode": "descent",
+    "id": "timed-v4-descent-12-school-clubs",
+    "question": "Name any anime about a school club that isn't a sports team.",
+    "original": 20,
+    "added": 117,
+    "excluded": 0,
+    "final": 137,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Limit Break": 1,
+      "Deep Cut": 18,
+      "Rare": 50,
+      "Side Character": 50,
+      "Fodder": 18
+    }
+  },
+  {
+    "mode": "descent",
+    "id": "timed-v4-descent-12-demon-hunters",
+    "question": "Name any anime demon hunter or exorcist.",
+    "original": 39,
+    "added": 92,
+    "excluded": 0,
+    "final": 131,
+    "exclusion_reasons": {},
+    "aliases_omitted_due_to_collision": 0,
+    "rarity_tiers": {
+      "Limit Break": 1,
+      "Deep Cut": 9,
+      "Rare": 27,
+      "Side Character": 52,
+      "Fodder": 42
+    }
+  }
+]
