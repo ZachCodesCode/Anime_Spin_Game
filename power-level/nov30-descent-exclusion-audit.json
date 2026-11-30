@@ -1,0 +1,154 @@
+[
+  {
+    "id": "timed-v4-descent-11-orphans",
+    "additional": 12,
+    "remaining_exclusions": {
+      "likely_wrong_or_unsupported": 16,
+      "orphan_identity_unresolved": 22
+    },
+    "examples": {
+      "likely_wrong_or_unsupported": [
+        "Amanda",
+        "Broly",
+        "Bronya Zaychik"
+      ],
+      "orphan_identity_unresolved": [
+        "Chester Barklight",
+        "Chizuko Mikamo",
+        "Haruo Sakaki"
+      ]
+    }
+  },
+  {
+    "id": "timed-v4-descent-11-super-speed",
+    "additional": 0,
+    "remaining_exclusions": {
+      "not_positive_held_candidate": 30,
+      "not_in_target_four_banks": 8,
+      "likely_wrong_or_unsupported": 6
+    },
+    "examples": {
+      "not_positive_held_candidate": [
+        "A (Third Raikage)",
+        "All Might",
+        "Blueno"
+      ],
+      "not_in_target_four_banks": [
+        "Byakuya Kuchiki",
+        "Hajime",
+        "Happy"
+      ],
+      "likely_wrong_or_unsupported": [
+        "Hit",
+        "Marilyn Carrey",
+        "Masaru Hanashima"
+      ]
+    }
+  },
+  {
+    "id": "timed-v4-descent-11-virtual-worlds",
+    "additional": 11,
+    "remaining_exclusions": {
+      "likely_wrong_or_unsupported": 64,
+      "virtual_world_scope_unresolved": 6
+    },
+    "examples": {
+      "likely_wrong_or_unsupported": [
+        ".hack//Liminality",
+        "And you thought there is never a girl online?",
+        "Armor Shop for Ladies & Gentlemen Flips the Script"
+      ],
+      "virtual_world_scope_unresolved": [
+        "Digimon Fusion",
+        "Don't Call Us a Junk Game!",
+        "Dragon Collection"
+      ]
+    }
+  },
+  {
+    "id": "timed-v4-descent-11-hybrids",
+    "additional": 0,
+    "remaining_exclusions": {
+      "not_in_target_four_banks": 19,
+      "likely_wrong_or_unsupported": 21,
+      "not_positive_held_candidate": 20
+    },
+    "examples": {
+      "not_in_target_four_banks": [
+        "Akeno Himejima",
+        "Arche Klaine",
+        "Charlotte Amande"
+      ],
+      "likely_wrong_or_unsupported": [
+        "Alleyne",
+        "Batou",
+        "Hakka Don"
+      ],
+      "not_positive_held_candidate": [
+        "Chimney",
+        "Darius",
+        "Eto Yoshimura"
+      ]
+    }
+  },
+  {
+    "id": "timed-v4-descent-11-mecha",
+    "additional": 55,
+    "remaining_exclusions": {
+      "likely_wrong_or_unsupported": 79
+    },
+    "examples": {
+      "likely_wrong_or_unsupported": [
+        "AirMan",
+        "Allegro",
+        "Amakase Miharu"
+      ]
+    }
+  },
+  {
+    "id": "timed-v4-descent-11-originals",
+    "additional": 117,
+    "remaining_exclusions": {
+      "likely_wrong_or_unsupported": 145,
+      "original_work_or_format_unresolved": 306
+    },
+    "examples": {
+      "likely_wrong_or_unsupported": [
+        "\"Uchuu Senkan Yamato\" to Iu Jidai: Seireki 2202-nen no Sentaku",
+        "Adesugata Mahou no Sannin Musume",
+        "Aikatsu Stars! Movie"
+      ],
+      "original_work_or_format_unresolved": [
+        ".hack//roots",
+        ".hack//Sign",
+        "1/100 RICE Planting"
+      ]
+    }
+  },
+  {
+    "id": "timed-v4-descent-11-shadow-powers",
+    "additional": 0,
+    "remaining_exclusions": {
+      "likely_wrong_or_unsupported": 10,
+      "not_positive_held_candidate": 17,
+      "not_in_target_four_banks": 5
+    },
+    "examples": {
+      "likely_wrong_or_unsupported": [
+        "Ai Enma",
+        "Chikage",
+        "Hades"
+      ],
+      "not_positive_held_candidate": [
+        "Alessi",
+        "Brain",
+        "Chandler"
+      ],
+      "not_in_target_four_banks": [
+        "Koichi Kimura",
+        "Rui Hachiouji",
+        "Souei"
+      ]
+    }
+  }
+]
