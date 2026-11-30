@@ -1,0 +1,184 @@
+[
+  {
+    "id": "timed-v4-wide-ascent-20-epithet",
+    "mode": "ascent",
+    "original": 49,
+    "added": 343,
+    "excluded": 13,
+    "final": 392,
+    "reasons": {
+      "flagged_or_held": 11,
+      "existing_or_canonical_collision": 2
+    },
+    "aliases_added": 0
+  },
+  {
+    "id": "timed-v4-wide-ascent-20-knights",
+    "mode": "ascent",
+    "original": 45,
+    "added": 272,
+    "excluded": 87,
+    "final": 317,
+    "reasons": {
+      "flagged_or_held": 51,
+      "existing_or_canonical_collision": 36
+    },
+    "aliases_added": 61
+  },
+  {
+    "id": "timed-v4-wide-ascent-20-2000s",
+    "mode": "ascent",
+    "original": 84,
+    "added": 1200,
+    "excluded": 299,
+    "final": 1284,
+    "reasons": {
+      "single_snapshot_title": 174,
+      "flagged_or_held": 55,
+      "existing_or_canonical_collision": 70
+    },
+    "aliases_added": 536
+  },
+  {
+    "id": "timed-v4-wide-ascent-20-revived",
+    "mode": "ascent",
+    "original": 40,
+    "added": 193,
+    "excluded": 13,
+    "final": 233,
+    "reasons": {
+      "flagged_or_held": 12,
+      "existing_or_canonical_collision": 1
+    },
+    "aliases_added": 3
+  },
+  {
+    "id": "timed-v4-wide-ascent-20-special-moves",
+    "mode": "ascent",
+    "original": 74,
+    "added": 1567,
+    "excluded": 695,
+    "final": 1641,
+    "reasons": {
+      "weak_scope_evidence": 665,
+      "existing_or_canonical_collision": 30
+    },
+    "aliases_added": 28
+  },
+  {
+    "id": "timed-v4-wide-ascent-20-psych-thriller",
+    "mode": "ascent",
+    "original": 39,
+    "added": 312,
+    "excluded": 41,
+    "final": 351,
+    "reasons": {
+      "flagged_or_held": 14,
+      "existing_or_canonical_collision": 27
+    },
+    "aliases_added": 11
+  },
+  {
+    "id": "timed-v4-wide-ascent-20-captains",
+    "mode": "ascent",
+    "original": 69,
+    "added": 417,
+    "excluded": 19,
+    "final": 486,
+    "reasons": {
+      "flagged_or_held": 2,
+      "existing_or_canonical_collision": 17
+    },
+    "aliases_added": 1
+  },
+  {
+    "id": "timed-v4-descent-11-orphans",
+    "mode": "descent",
+    "original": 56,
+    "added": 0,
+    "excluded": 50,
+    "final": 56,
+    "reasons": {
+      "flagged_or_held": 50
+    },
+    "aliases_added": 0
+  },
+  {
+    "id": "timed-v4-descent-11-super-speed",
+    "mode": "descent",
+    "original": 28,
+    "added": 21,
+    "excluded": 44,
+    "final": 49,
+    "reasons": {
+      "secondary_context_only": 27,
+      "weak_scope_evidence": 5,
+      "flagged_or_held": 12
+    },
+    "aliases_added": 21
+  },
+  {
+    "id": "timed-v4-descent-11-virtual-worlds",
+    "mode": "descent",
+    "original": 17,
+    "added": 0,
+    "excluded": 81,
+    "final": 17,
+    "reasons": {
+      "flagged_or_held": 81
+    },
+    "aliases_added": 0
+  },
+  {
+    "id": "timed-v4-descent-11-hybrids",
+    "mode": "descent",
+    "original": 31,
+    "added": 25,
+    "excluded": 60,
+    "final": 56,
+    "reasons": {
+      "secondary_context_only": 22,
+      "flagged_or_held": 30,
+      "weak_scope_evidence": 8
+    },
+    "aliases_added": 15
+  },
+  {
+    "id": "timed-v4-descent-11-mecha",
+    "mode": "descent",
+    "original": 52,
+    "added": 0,
+    "excluded": 134,
+    "final": 52,
+    "reasons": {
+      "flagged_or_held": 134
+    },
+    "aliases_added": 0
+  },
+  {
+    "id": "timed-v4-descent-11-originals",
+    "mode": "descent",
+    "original": 59,
+    "added": 0,
+    "excluded": 568,
+    "final": 59,
+    "reasons": {
+      "flagged_or_held": 568
+    },
+    "aliases_added": 0
+  },
+  {
+    "id": "timed-v4-descent-11-shadow-powers",
+    "mode": "descent",
+    "original": 23,
+    "added": 8,
+    "excluded": 32,
+    "final": 31,
+    "reasons": {
+      "flagged_or_held": 13,
+      "secondary_context_only": 17,
+      "weak_scope_evidence": 2
+    },
+    "aliases_added": 5
+  }
+]

@@ -3101,5 +3101,361 @@ questions.push(...[
  {"id":"timed-v4-descent-16-magic-schools","anime":"mixed","category":"Any anime","text":"Name any anime set at a school of magic.","note":"Students learn magic or supernatural skills at a school or academy","since":"2026-12-05","descent":"title","conceptId":"dec5-magic-schools","top":"Little Witch Academia","answers":[{"name":"Little Witch Academia","rarity":0,"aliases":[]},{"name":"The Irregular at Magic High School","rarity":10,"aliases":["Mahouka","Mahouka Koukou no Rettousei"]},{"name":"Mashle","rarity":10,"aliases":["Mashle: Magic and Muscles"]},{"name":"Blue Exorcist","rarity":10,"aliases":["Ao no Exorcist"]},{"name":"The Misfit of Demon King Academy","rarity":28,"aliases":["Misfit of Demon King Academy"]},{"name":"The Asterisk War","rarity":28,"aliases":["Asterisk War"]},{"name":"Chivalry of a Failed Knight","rarity":28,"aliases":["Rakudai Kishi no Cavalry"]},{"name":"Akashic Records of Bastard Magic Instructor","rarity":28,"aliases":["Akashic Records"]},{"name":"Trinity Seven","rarity":28,"aliases":[]},{"name":"The Familiar of Zero","rarity":28,"aliases":["Zero no Tsukaima"]},{"name":"Wistoria: Wand and Sword","rarity":28,"aliases":["Wistoria"]},{"name":"Negima!","rarity":30,"aliases":["Mahou Sensei Negima"]},{"name":"The Ancient Magus' Bride","rarity":48,"aliases":["Mahoutsukai no Yome"]},{"name":"The Greatest Demon Lord Is Reborn as a Typical Nobody","rarity":48,"aliases":[]},{"name":"Witchcraft Works","rarity":55,"aliases":[]}]},
  {"id":"timed-v4-descent-16-split-personality","anime":"mixed","category":"Any anime","text":"Name any anime character with a split personality or second self.","note":"Shares their body with another personality or consciousness","since":"2026-12-05","descent":"char","conceptId":"dec5-split-personality","top":"Yugi Muto","answers":[{"name":"Yugi Muto","rarity":0,"aliases":["Yami Yugi","Atem"]},{"name":"Ryou Bakura","rarity":10,"aliases":["Yami Bakura","Bakura"]},{"name":"Marik Ishtar","rarity":10,"aliases":["Malik Ishtar","Yami Marik"]},{"name":"Ken Kaneki","rarity":10,"aliases":["Haise Sasaki","Kaneki"]},{"name":"Diavolo","rarity":28,"aliases":["Doppio","Vinegar Doppio"]},{"name":"Lucy","rarity":28,"aliases":["Nyu"]},{"name":"Yuji Itadori","rarity":28,"aliases":["Yuji"]},{"name":"Shiki Ryougi","rarity":48,"aliases":["Shiki"]},{"name":"Shigeo Kageyama","rarity":48,"aliases":["Mob"]},{"name":"Ichigo Kurosaki","rarity":28,"aliases":["Ichigo"]}]}
 ]);
+
+// November 30 CSV expansion: approved source rarities, with held and conflicting rows excluded.
+const NOV30_ANSWER_ADDITIONS={
+  "timed-v4-descent-11-super-speed": [
+    {
+      "name": "Achilles",
+      "rarity": 50,
+      "aliases": [
+        "Rider of Red"
+      ]
+    },
+    {
+      "name": "Burter",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Captain Kuro",
+      "rarity": 45,
+      "aliases": [
+        "Kuro",
+        "Kuro of a Hundred Plans"
+      ]
+    },
+    {
+      "name": "Cavendish",
+      "rarity": 65,
+      "aliases": [
+        "Hakuba",
+        "White Horse Cavendish"
+      ]
+    },
+    {
+      "name": "Dyspo",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Gale Wind",
+      "rarity": 55,
+      "aliases": [
+        "Tempest Wind"
+      ]
+    },
+    {
+      "name": "Haku",
+      "rarity": 42,
+      "aliases": []
+    },
+    {
+      "name": "Hellfire Flame",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Iwao Oguro",
+      "rarity": 65,
+      "aliases": [
+        "Knuckleduster",
+        "O'Clock"
+      ]
+    },
+    {
+      "name": "Keigo Takami",
+      "rarity": 30,
+      "aliases": [
+        "Hawks"
+      ]
+    },
+    {
+      "name": "Koro-sensei",
+      "rarity": 26,
+      "aliases": []
+    },
+    {
+      "name": "Mash Burnedead",
+      "rarity": 20,
+      "aliases": [
+        "Mash"
+      ]
+    },
+    {
+      "name": "Naobito Zenin",
+      "rarity": 82,
+      "aliases": [
+        "Naobito"
+      ]
+    },
+    {
+      "name": "Naruto Uzumaki",
+      "rarity": 22,
+      "aliases": [
+        "Naruto"
+      ]
+    },
+    {
+      "name": "Patry",
+      "rarity": 42,
+      "aliases": [
+        "Patolli",
+        "Patri"
+      ]
+    },
+    {
+      "name": "Sanji",
+      "rarity": 25,
+      "aliases": [
+        "Vinsmoke Sanji"
+      ]
+    },
+    {
+      "name": "Shadow the Hedgehog",
+      "rarity": 48,
+      "aliases": [
+        "Shadow Hedgehog"
+      ]
+    },
+    {
+      "name": "Shisui Uchiha",
+      "rarity": 48,
+      "aliases": [
+        "Shisui",
+        "Shisui of the Body Flicker"
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "rarity": 55,
+      "aliases": [
+        "Sonic Hedgehog"
+      ]
+    },
+    {
+      "name": "Top Bull Sparx",
+      "rarity": 82,
+      "aliases": [
+        "Top"
+      ]
+    },
+    {
+      "name": "Turbo Granny",
+      "rarity": 65,
+      "aliases": [
+        "Turbo Baa-chan"
+      ]
+    }
+  ],
+  "timed-v4-descent-11-hybrids": [
+    {
+      "name": "Akihito Kanbara",
+      "rarity": 48,
+      "aliases": [
+        "Akihito"
+      ]
+    },
+    {
+      "name": "Bartholomew Kuma",
+      "rarity": 51,
+      "aliases": [
+        "Kuma"
+      ]
+    },
+    {
+      "name": "Blade",
+      "rarity": 65,
+      "aliases": [
+        "Eric Brooks"
+      ]
+    },
+    {
+      "name": "Charlotte Smoothie",
+      "rarity": 75,
+      "aliases": [
+        "Smoothie"
+      ]
+    },
+    {
+      "name": "Charmy Pappitson",
+      "rarity": 45,
+      "aliases": [
+        "Charmy"
+      ]
+    },
+    {
+      "name": "Clare",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Dante",
+      "rarity": 28,
+      "aliases": []
+    },
+    {
+      "name": "Dellinger",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Deneve",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Falin Touden",
+      "rarity": 50,
+      "aliases": [
+        "Falin"
+      ]
+    },
+    {
+      "name": "Frederica Baumann",
+      "rarity": 68,
+      "aliases": [
+        "Frederica"
+      ]
+    },
+    {
+      "name": "Galatea",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Garfiel Tinsel",
+      "rarity": 82,
+      "aliases": [
+        "Garfiel",
+        "Garfiel Tinzel"
+      ]
+    },
+    {
+      "name": "Helen",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Hiyori Iki",
+      "rarity": 30,
+      "aliases": [
+        "Hiyori"
+      ]
+    },
+    {
+      "name": "Ichika Kaneki",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Ikoma",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Irene",
+      "rarity": 50,
+      "aliases": [
+        "Ilena"
+      ]
+    },
+    {
+      "name": "Izutsumi",
+      "rarity": 48,
+      "aliases": [
+        "Asebi"
+      ]
+    },
+    {
+      "name": "Marcille Donato",
+      "rarity": 32,
+      "aliases": [
+        "Marcille"
+      ]
+    },
+    {
+      "name": "Miria",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Mumei",
+      "rarity": 50,
+      "aliases": [
+        "Hozumi"
+      ]
+    },
+    {
+      "name": "Nina Tucker",
+      "rarity": 25,
+      "aliases": [
+        "Nina"
+      ]
+    },
+    {
+      "name": "Priscilla",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Teresa",
+      "rarity": 50,
+      "aliases": []
+    }
+  ],
+  "timed-v4-descent-11-shadow-powers": [
+    {
+      "name": "Beatrice",
+      "rarity": 42,
+      "aliases": []
+    },
+    {
+      "name": "Darkrai",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Gajeel Redfox",
+      "rarity": 48,
+      "aliases": [
+        "Gajeel"
+      ]
+    },
+    {
+      "name": "Marshadow",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Queen Beryl",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Queen Metalia",
+      "rarity": 82,
+      "aliases": [
+        "Queen Metallia"
+      ]
+    },
+    {
+      "name": "Shihai Kuroiro",
+      "rarity": 74,
+      "aliases": [
+        "Kuroiro",
+        "Vantablack"
+      ]
+    },
+    {
+      "name": "Sting Eucliffe",
+      "rarity": 65,
+      "aliases": [
+        "Sting"
+      ]
+    }
+  ]
+};
+for(const q of questions)if(NOV30_ANSWER_ADDITIONS[q.id])q.answers.push(...NOV30_ANSWER_ADDITIONS[q.id]);
 if(typeof module!=='undefined')module.exports=questions;else root.PowerLevelDescentQuestions=questions;
 })(globalThis);
