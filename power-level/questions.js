@@ -54388,5 +54388,22782 @@ const DEC01_IDENTITY_MERGES={
   }
 };
 for(const q of bank)if(DEC01_IDENTITY_MERGES[q.id])for(const [name,aliases] of Object.entries(DEC01_IDENTITY_MERGES[q.id])){const answer=q.answers.find(a=>a.name===name);answer.aliases=[...(answer.aliases||[]),...aliases];}
+
+// December 2 owner-approved CSV answers and merged aliases; source rarity is preserved.
+const DEC02_ANSWER_ADDITIONS={
+  "timed-v4-wide-ascent-22-athletes": [
+    {
+      "name": "Adonis Otogari",
+      "rarity": 80,
+      "aliases": [
+        "Otogari Adonis"
+      ]
+    },
+    {
+      "name": "Aira Harune",
+      "rarity": 87,
+      "aliases": []
+    },
+    {
+      "name": "Airi Kashii",
+      "rarity": 80,
+      "aliases": [
+        "Kashii Airi"
+      ]
+    },
+    {
+      "name": "Akane Ryuuzouji",
+      "rarity": 77,
+      "aliases": [
+        "Ryuuzouji Akane"
+      ]
+    },
+    {
+      "name": "Akari Kanzaki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Akiko Ogasawara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Aki Muroto",
+      "rarity": 77,
+      "aliases": [
+        "Muroto Aki"
+      ]
+    },
+    {
+      "name": "Akira Kageura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Akira Nishina",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Akira Shibuya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aki Yamamoto",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Alexander Volg Zangief",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Alexander Yamato",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amagi Hiiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amagi Rinne",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amuro Ninagawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Andy Suzuki",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Anita Kabashima",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Anna Respighi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ann Fukuhara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Anzu Yukimura",
+      "rarity": 77,
+      "aliases": [
+        "Yukimura Anzu"
+      ]
+    },
+    {
+      "name": "Aoba Tsukishima",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Aoyagi Shion",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Asagiri Tatsuya",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Asakura",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Asuna Harukaze",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Atsushi Kimishita",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ayaka Kazamata",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ayami Ooruri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Azuma Satori",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Azusa Hanai",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Azusa Mizumori",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Barga Zachs",
+      "rarity": 90,
+      "aliases": []
+    },
+    {
+      "name": "Bell Renjouji",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Bertille Althusser",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Brooklyn",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Cha-Che",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Chae Kyung",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chiba Kirino",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Chihiro Honda",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Chisato Fujii",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Chitose Akiyama",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Chizuru Sakaki",
+      "rarity": 77,
+      "aliases": [
+        "Sakaki Chizuru"
+      ]
+    },
+    {
+      "name": "Chun-Li",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Chuukou Kyocho",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Daigo Shigeno",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Komori",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Niimi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Date Subaru",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Dennis Johnson",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Dominique Miller",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Dori",
+      "rarity": 88,
+      "aliases": [
+        "Dorry"
+      ]
+    },
+    {
+      "name": "Dunston",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Eiji Date",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Eiji Kanda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eishin Yanagisawa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Eko Miyazaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Elny Tachibana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Emi Hojo",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "En Chikaze",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Eri Nakazawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Eros",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Falco Flashman",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Fani",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Flora Koiwai",
+      "rarity": 80,
+      "aliases": [
+        "Koiwai Flora"
+      ]
+    },
+    {
+      "name": "Frank Foreman",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Furio Suko",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Gabriela Puppy Pozzo",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Genichirou Tara",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Gokajou Satsuki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Goro Honda",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Gou Nagakura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Gura",
+      "rarity": 85,
+      "aliases": [
+        "Guraa"
+      ]
+    },
+    {
+      "name": "Hakaze Kaoru",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hanasaki Akane",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Haruichi Kominato",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hatsune Minase",
+      "rarity": 92,
+      "aliases": [
+        "Minase Hatsune"
+      ]
+    },
+    {
+      "name": "Hayashi",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hayato Urabe",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hayato Yaginuma",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Hazuki Sakurai",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hazuki Yuzuko",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Heath Hasekura",
+      "rarity": 77,
+      "aliases": [
+        "Hasekura Heath"
+      ]
+    },
+    {
+      "name": "Hibiki Asami",
+      "rarity": 85,
+      "aliases": [
+        "Asami Hibiki"
+      ]
+    },
+    {
+      "name": "Hideo Arai",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hideo Kuki",
+      "rarity": 92,
+      "aliases": [
+        "Kuki Hideo"
+      ]
+    },
+    {
+      "name": "Hideo Oominato",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hideyoshi Tanaka",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Hiiragi Takenaka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hikari Nakazato",
+      "rarity": 80,
+      "aliases": [
+        "Nakazato Hikari"
+      ]
+    },
+    {
+      "name": "Himeno Katsuragi",
+      "rarity": 80,
+      "aliases": [
+        "Katsuragi Himeno"
+      ]
+    },
+    {
+      "name": "Himuro Kira",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hirano Hasegawa",
+      "rarity": 77,
+      "aliases": [
+        "Hasegawa Hirano"
+      ]
+    },
+    {
+      "name": "Hiromichi Kojima",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hiromi Oka",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hiromu Tanba",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hiroshige Kunitomo",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Hiroshi Tateno",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hiroyuki Kurusu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hisahito Mizuki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hokazono Rinka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Homare Kagayaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Housei Meitoku",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Hye In",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Icchan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ichijou Karen",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ichino Yanagida",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Igraine Burnett",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Ikaruga Misumi",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Ikki Takeda",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Imai",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Ishiyama",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Isla",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Itabashi Wataru",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ito Suzuno",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Itsuki Takami",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jack",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Jae Eun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "James Shiba",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Jeff Keene",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Jessie Gurtland",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Jin Kazama",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jirou Haibara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jirou Kashiwagi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Joe Gibson Jr",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Joji Takadanobaba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Joutarou Aragaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Judia",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Juna Ariyoshi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Junichi Kawanaka",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Jun'iku Bunjaku",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kagami Konoe",
+      "rarity": 80,
+      "aliases": [
+        "Konoe Kagami"
+      ]
+    },
+    {
+      "name": "Kagami Matsuri",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kagura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kakeru Nohara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanisawa Kinu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kanna Kirishima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanon",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kanon Sheena",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Indou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kappei Sakamoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Karin Shijimi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kasumi Yashiro",
+      "rarity": 85,
+      "aliases": [
+        "Yashiro Kasumi"
+      ]
+    },
+    {
+      "name": "Katsumi Orochi",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Kawabata",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kawashima Noe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kawazoe Tamaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kazuhiko Aikawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kazuki Arisaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazushi Sakuraba",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kei Ayamine",
+      "rarity": 85,
+      "aliases": [
+        "Ayamine Kei"
+      ]
+    },
+    {
+      "name": "Keiichirou Asano",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kei Kamoda",
+      "rarity": 92,
+      "aliases": [
+        "Kamoda Kei"
+      ]
+    },
+    {
+      "name": "Keisuke Tsukidate",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Keito Hasumi",
+      "rarity": 80,
+      "aliases": [
+        "Hasumi Keito"
+      ]
+    },
+    {
+      "name": "Keizou Hakamata",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kelloge",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ken'ichi Hotta",
+      "rarity": 77,
+      "aliases": [
+        "Hotta Ken'ichi"
+      ]
+    },
+    {
+      "name": "Kenji Dobashi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kenji Tomosaka",
+      "rarity": 80,
+      "aliases": [
+        "Tomosaka Kenji"
+      ]
+    },
+    {
+      "name": "Kenryuu Tomosaka",
+      "rarity": 80,
+      "aliases": [
+        "Tomosaka Kenryuu"
+      ]
+    },
+    {
+      "name": "Kenta Doujima",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kenta Kobashi",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Kenta Suetake",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kiichi Ooshiba",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kikusaka Kochou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kiminobu Kogure",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Kinouchi",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kinuho Wannai",
+      "rarity": 78,
+      "aliases": [
+        "Wannai Kinuho"
+      ]
+    },
+    {
+      "name": "Kirino Kousaka",
+      "rarity": 75,
+      "aliases": [
+        "Kousaka Kirino"
+      ]
+    },
+    {
+      "name": "Kiriya Erika",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kitamura Fuuta",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kitano Suomi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kiyomi Kawahara",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kiyotaka Yoshino",
+      "rarity": 80,
+      "aliases": [
+        "Yoshino Kiyotaka"
+      ]
+    },
+    {
+      "name": "Koji Sagara",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Koji Shinomiya",
+      "rarity": 85,
+      "aliases": [
+        "Shinomiya Kouji"
+      ]
+    },
+    {
+      "name": "Kokomi Shiina",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Koko Tsukishima",
+      "rarity": 77,
+      "aliases": [
+        "Tsukishima Koko"
+      ]
+    },
+    {
+      "name": "Konoe Sunao",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Konomiya Tamaki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kotone Sawanatsu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kouchuu Kanshou",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kougai Koufuku",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kouichi Terao",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Tashiro",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Koume Suzukawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Koutarou Watari",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kris Christopher",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kumojacky",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kurogane Otome",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kurusu Fuyukawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kurusu Tomari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kusanagi Hajime",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kuwahara Sayako",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kyosuke Aoi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kyouitsu Ryuugamori",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kyouko Shitou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Lahrri Feldnunt",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Leysritt",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ling Pha Wong",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Lise Kohinata",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Louis Kisaragi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lukeluther Volve",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Maaya Awatsuki",
+      "rarity": 78,
+      "aliases": [
+        "Awatsuki Maaya"
+      ]
+    },
+    {
+      "name": "Maaya Nanako",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mai",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Makio Ikuta",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Daimonji",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Takimoto",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mami",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mammoth Nishi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mamoru",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Maria Momoe",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Maru",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Masaharu Tsuwabuki",
+      "rarity": 80,
+      "aliases": [
+        "Tsuwabuki Masaharu"
+      ]
+    },
+    {
+      "name": "Masa Ikariya",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masami Fujii",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masamune Shichigahama",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Masatoshi Harada",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masayoshi Nikai",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mashiro Tsukiyuki",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Maya Sawai",
+      "rarity": 77,
+      "aliases": [
+        "Sawai Maya"
+      ]
+    },
+    {
+      "name": "Mayuki Kousaka",
+      "rarity": 77,
+      "aliases": [
+        "Kousaka Mayuki"
+      ]
+    },
+    {
+      "name": "Mayumi Himura",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mei Narumiya",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Meiya Mitsurugi",
+      "rarity": 85,
+      "aliases": [
+        "Mitsurugi Meiya"
+      ]
+    },
+    {
+      "name": "Mia Ageha",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Michael Parker",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Michio Okabe",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Midori Takamine",
+      "rarity": 80,
+      "aliases": [
+        "Takamine Midori"
+      ]
+    },
+    {
+      "name": "Miho Saitou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mikejima Madara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Miki Tamase",
+      "rarity": 85,
+      "aliases": [
+        "Tamase Miki"
+      ]
+    },
+    {
+      "name": "Mikoto Shinozaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mikoto Yoroi",
+      "rarity": 85,
+      "aliases": [
+        "Yoroi Mikoto"
+      ]
+    },
+    {
+      "name": "Minami Kawashima",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Minami Yuri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minatsu Amakase",
+      "rarity": 77,
+      "aliases": [
+        "Amakase Minatsu"
+      ]
+    },
+    {
+      "name": "Min Jeong Ho",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mion Takamine",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mirei Shizuoka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Misaki Wakai",
+      "rarity": 88,
+      "aliases": [
+        "Wakai Misaki"
+      ]
+    },
+    {
+      "name": "Mishima",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Misora Ayukawa",
+      "rarity": 80,
+      "aliases": [
+        "Ayukawa Misora"
+      ]
+    },
+    {
+      "name": "Mitsuru Nakano",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mitsuru Tenma",
+      "rarity": 80,
+      "aliases": [
+        "Tenma Mitsuru"
+      ]
+    },
+    {
+      "name": "Miyabi Kaguraza",
+      "rarity": 88,
+      "aliases": [
+        "Kagurazaka Miyabi"
+      ]
+    },
+    {
+      "name": "Miyama",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Miyauchi Lemmy",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Miyazaki Miyako",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Momoko Orizuka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mucardia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Murata Youhei",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mutsuko Sakura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mylandah Alkar Walker",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Nadeshiko Yaeno",
+      "rarity": 80,
+      "aliases": [
+        "Yaeno Nadeshiko"
+      ]
+    },
+    {
+      "name": "Nagayoshi Onagawa",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Naoki Shiratori",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Naomichi Yamada",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Naoyuki Satou",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Naru Ayase",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Natsuhi Takenaka",
+      "rarity": 85,
+      "aliases": [
+        "Takenaka Natsuhi"
+      ]
+    },
+    {
+      "name": "Natsumi Aizawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Neris Filiam",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Nishimura",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Nishioka",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Nobumitsu Kira",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Nome Tatsuhiro",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Nona Yuuki",
+      "rarity": 77,
+      "aliases": [
+        "Yuuki Nona"
+      ]
+    },
+    {
+      "name": "Nora Handa",
+      "rarity": 80,
+      "aliases": [
+        "Handa Nora"
+      ]
+    },
+    {
+      "name": "Nosuri",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Nozomi Kiyokawa",
+      "rarity": 80,
+      "aliases": [
+        "Kiyokawa Nozomi"
+      ]
+    },
+    {
+      "name": "Nya-chan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Otoha Takanashi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Paul Phoenix",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Pedro Rodrigo",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Ran",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Ranah Elwyn Sylphis",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Randy",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Ranmaru Miura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ranmaru Mori",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ranpha Franboise",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Reina Miyama",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ren Mihashi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ria Garnet Juiltyve",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ricardo Martinez",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Rinne Ibara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Rio Amakusa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rizumu Amamiya",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Robin Hood",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Roy",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ruka Kondou",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ryou Mashiba",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Ryouya Misato",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuji Takane",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sadaharu Inui",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Sae",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Saginomiya Saya",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sakaguchi Matsutarou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Saki Kotaka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Saki Nagatsuka",
+      "rarity": 77,
+      "aliases": [
+        "Nagatsuka Saki"
+      ]
+    },
+    {
+      "name": "Saki Nijino",
+      "rarity": 80,
+      "aliases": [
+        "Nijino Saki"
+      ]
+    },
+    {
+      "name": "Sakino Asuka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sakota",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sakurami Kyouko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakuya Mitsurugi",
+      "rarity": 80,
+      "aliases": [
+        "Mitsurugi Sakuya"
+      ]
+    },
+    {
+      "name": "Sanada Akihiko",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sanae Kise",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "San-chan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sanders",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Sarah Dupont",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sara Rukawa",
+      "rarity": 80,
+      "aliases": [
+        "Rukawa Sara"
+      ]
+    },
+    {
+      "name": "Satoshi Houjou",
+      "rarity": 80,
+      "aliases": [
+        "Houjou Satoshi"
+      ]
+    },
+    {
+      "name": "Satoshi Ideguchi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Satou Yoshimi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sayaka Uejima",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Scott Williams",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Seira Kandori",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sendo Kiyoharu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sevan Basha",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shiba Minami",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Shi-chan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shiho Nagumo",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shiki Nishioka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shinji Mizuhashi",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Shino Hajime",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shiratori Aira",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shirokami",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Shiromeguri Meguri",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Shishido Yui",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Shi Yoon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shizuka Tsukubae",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shoichi Imayoshi",
+      "rarity": 86,
+      "aliases": []
+    },
+    {
+      "name": "Shouko Tsuchida",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shou Nakijin",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shoutarou Futaba",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Shuuji Narukami",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Somekawa",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "So Min",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sora Harukawa",
+      "rarity": 80,
+      "aliases": [
+        "Harukawa Sora"
+      ]
+    },
+    {
+      "name": "Souichirou Tachibana",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Steven Jones",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Subaru Akehoshi",
+      "rarity": 80,
+      "aliases": [
+        "Akehoshi Subaru"
+      ]
+    },
+    {
+      "name": "Sukekuni Sou",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Sumika Kagami",
+      "rarity": 85,
+      "aliases": [
+        "Kagami Sumika"
+      ]
+    },
+    {
+      "name": "Sumika Maehara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sumino Kiba",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sumomo Akihime",
+      "rarity": 80,
+      "aliases": [
+        "Akihime Sumomo"
+      ]
+    },
+    {
+      "name": "Susumu Inohara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Suzuka Tomosaka",
+      "rarity": 80,
+      "aliases": [
+        "Tomosaka Suzuka"
+      ]
+    },
+    {
+      "name": "Tachibana Heizou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takafumi Kai",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Takamizawa Jin",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takase Mizuki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Shirooka",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Takaya Abe",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takeru Taiga",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takeshi Yamato",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takumi  Fujiwara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takumi Harada",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tamaki Ishigaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tanya Natipitaddo",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tao Sagahara",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Tarou Kisaragi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tawara",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tazusa Sakurano",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Teena Merkies",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tenez",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tetsuo Minamino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tetsuya Nitobe",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tomas",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Tomo Miyashiro",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tomosaka",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Tooru Rikiishi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tooru Takase",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Tori Himemiya",
+      "rarity": 80,
+      "aliases": [
+        "Himemiya Tori"
+      ]
+    },
+    {
+      "name": "Toru Onizuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toshiya Satou",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Toua Tokuchi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsubaki Takenaka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsukasa Suou",
+      "rarity": 80,
+      "aliases": [
+        "Suou Tsukasa"
+      ]
+    },
+    {
+      "name": "Tsukubae Tomoe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsukushi Tsukamoto",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsuruhime",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsutomu Ishii",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsuzaki Aoba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Uehara Mutsuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wakana Morizono",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Winfield",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Yagi Megumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yako Jinguuji",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yamao Yamada",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yashi Nagomi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yayoi Sawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yoshiki Maeda",
+      "rarity": 77,
+      "aliases": [
+        "Maeda Yoshiki"
+      ]
+    },
+    {
+      "name": "Yoshikuni",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Yoshino",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Yoshiyuki Sakurai",
+      "rarity": 85,
+      "aliases": [
+        "Sakurai Yoshiyuki"
+      ]
+    },
+    {
+      "name": "Youjirou Mutsu",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Youko Sumeragi",
+      "rarity": 80,
+      "aliases": [
+        "Sumeragi Youko"
+      ]
+    },
+    {
+      "name": "Yousuke Fukazawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yugake",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yuji Maruoka",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Yuka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yukari Kamioka",
+      "rarity": 92,
+      "aliases": [
+        "Kamioka Yukari"
+      ]
+    },
+    {
+      "name": "Yukari Koshiki",
+      "rarity": 80,
+      "aliases": [
+        "Koshiki Yukari"
+      ]
+    },
+    {
+      "name": "Yuka Sunada",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yukino Tachibana",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yuki Souya",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yume Asakura",
+      "rarity": 77,
+      "aliases": [
+        "Asakura Yume"
+      ]
+    },
+    {
+      "name": "Yumi Saotome",
+      "rarity": 80,
+      "aliases": [
+        "Saotome Yumi"
+      ]
+    },
+    {
+      "name": "Yumizuka Satsuki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Yuriko Suemune",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yusuke Aoi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yuuichirou Tajima",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Yuuta Usui",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yuzuru Fushimi",
+      "rarity": 80,
+      "aliases": [
+        "Fushimi Yuzuru"
+      ]
+    },
+    {
+      "name": "Acme",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Adachi Taeko",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Afuro Terumi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ageha Kuki",
+      "rarity": 65,
+      "aliases": [
+        "Kuki Ageha"
+      ]
+    },
+    {
+      "name": "Agon Kongou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Aiichiro Nitori",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Ai Nanasaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Aisaka Taiga",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ai Sarue",
+      "rarity": 68,
+      "aliases": [
+        "Sarue Ai"
+      ]
+    },
+    {
+      "name": "Aizawa Yuuichi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akane Masaki",
+      "rarity": 65,
+      "aliases": [
+        "Masaki Akane"
+      ]
+    },
+    {
+      "name": "Akane Owari",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Akane Senri",
+      "rarity": 58,
+      "aliases": [
+        "Senri Akane"
+      ]
+    },
+    {
+      "name": "Akane Suzumiya",
+      "rarity": 68,
+      "aliases": [
+        "Suzumiya Akane"
+      ]
+    },
+    {
+      "name": "Akane Tachibana",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akazawa Yoshirou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Akebi Sasaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Akihiko Harumoto",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akio Furukawa",
+      "rarity": 58,
+      "aliases": [
+        "Furukawa Akio"
+      ]
+    },
+    {
+      "name": "Akira Kagiura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akira Kazama",
+      "rarity": 65,
+      "aliases": [
+        "Kazama Akira"
+      ]
+    },
+    {
+      "name": "Akira Kunimi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Akira Sendoh",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akira Shigeta",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akira Takajou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Akito Horikawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ako Izumi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Akutagawa Jirou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Alexander Grande",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Amamiya Shiina",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Amane Hikaru",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Amane Suou",
+      "rarity": 58,
+      "aliases": [
+        "Suou Amane"
+      ]
+    },
+    {
+      "name": "Amatsu Ida",
+      "rarity": 68,
+      "aliases": [
+        "Ida Amatsu"
+      ]
+    },
+    {
+      "name": "Amemiya Taiyou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ameri Kawai",
+      "rarity": 71,
+      "aliases": [
+        "Kawai Ameri"
+      ]
+    },
+    {
+      "name": "Anastasia Mistina",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Aoi Ogiyama",
+      "rarity": 68,
+      "aliases": [
+        "Ogiyama Aoi"
+      ]
+    },
+    {
+      "name": "Aoi Shima",
+      "rarity": 68,
+      "aliases": [
+        "Shima Aoi"
+      ]
+    },
+    {
+      "name": "Arata Samejima",
+      "rarity": 68,
+      "aliases": [
+        "Samejima Arata"
+      ]
+    },
+    {
+      "name": "Arbell",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Archer",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Archer Hawkins",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Argie Bargie",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Aria Ariake",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Arion Sherwind",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Arisa Kumagai",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Asahina Aoi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Asahina Mikuru",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Asakura Otome",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ashitaka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Asirpa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Assassin",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Asuka Kurashina",
+      "rarity": 68,
+      "aliases": [
+        "Kurashina Asuka"
+      ]
+    },
+    {
+      "name": "Asuma Mayuzumi",
+      "rarity": 68,
+      "aliases": [
+        "Mayuzumi Asuma"
+      ]
+    },
+    {
+      "name": "Atsushi Munakata",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Austin Hobbes",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ayaka Kobayashi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ayaka Uehara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ayako Mitsuzuri",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ayasaki Wakana",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ayase Kasumi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ayase Ruko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ayumu Kadowaki",
+      "rarity": 68,
+      "aliases": [
+        "Kadowaki Ayumu"
+      ]
+    },
+    {
+      "name": "Azusa Kinose",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Balder Hringhorni",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Banri Tsumugi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Bantaro Chiyomatsu",
+      "rarity": 68,
+      "aliases": [
+        "Chiyomatsu Bantarou"
+      ]
+    },
+    {
+      "name": "Bay Laurel",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Beatrix Brehme",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ben Blowton",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Betsuhei Jounan",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Bilal Khalil",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Bobby Shearer",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Borgoff Marcus",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Bruno",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Bryce Withingale",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Buffalo Ushijima",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Bunnoshin Inagi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Caleb Stonewall",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Carlo Sereni",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Carlos Lagarto",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Carlos Rivera",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Chang Su Che",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Charles Riverboat",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Chiaki Morisawa",
+      "rarity": 58,
+      "aliases": [
+        "Morisawa Chiaki"
+      ]
+    },
+    {
+      "name": "Chifumi Satsuki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Chihaya Ootori",
+      "rarity": 68,
+      "aliases": [
+        "Ootori Chihaya"
+      ]
+    },
+    {
+      "name": "Chikage Izumi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Chika Minazuki",
+      "rarity": 68,
+      "aliases": [
+        "Minazuki Chika"
+      ]
+    },
+    {
+      "name": "Chiri Nakazato",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chiyuki",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Chouno",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Christiane Friedrich",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Chris Yuu Takigawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Chronos Fourseasons",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Claire Stanfield",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Claire Thomas",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Claude Beacons",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Coeus Heavens",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Creepy",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Daigo Ikari",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Daikichi Komusubi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Atsumi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Iwashita",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Nagase",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Dakkar Nemo",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Dan Taichi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Darren Lachance",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Dave Quagmire",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "David Samford",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Davy Jones",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Dawson Foxx",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Dean Goddard",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Dolph Hensen",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Doma Umaru",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Dora-rinho",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Doug McArthur",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Drago Hill",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Dylan Keats",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ebina Nana",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Edgar Partinus",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Eiji Nobunishi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Eisaku Ootomo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ejiri",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Emil Nekola",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Emiri Yuuki",
+      "rarity": 65,
+      "aliases": [
+        "Yuuki Emiri"
+      ]
+    },
+    {
+      "name": "Emiya Shirou",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Eos Dawn",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Eric Eagle",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Erich Kremens Ludendorff",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Eva Ushiromiya",
+      "rarity": 68,
+      "aliases": [
+        "Ushiromiya Eva"
+      ]
+    },
+    {
+      "name": "Falcao Da Silva",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Feena Fam Earthlight",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Flores Valdes",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Fujimiya Wakaba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Fuji Yuuta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Fumito Sawaguchi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Futoshi Omosadake",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "G.",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Gabriel Garcia",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Gaku Takayanagi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ganeko Mayu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ganjou Iwashige",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Gareth Flare",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Gary Mane",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Gene Whalon",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Gen Takekura",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Genzo Shibata",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Genzou Wakabayashi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "George Ushiromiya",
+      "rarity": 68,
+      "aliases": [
+        "Ushiromiya George"
+      ]
+    },
+    {
+      "name": "Gilbert",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Gilgamesh",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Goku",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Goku (young)",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Goro Aizawa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Gou Matsuoka",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Habataki Hyuuga",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hachimandaira Tsukasa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hajime Izumino",
+      "rarity": 68,
+      "aliases": [
+        "Izumino Hajime"
+      ]
+    },
+    {
+      "name": "Hakamada Kagetsu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hanai Haruki",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Harrold Houdini",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Haruka Niimi",
+      "rarity": 68,
+      "aliases": [
+        "Niimi Haruka"
+      ]
+    },
+    {
+      "name": "Haruka Oozora",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Haruka Saigusa",
+      "rarity": 65,
+      "aliases": [
+        "Saigusa Haruka"
+      ]
+    },
+    {
+      "name": "Haruki Onimaru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Haruko Akagi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Haruna Ibuki",
+      "rarity": 68,
+      "aliases": [
+        "Ibuki Haruna"
+      ]
+    },
+    {
+      "name": "Haru Okumura",
+      "rarity": 63,
+      "aliases": []
+    },
+    {
+      "name": "Haruta Kouji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Haruto Sakuraba",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hasegawa Kobato",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Hasegawa Kodaka",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Hawkeye",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hayama Hayato",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Hayama Mizuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hayato Akaba",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hayato Ikejiri",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Hector Helio",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Heroine",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hibiki Tsukahara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hideo Akagi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Hikigaya Hachiman",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Hikigaya Komachi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Hikoichi Aida",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hillary Bush",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Himeno Kimihara",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Himuro Kane",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hinata Hakamada",
+      "rarity": 68,
+      "aliases": [
+        "Hakamada Hinata"
+      ]
+    },
+    {
+      "name": "Hinata Hideki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hinata Masaya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hiratsuka Shizuka",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Hiromi Kunimatsu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hirono Hiro",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hiroshi Fukuda",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hiroshi Inaba",
+      "rarity": 65,
+      "aliases": [
+        "Inaba Hiroshi"
+      ]
+    },
+    {
+      "name": "Hiroshi Oohira",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hiroshi Oonishi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hiroto Kira",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hiroyuki Oota",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hisako",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hisato Harigaya",
+      "rarity": 68,
+      "aliases": [
+        "Harigaya Hisato"
+      ]
+    },
+    {
+      "name": "Hitari",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hitonari Hiiragi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Homare Kanakubo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Homer Fitzgerald",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Homura Momiji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Honda George",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Honoka Matsubara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Horikawa Nami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hornet",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hozumi Kohinata",
+      "rarity": 68,
+      "aliases": [
+        "Kohinata Hozumi"
+      ]
+    },
+    {
+      "name": "Huang Yui",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hugues (Hugh) Baudet",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hunter",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hurley Kane",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hyou Fuwa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ibuki Hinata",
+      "rarity": 68,
+      "aliases": [
+        "Hinata Ibuki"
+      ]
+    },
+    {
+      "name": "Ibu Shinji",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ichinose Rika",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ichirou Takami",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ikkei Takamine",
+      "rarity": 68,
+      "aliases": [
+        "Takamine Ikkei"
+      ]
+    },
+    {
+      "name": "Ikki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ikkyuu Hosokawa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ikumi Suzuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Infinite Beyond",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Inui Saki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Irie Miyuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Irina Avalon",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Irisdina Bernhard",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Isaac Glass",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Isagi Isahaya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ishimaru Kiyotaka",
+      "rarity": 48,
+      "aliases": []
+    },
+    {
+      "name": "Issei Matsukawa",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Ivan Ivanov",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Iwasawa Masami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Izayoi Miku",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "J",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jackal Kuwahara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jackal Tojyo",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jack Wallside",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jagatta Sherman",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jarell Mangrove",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jason Ozuma",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Jazzy Hedgeer",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jean-Jacques Leroy",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Jeffrey",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jeremy Watt",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jez Shell",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jimmy Kirk",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jimmy Sisphar",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jim Wraith",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jin Kisaragi",
+      "rarity": 57,
+      "aliases": []
+    },
+    {
+      "name": "Joe",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Joe Dawes",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Johnson",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jordan Greenway",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Joseph King",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jou Arato",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jouji Gouda",
+      "rarity": 65,
+      "aliases": [
+        "Gouda Jouji"
+      ]
+    },
+    {
+      "name": "Jou Tetsuma",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jude Sharp",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Junna Daitoku",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Junpei Hyuuga",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jun Uozumi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jupiter Jumper",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Juri Arisugawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jyushimatsu Matsuno",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kabaji Munehiro",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kaede Okumura",
+      "rarity": 68,
+      "aliases": [
+        "Okumura Kaede"
+      ]
+    },
+    {
+      "name": "Kaga Kouko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kagami Aoi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kaidou Kaoru",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kakeru Aizawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kakouen",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kamio Akira",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kamiyama Miko",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kanae Shinjou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kaname Shigeyoshi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kana Suzuki",
+      "rarity": 68,
+      "aliases": [
+        "Suzuki Kana"
+      ]
+    },
+    {
+      "name": "Kanato Hibiki",
+      "rarity": 71,
+      "aliases": [
+        "Hibiki Kanato"
+      ]
+    },
+    {
+      "name": "Kanemitsu",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kanon Maeda",
+      "rarity": 68,
+      "aliases": [
+        "Maeda Kanon"
+      ]
+    },
+    {
+      "name": "Kanpei Kuroda",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kan'u Unchou",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Hatsujou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kaoruko Nanahara",
+      "rarity": 65,
+      "aliases": [
+        "Nanahara Kaoruko"
+      ]
+    },
+    {
+      "name": "Kaoru Matoba",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Shishibara",
+      "rarity": 68,
+      "aliases": [
+        "Shishibara Kaoru"
+      ]
+    },
+    {
+      "name": "Karias Blerster",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Karl-Heinz Schneider",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kashii Nanako",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Katsumi Takahashi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Katsura Hinagiku",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kawamura Mana",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kawamura Takashi",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Kawasaki Saki",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kawashima Ami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kawashima Haruka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kazuhide Tendou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kazuhito Yasukawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kazuki Hasekura",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kazuki Juumonji",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kazuki Kaionji",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kazuko Kawakami",
+      "rarity": 68,
+      "aliases": [
+        "Kawakami Kazuko"
+      ]
+    },
+    {
+      "name": "Kazuma Hoshino",
+      "rarity": 68,
+      "aliases": [
+        "Hoshino Kazuma"
+      ]
+    },
+    {
+      "name": "Kazuma Takasago",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kazunari Takao",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Kazuteru Minami",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Keeichi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Keigo Okita",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Keiichi Maebara",
+      "rarity": 61,
+      "aliases": [
+        "Maebara Keiichi"
+      ]
+    },
+    {
+      "name": "Keiji Togashi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Keiko Inamura",
+      "rarity": 68,
+      "aliases": [
+        "Inamura Keiko"
+      ]
+    },
+    {
+      "name": "Keita Higashidani",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Keita Wakui",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Keith Ryan",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kelly Funk",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kengo Miyazawa",
+      "rarity": 65,
+      "aliases": [
+        "Miyazawa Kengo"
+      ]
+    },
+    {
+      "name": "Kengo Mizumachi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kenichi Okamura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kenji Fujima",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kenji Futakuchi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kensuke Fukui",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kensuke Hayami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kent",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kenta Yamaoka",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kento Sawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kenzaburou Daiku",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kevin Dragonfly",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kihara Maya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kii Monzennaka",
+      "rarity": 68,
+      "aliases": [
+        "Monzennaka Kii"
+      ]
+    },
+    {
+      "name": "Kikumaru Eiji",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Kikyou",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kiminari Harao",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kim Tae-Seung",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kinichi Fuwa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kinomoto Sakura",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kirihara Akaya",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kirisaki Chitoge",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kiriyama Yui",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kishinuma Yoshiki",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kisumi Shigino",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kitamura Yuusaku",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kiwru",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kiyo",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kiyoshi Miyaji",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kiyoto Washimi",
+      "rarity": 68,
+      "aliases": [
+        "Washimi Kiyoto"
+      ]
+    },
+    {
+      "name": "Kohei Hatanaka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kohinata Hayami",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Koichi Kawahara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Koizumi Itsuki",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kojirou Koishi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kokoro Fushikawa",
+      "rarity": 68,
+      "aliases": [
+        "Fushikawa Kokoro"
+      ]
+    },
+    {
+      "name": "Komari Kamikita",
+      "rarity": 65,
+      "aliases": [
+        "Kamikita Komari"
+      ]
+    },
+    {
+      "name": "Konomi Akiyama",
+      "rarity": 65,
+      "aliases": [
+        "Akiyama Konomi"
+      ]
+    },
+    {
+      "name": "Konparu Takayuki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Korrina",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kotarou Tennouji",
+      "rarity": 48,
+      "aliases": [
+        "Tennouji Kotarou"
+      ]
+    },
+    {
+      "name": "Kotori Kanbe",
+      "rarity": 68,
+      "aliases": [
+        "Kanbe Kotori"
+      ]
+    },
+    {
+      "name": "Kotori Shirakawa",
+      "rarity": 58,
+      "aliases": [
+        "Shirakawa Kotori"
+      ]
+    },
+    {
+      "name": "Kougami Shin'ya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kouichi Hibino",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kou Ichijo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Kobori",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Kuroki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Sekimukai",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kouki Akune",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kouki Furihata",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kousuke Wakamatsu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kouta Nakatsuta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Koutarou Sasaki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Koyori Toudou",
+      "rarity": 68,
+      "aliases": [
+        "Toudou Koyori"
+      ]
+    },
+    {
+      "name": "Kudryavka Noumi",
+      "rarity": 68,
+      "aliases": [
+        "Noumi Kudryavka"
+      ]
+    },
+    {
+      "name": "Kujou Rin",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kumi Marui",
+      "rarity": 65,
+      "aliases": [
+        "Marui Kumi"
+      ]
+    },
+    {
+      "name": "Kunikida",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kuramoto",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kuroemon",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kuro Kiryu",
+      "rarity": 65,
+      "aliases": [
+        "Kiryu Kuro"
+      ]
+    },
+    {
+      "name": "Kuroko Haguro",
+      "rarity": 68,
+      "aliases": [
+        "Haguro Kuroko"
+      ]
+    },
+    {
+      "name": "Kurusu Shou",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kuwata Leon",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kuze Kiriha",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kuzuha Shionogi",
+      "rarity": 65,
+      "aliases": [
+        "Shionogi Kuzuha"
+      ]
+    },
+    {
+      "name": "Kuzuki Souichirou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kyon",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kyon's Sister",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kyou Fujibayashi",
+      "rarity": 61,
+      "aliases": [
+        "Fujibayashi Kyou"
+      ]
+    },
+    {
+      "name": "Kyousai Usa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kyousuke Kuga",
+      "rarity": 68,
+      "aliases": [
+        "Kuga Kyousuke"
+      ]
+    },
+    {
+      "name": "Kyousuke Natsume",
+      "rarity": 68,
+      "aliases": [
+        "Natsume Kyousuke"
+      ]
+    },
+    {
+      "name": "Kyoutarou Kakei",
+      "rarity": 68,
+      "aliases": [
+        "Kakei Kyoutarou"
+      ]
+    },
+    {
+      "name": "Kyuutarou Hebii",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ladd Russo",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Lane War",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Leone Mazzini",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Li Leung",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Lilly Willow",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Li Mouko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Lingshen Chao",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Litchi Faye-Ling",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Lucia Konohana",
+      "rarity": 58,
+      "aliases": [
+        "Konohana Lucia"
+      ]
+    },
+    {
+      "name": "Lucy Hailstone",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Luigi Yoshida",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mac Robingo",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Madoka Komoto",
+      "rarity": 68,
+      "aliases": [
+        "Koumoto Madoka"
+      ]
+    },
+    {
+      "name": "Mahibi Moji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mahoko Mochida",
+      "rarity": 65,
+      "aliases": [
+        "Mochida Mahoko"
+      ]
+    },
+    {
+      "name": "Maho Misawa",
+      "rarity": 68,
+      "aliases": [
+        "Misawa Maho"
+      ]
+    },
+    {
+      "name": "Mai Sakura",
+      "rarity": 68,
+      "aliases": [
+        "Sakura Mai"
+      ]
+    },
+    {
+      "name": "Mai Sawaguchi",
+      "rarity": 65,
+      "aliases": [
+        "Sawaguchi Mai"
+      ]
+    },
+    {
+      "name": "Maizono Sayaka",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Majdi Ismail",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Makidera Kaede",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Makie Sasaki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Makina Irisu",
+      "rarity": 58,
+      "aliases": [
+        "Irisu Makina"
+      ]
+    },
+    {
+      "name": "Makoto Hanamiya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Hyoudou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Ootawara",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mamoru Akasaka",
+      "rarity": 65,
+      "aliases": [
+        "Akasaka Mamoru"
+      ]
+    },
+    {
+      "name": "Mamoru Banba",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mamoru Endou",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Mamoru Hanagasa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Manabu Yukimitsu",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mao Isara",
+      "rarity": 58,
+      "aliases": [
+        "Isara Mao"
+      ]
+    },
+    {
+      "name": "Marguerite",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Mariya Mikado",
+      "rarity": 71,
+      "aliases": [
+        "Mikado Mariya"
+      ]
+    },
+    {
+      "name": "Mark Krueger",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Martis Jun Asari",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Marui Bunta",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Masahiro Saki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masakatsu Yuuki",
+      "rarity": 68,
+      "aliases": [
+        "Yuuki Masakatsu"
+      ]
+    },
+    {
+      "name": "Masaru Aoki",
+      "rarity": 66,
+      "aliases": []
+    },
+    {
+      "name": "Masaru Honjou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Masato Inohara",
+      "rarity": 65,
+      "aliases": [
+        "Inohara Masato"
+      ]
+    },
+    {
+      "name": "Masaya Aoyama",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mashiro Arisaka",
+      "rarity": 68,
+      "aliases": [
+        "Arisaka Mashiro"
+      ]
+    },
+    {
+      "name": "Master Hamm",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Matou Sakura",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Maximino Cruz",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Maxwell Carson",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Medes",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Megumi Ooyama",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Megu Tsuyumine",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Michael Friedrich von Weizsacker",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Michirou Takase",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mie Wakabayashi",
+      "rarity": 65,
+      "aliases": [
+        "Wakabayashi Mie"
+      ]
+    },
+    {
+      "name": "Mika Motegi",
+      "rarity": 65,
+      "aliases": [
+        "Motegi Mika"
+      ]
+    },
+    {
+      "name": "Mike Queen",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Miki Kaoru",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mikiya Toono",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mikoto Tachibana",
+      "rarity": 68,
+      "aliases": [
+        "Tachibana Mikoto"
+      ]
+    },
+    {
+      "name": "Mimi Balguerie",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Minako Aino",
+      "rarity": 48,
+      "aliases": [
+        "Aino Minako"
+      ]
+    },
+    {
+      "name": "Minami Yuzuki",
+      "rarity": 65,
+      "aliases": [
+        "Yuzuki Minami"
+      ]
+    },
+    {
+      "name": "Minamizato Ai",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Minase Nayuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Minato Nagase",
+      "rarity": 68,
+      "aliases": [
+        "Nagase Minato"
+      ]
+    },
+    {
+      "name": "Minowa Totomaru",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mint Aizawa",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Mio Nishizono",
+      "rarity": 65,
+      "aliases": [
+        "Nishizono Mio"
+      ]
+    },
+    {
+      "name": "Mion Sonozaki",
+      "rarity": 57,
+      "aliases": [
+        "Sonozaki Mion"
+      ]
+    },
+    {
+      "name": "Misaki Tobisawa",
+      "rarity": 68,
+      "aliases": [
+        "Tobisawa Misaki"
+      ]
+    },
+    {
+      "name": "Misaki Toyota",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Misora Kasuga",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Mitsuhiro Hayakawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mitsuki Hayase",
+      "rarity": 65,
+      "aliases": [
+        "Hayase Mitsuki"
+      ]
+    },
+    {
+      "name": "Mitsukuni Haninozuka",
+      "rarity": 61,
+      "aliases": [
+        "Haninozuka Mitsukuni"
+      ]
+    },
+    {
+      "name": "Mitsuteru Sakaki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Miura Yumiko",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Miyako Shina",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Miyamoto Ruri",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Miyamura Miyako",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Miyu Aida",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Miyuki Iijima",
+      "rarity": 65,
+      "aliases": [
+        "Iijima Miyuki"
+      ]
+    },
+    {
+      "name": "Mizuho Yuuki",
+      "rarity": 65,
+      "aliases": [
+        "Yuuki Mizuho"
+      ]
+    },
+    {
+      "name": "Moe Fukuoka",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mogana Kikaijima",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Momoharu Hanazono",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Momoshiro Takeshi",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Momotarou Mikoshiba",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Momoyo Kawakami",
+      "rarity": 68,
+      "aliases": [
+        "Kawakami Momoyo"
+      ]
+    },
+    {
+      "name": "Morgan",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Morii Kaho",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Morishima Haruka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Moroha",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Motoba Kirie",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Mount Toba",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mukahi Gakuto",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mutsumi Mitsuba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nagato Yuki",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Nagisa Fujima",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nakano Nino",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nakano Yotsuba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nakayama Hinako",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nanaka Shirakawa",
+      "rarity": 68,
+      "aliases": [
+        "Shirakawa Nanaka"
+      ]
+    },
+    {
+      "name": "Nanami Kanroji",
+      "rarity": 58,
+      "aliases": [
+        "Kanroji Nanami"
+      ]
+    },
+    {
+      "name": "Nana Sakurai",
+      "rarity": 68,
+      "aliases": [
+        "Sakurai Nana"
+      ]
+    },
+    {
+      "name": "Nanpei Aoba",
+      "rarity": 68,
+      "aliases": [
+        "Aoba Nanpei"
+      ]
+    },
+    {
+      "name": "Nao Inabe",
+      "rarity": 65,
+      "aliases": [
+        "Inabe Nao"
+      ]
+    },
+    {
+      "name": "Naosumi Kadoguchi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nao Yaginuma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Narumi Tooi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nasir Mustafa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nasuno Takamiya",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nathan Swift",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Natose",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Natsuhiko Taki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Natsuki Shinohara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Natsuko Nishino",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nekomi Nabeshima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nigel August",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Niinobu Kasamatsu",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Niisan Gonzales",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nikolai Nikolaevich",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Niou Masaharu",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Njord Snio",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nobuhiko Nagatsuka",
+      "rarity": 68,
+      "aliases": [
+        "Nagatsuka Nobuhiko"
+      ]
+    },
+    {
+      "name": "Nobuhiro Yoshisada",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nobunaga Kiyota",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Noda",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Noel Vermillion",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nomura",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nonoka Masaki",
+      "rarity": 68,
+      "aliases": [
+        "Masaki Nonoka"
+      ]
+    },
+    {
+      "name": "Noriko Isobe",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Norimaru Gazen",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Noto Hisamitsu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nozomi Gokuraku",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nuriko",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nyanta",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Okusawa Misaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Onodera Kosaki",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Oosawa Maria",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ootori Choutarou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Orihara Mairu",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Osamu Kobanzame",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Oshitari Ken'ya",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Otome Katou",
+      "rarity": 61,
+      "aliases": [
+        "Katou Otome"
+      ]
+    },
+    {
+      "name": "Otonashi Yuzuru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ou Motoura",
+      "rarity": 65,
+      "aliases": [
+        "Motoura Hisashi"
+      ]
+    },
+    {
+      "name": "Owan Ivanov",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Paolo Bianchi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Papa Mbaye Siki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Patrick Spencer",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Payao",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Pedero Valdes",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Peko Pekoyama",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Phichit Chulanont",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Pocus Sesame",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Preston Princeton",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Primula",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Quentin Cinquedea",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Quini",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Quint Hampton",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Rachel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ragna the Bloodedge",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ralph Steves",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Reiji Maruko",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Reiji Suwa",
+      "rarity": 68,
+      "aliases": [
+        "Suwa Reiji"
+      ]
+    },
+    {
+      "name": "Ren Hamaguchi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Reo Kawamura",
+      "rarity": 65,
+      "aliases": [
+        "Kawamura Reo"
+      ]
+    },
+    {
+      "name": "Rex Remington",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Rider",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Riki Naoe",
+      "rarity": 65,
+      "aliases": [
+        "Naoe Riki"
+      ]
+    },
+    {
+      "name": "Rikiya Gaou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Riku Kaitani",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Riku Yagami",
+      "rarity": 68,
+      "aliases": [
+        "Yagami Riku"
+      ]
+    },
+    {
+      "name": "Ringo Saturn",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Rin Natsume",
+      "rarity": 65,
+      "aliases": [
+        "Natsume Rin"
+      ]
+    },
+    {
+      "name": "Rinnosuke Mitobe",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rio Kazama",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ritsu Koide",
+      "rarity": 68,
+      "aliases": [
+        "Koide Ritsu"
+      ]
+    },
+    {
+      "name": "Roi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Rui Habashira",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ruu Narita",
+      "rarity": 68,
+      "aliases": [
+        "Narita Ruu"
+      ]
+    },
+    {
+      "name": "Ryo Izumino",
+      "rarity": 68,
+      "aliases": [
+        "Izumino Ryou"
+      ]
+    },
+    {
+      "name": "Ryokan Kurita",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Ryoma Nishiki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ryosuke Shima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ryouma Oda",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ryou Sakurai",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ryunosuke Miyaji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuhei Kasuga",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuhei Nabeshima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuichi Araki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuichi Hayami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuichi Takeshima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Saaya Kaneda",
+      "rarity": 68,
+      "aliases": [
+        "Kaneda Saaya"
+      ]
+    },
+    {
+      "name": "Saber",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Sachi Komine",
+      "rarity": 58,
+      "aliases": [
+        "Komine Sachi"
+      ]
+    },
+    {
+      "name": "Saegusa Yukika",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Saeki Kojirou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Saemonza",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sagittarius",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sail Bluesea",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sairenji Haruna",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Sakamaki Ayato",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sakuraba Aoi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sakura Hagiwara",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sakura Miyajima",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Samagui",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sam Kincaid",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sam Speed",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sanada Ryuu",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Sara Crispino",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sasami Sasasegawa",
+      "rarity": 68,
+      "aliases": [
+        "Sasasegawa Sasami"
+      ]
+    },
+    {
+      "name": "Sasuke Kanagushi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Satoru Furuya",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Satoshi Muro",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Satoshi Tsuchida",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Satou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Satsuki Shinonome",
+      "rarity": 58,
+      "aliases": [
+        "Shinonome Satsuki"
+      ]
+    },
+    {
+      "name": "Sawanaga Miki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Saya Tokido",
+      "rarity": 68,
+      "aliases": [
+        "Tokido Saya"
+      ]
+    },
+    {
+      "name": "Schmidt Vanderhausen von Schumacher",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Scott Vanian",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Seijuro Shin",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Seijuurou Mikoshiba",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Seiryu Tenmyoin",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sekine Shiori",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sella",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Sengoku Kiyosumi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Senri Misono",
+      "rarity": 68,
+      "aliases": [
+        "Misono Senri"
+      ]
+    },
+    {
+      "name": "Sergei Taktaroff",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seth Hedges",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Setsuna Sakurazaki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shadow Cimmerian",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shien Mushanokouji",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shigeo Nishijima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shiina",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shiina Miyako",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shiina Yagami",
+      "rarity": 65,
+      "aliases": [
+        "Yagami Shiina"
+      ]
+    },
+    {
+      "name": "Shiizou Atsukuru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shiki Dozono",
+      "rarity": 68,
+      "aliases": [
+        "Douzono Shiki"
+      ]
+    },
+    {
+      "name": "Shimozuru Arata",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shin",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shinada Benio",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shindou Kazunari",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shindou Kei",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shingo Katori",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shinichi Bando",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shinichi Chiba",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shinichi Yasuhara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shinji Koganei",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shinobu Haibara",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shinobu Kawanishi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shinozaki Sayoko",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Shinsuke Kimura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shinya Koguma",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shiraishi Kuranosuke",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shirley Fenette",
+      "rarity": 48,
+      "aliases": []
+    },
+    {
+      "name": "Shirou Fubuki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Shizuka Yaginuma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shizuma Mayuzumi",
+      "rarity": 68,
+      "aliases": [
+        "Mayuzumi Shizuma"
+      ]
+    },
+    {
+      "name": "Shizuru Nakatsu",
+      "rarity": 68,
+      "aliases": [
+        "Nakatsu Shizuru"
+      ]
+    },
+    {
+      "name": "Shouichi Kazama",
+      "rarity": 68,
+      "aliases": [
+        "Kazama Shouichi"
+      ]
+    },
+    {
+      "name": "Shou Marui",
+      "rarity": 65,
+      "aliases": [
+        "Marui Shou"
+      ]
+    },
+    {
+      "name": "Shouzou Toganou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shun Izuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shun Kakei",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shunsuke Aoyama",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shunsuke Taki",
+      "rarity": 71,
+      "aliases": [
+        "Taki Shunsuke"
+      ]
+    },
+    {
+      "name": "Shuugo Kadowaki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shuusuke Fuji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shuuya Gouenji",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Silver Fang",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Sisyphos",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sonoda Umi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sora Kurumatani",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Soshun",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sotsu Tanegashima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sousuke Yamazaki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Steve Grim",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Subaru",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Subaru Hasegawa",
+      "rarity": 68,
+      "aliases": [
+        "Hasegawa Subaru"
+      ]
+    },
+    {
+      "name": "Sugatame Tiger",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Suginami",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Suguru Aoyanagi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sumika's Brothers",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Suruga Kanbaru",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Suzette Heartland",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Suzuha Amane",
+      "rarity": 51,
+      "aliases": [
+        "Amane Suzuha"
+      ]
+    },
+    {
+      "name": "Tachibana Kippei",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tachibana Marika",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Tachibana Sylphinford",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Tadayoshi Tooyama",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Taeko Kondo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Taiga Kamiya",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Taison Maeda",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Taisuke Otsubo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takafumi Inukai",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Takakane Hironaka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takanobu Aone",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Takasu Ryuuji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Takeru Ashizuka",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Takeru Fujiwara",
+      "rarity": 68,
+      "aliases": [
+        "Fujiwara Takeru"
+      ]
+    },
+    {
+      "name": "Takeru Totsuka",
+      "rarity": 58,
+      "aliases": [
+        "Totsuka Takeru"
+      ]
+    },
+    {
+      "name": "Takeshi Eifuku",
+      "rarity": 68,
+      "aliases": [
+        "Eifuku Takeshi"
+      ]
+    },
+    {
+      "name": "Takeshi Sendou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takeuchi Yuka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takuma Saeki",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Takuya Arima",
+      "rarity": 68,
+      "aliases": [
+        "Arima Takuya"
+      ]
+    },
+    {
+      "name": "Takuya Morooka",
+      "rarity": 68,
+      "aliases": [
+        "Morooka Takuya"
+      ]
+    },
+    {
+      "name": "Takuya Uozumi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Tamaki Maiko",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tamao Hino",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Taniguchi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Tarou Kabachi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tarou Raimon",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Taruho",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tasuku Senoo",
+      "rarity": 68,
+      "aliases": [
+        "Senoo Tasuku"
+      ]
+    },
+    {
+      "name": "Tatsuya Himuro",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuya Kimura",
+      "rarity": 66,
+      "aliases": []
+    },
+    {
+      "name": "Tedeza Rize",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Teni Shizen",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tenkai Murasame",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tennouji Nae",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Teppei Kiyoshi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Terakado",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Teruhi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Teruhiko Takada",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tesshin Kawakami",
+      "rarity": 68,
+      "aliases": [
+        "Kawakami Tesshin"
+      ]
+    },
+    {
+      "name": "Tetora Nagumo",
+      "rarity": 68,
+      "aliases": [
+        "Nagumo Tetora"
+      ]
+    },
+    {
+      "name": "Tetsu Hachiya",
+      "rarity": 68,
+      "aliases": [
+        "Hachiya Tetsu"
+      ]
+    },
+    {
+      "name": "Tetsuo Ishimaru",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Thor Stoutberg",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tiago Torres",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tigrevurmud Vorn",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tim Sanders",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tobe Kakeru",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Tod Ironside",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tokitaka Tokiwa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tokorozawa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tomite",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tomoe Yagami",
+      "rarity": 68,
+      "aliases": [
+        "Yagami Tomoe"
+      ]
+    },
+    {
+      "name": "Tomoka Minato",
+      "rarity": 68,
+      "aliases": [
+        "Minato Tomoka"
+      ]
+    },
+    {
+      "name": "Tomoki Tsugawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tomoya Okazaki",
+      "rarity": 52,
+      "aliases": [
+        "Okazaki Tomoya"
+      ]
+    },
+    {
+      "name": "Tonami Yuma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tooru Masuko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Toru Asuka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Toru Hanagata",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Toru Iwashimizu",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Toshio Suzuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Toya Natsunagi",
+      "rarity": 68,
+      "aliases": [
+        "Natsunagi Touya"
+      ]
+    },
+    {
+      "name": "Treize Khushrenada",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tsubaki Sakura",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tsuguhide Tendou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tsugumi Seishirou",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Tsugumi Shirasaki",
+      "rarity": 68,
+      "aliases": [
+        "Shirasaki Tsugumi"
+      ]
+    },
+    {
+      "name": "Tsukiko Yahisa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tsukushi Tsutsukakushi",
+      "rarity": 58,
+      "aliases": [
+        "Tsutsukakushi Tsukushi"
+      ]
+    },
+    {
+      "name": "Tsumugi Toudou",
+      "rarity": 68,
+      "aliases": [
+        "Toudou Tsumugi"
+      ]
+    },
+    {
+      "name": "Tsuruya",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Tsutomu Iwamura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tyson Granger",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Ui Nakatsugawa",
+      "rarity": 68,
+      "aliases": [
+        "Nakatsugawa Ui"
+      ]
+    },
+    {
+      "name": "Ukyo Sera",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Umehara Masayoshi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Umigame Maniwa",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Umumichi Yakushima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Unsui Kongou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Uo Roo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ushiromiya Krauss",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Utena Tenjou",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Vento Galliano",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Victor Blade",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Victoria Vanguard",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ving Rice",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Vladimir Blade",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Wanli ChangCheng",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Watanabe Kanako",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Watsuji Aya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Wei Liu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Wolf Kanagushi",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Xavier Foster",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yagisawa Souji",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yagyuu Hiroshi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yahiko Shiratori",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yakker Plantsworm",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yamasugata Jaguar",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yamato Naoe",
+      "rarity": 68,
+      "aliases": [
+        "Naoe Yamato"
+      ]
+    },
+    {
+      "name": "Yanagi Renji",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yarkness Torkfoud",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yashio Kaito",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yohei Fujita",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yona",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Yoshiaki Yajima",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yoshinori Susa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yoshino Shunsuke",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yoshio Fujiwara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yoshirou Imawano",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Yoshitaka Moriyama",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Youhei Satake",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Youhei Sunohara",
+      "rarity": 55,
+      "aliases": [
+        "Sunohara Youhei"
+      ]
+    },
+    {
+      "name": "Youichi Hiruma",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Youichi Kuramochi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yozakura Mitsuyoshi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yui",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuiko Kurugaya",
+      "rarity": 65,
+      "aliases": [
+        "Kurugaya Yuiko"
+      ]
+    },
+    {
+      "name": "Yu Kamoda",
+      "rarity": 68,
+      "aliases": [
+        "Kamoda Yuu"
+      ]
+    },
+    {
+      "name": "Yukihiko Naruse",
+      "rarity": 71,
+      "aliases": [
+        "Naruse Yukihiko"
+      ]
+    },
+    {
+      "name": "Yukikaze Panettone",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yukimura Seiichi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yukio Kasamatsu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yumbo Yamamoto",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yume Kuonji",
+      "rarity": 68,
+      "aliases": [
+        "Kuonji Yume"
+      ]
+    },
+    {
+      "name": "Yumiko Sakaki",
+      "rarity": 48,
+      "aliases": [
+        "Sakaki Yumiko"
+      ]
+    },
+    {
+      "name": "Yumina Takanashi",
+      "rarity": 71,
+      "aliases": [
+        "Takanashi Yumina"
+      ]
+    },
+    {
+      "name": "Yuna Akashi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yuri Himemiya",
+      "rarity": 68,
+      "aliases": [
+        "Himemiya Yuuri"
+      ]
+    },
+    {
+      "name": "Yuri Oshimoto",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yusuke Yoshino",
+      "rarity": 58,
+      "aliases": [
+        "Yoshino Yuusuke"
+      ]
+    },
+    {
+      "name": "Yuuji Kazami",
+      "rarity": 58,
+      "aliases": [
+        "Kazami Yuuji"
+      ]
+    },
+    {
+      "name": "Yuuko Nishigoori",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuuma Motoki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuushi Oshitari",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yuusuke Oda",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuusuke Tanimura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuzuru Arikawa",
+      "rarity": 65,
+      "aliases": [
+        "Arikawa Yuzuru"
+      ]
+    },
+    {
+      "name": "Yuzuru Inamori",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Zack Abdulla",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Zack Cummings",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Zaizen Hikaru",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Zaphod Ricker",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Zeke Valanche",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Zephyr Vitesse",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Zuikaku",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Atobe Keigo",
+      "rarity": 40,
+      "aliases": []
+    },
+    {
+      "name": "Isshiki Iroha",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Kagome Higurashi",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Kasugano Sora",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Kazuki Kazami",
+      "rarity": 35,
+      "aliases": [
+        "Kazami Kazuki"
+      ]
+    },
+    {
+      "name": "Kotomine Kirei",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Kushieda Minori",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Kino",
+      "rarity": 35,
+      "aliases": [
+        "Kino Makoto"
+      ]
+    },
+    {
+      "name": "Makoto Yuuki",
+      "rarity": 25,
+      "aliases": [
+        "Yuuki Makoto"
+      ]
+    },
+    {
+      "name": "Michiru Matsushima",
+      "rarity": 35,
+      "aliases": [
+        "Matsushima Michiru"
+      ]
+    },
+    {
+      "name": "Souken Ishida",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Suou Mikoto",
+      "rarity": 28,
+      "aliases": []
+    },
+    {
+      "name": "Suzumiya Haruhi",
+      "rarity": 28,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuki Arisawa",
+      "rarity": 40,
+      "aliases": []
+    },
+    {
+      "name": "Tomoyo Sakagami",
+      "rarity": 25,
+      "aliases": [
+        "Sakagami Tomoyo"
+      ]
+    },
+    {
+      "name": "Totsuka Saika",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Uryuu Ishida",
+      "rarity": 5,
+      "aliases": []
+    },
+    {
+      "name": "Yukinoshita Yukino",
+      "rarity": 10,
+      "aliases": []
+    }
+  ],
+  "timed-v4-wide-ascent-22-clergy": [
+    {
+      "name": "Abel Nightroad",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Academy Principal",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Aer",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Airy Ardet",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Aisa Himegami",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Akane Ryuuzouji",
+      "rarity": 77,
+      "aliases": [
+        "Ryuuzouji Akane"
+      ]
+    },
+    {
+      "name": "Akira Amatsume",
+      "rarity": 88,
+      "aliases": [
+        "Amatsume Akira"
+      ]
+    },
+    {
+      "name": "Alfonso d'Este",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Alty",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amuria",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Anglas",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aoiu",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Bastien",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Berkens",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Buddhist abbot",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Caldmellia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Castor",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Cat Maiden",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Cheddar Priest",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Chikane Himemiya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chika Yurikasa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ciel",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Demon Cleric",
+      "rarity": 90,
+      "aliases": []
+    },
+    {
+      "name": "Dominura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dragon's Priestess",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Edo Genbatsu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Eisen",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Elena",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Enju",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Enkou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Father Joshua",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Floe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fox Maiden",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Frau",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fungo",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Furano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Genjyo Sanzo",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Gil",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ginshu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haiji",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hakone",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hakuren Oak",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haruka Amanogawa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Hiiragi Akao",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Himeko Kurusugawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Himeko Oogami",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Himiko",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Hina",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hokuto",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hugue de Watteau",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Huo Yan Li",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Inori Hiiragi",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Isaak",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Izumi Sakibara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jeda Raxpa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Joseph Glear",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kagura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kaim",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kamyu",
+      "rarity": 88,
+      "aliases": [
+        "Camyu"
+      ]
+    },
+    {
+      "name": "Kanade Yorozuhachiman",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Rokujyoji",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kate Scott",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kinu",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kirara Mikumari",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Konomiya Tamaki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kurako Hieda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kureha Akabane",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kusanagi Chika",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Labrador",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lazaro",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Leica Crusade",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Leon Garcia de Asturias",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Louise Frois",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mamina",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Maria",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Maria Takayama",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Meiling",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Melpha",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Merta",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Millia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miyabi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Monk",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Motomiya Akane",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Munto",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Nazuna",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Neviril",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nichi Keito",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ninia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Noelle Bor",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nono",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Paraietta",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pope Alessandro XVIII",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Priest",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Rabbit Maiden",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Rimone",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sadahiro Mibu",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sainoki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sara Garandou",
+      "rarity": 80,
+      "aliases": [
+        "Garandou Sara"
+      ]
+    },
+    {
+      "name": "Sarah Garland",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sayaka Oki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Seiko Rikiishi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Seimei Ketsuno",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Shamon",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Shinshu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shiori Sumeragi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shizuka Midou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sigui",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Sister Agnes",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sister Hell",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sister Lain",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sister Louise",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "So",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Souon Takugen",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sourin Ootomo",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Spirit of the Tree of Ages",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sugino",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Suzuran",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tama Hieda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Teito Klein",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Theresa Rapual",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Toyoko Mima",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Tsubaki Mabbutatsu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsuruhime",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsuruume",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ubertino",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Urtoriy",
+      "rarity": 88,
+      "aliases": [
+        "Ulthury"
+      ]
+    },
+    {
+      "name": "Utsunomiya Yoritsuna",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Vaclav Havel",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Valeria Trifa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "William Walter Wordsworth",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yana",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Yasuaki no Abe",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yayoi Amane",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yukariko Sanada",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuzu Hieda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zen Mantoku",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Zenshinni of Shakadou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Abraham Gray",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Ageha",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Agemaki Wako",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ai Mikami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Alexander Muzeri",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Amaterasu Omikami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ane",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Angelene",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Aria",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Aruruu",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Asama Tomo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Asia Argento",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Athena Imai",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ayane",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Biz O'naill",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Bobby",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Bozu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Chaos",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chiaki Enno",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chichiri",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chief Priest",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chihaya Enno",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chitose Nanbu",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Dolores",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Doman Shirino",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Douen",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Eda",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Enrico Maxwell",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Esther Blanchett",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Father Cornello",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Father Edward",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Father Ewan Remington",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Father Pedro Belenbauza Yamada",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Father Renaldo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Father Wasner",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Fenegan",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Freed Sellzen",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Furachi Oniyadori",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Fusou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Garterbelt",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gekkou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Genkei",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Gerald Kano",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Grandpa",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Hakumei",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hanyuu",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Haruna Sakamoto",
+      "rarity": 65,
+      "aliases": [
+        "Sakamoto Haruna"
+      ]
+    },
+    {
+      "name": "Hazel Grouse",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Heinkel Wolfe",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hiiragi Kagami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hiiragi Tsukasa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Himuro Rea",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hinano Oribe",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hinata Sugai",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hipparion",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Index Librorum Prohibitorum",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Innocentius",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Iori Izumo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Iris",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Itsuki Minase",
+      "rarity": 65,
+      "aliases": [
+        "Minase Itsuki"
+      ]
+    },
+    {
+      "name": "Itsuki, Mutsumi & Nanase Tendo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jigo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Junko Usaya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Justin Law",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kagesuke Shouni",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kaho Mizuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kaname",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kannon 'White Wolf Kannon' Hakuorou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kaori Katsuragi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Karim Fulham",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kasugano Tsubaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kate Andou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kate Takayama",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kate Valentine",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kevin Cecil",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kikyou Katsuragi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kirari Hanabatake",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kisuke Ninokuru",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Knuckle",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Koma no Shouten-sama",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Konoe Konoka",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kuribayashi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Lady Nano",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Lawrence",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Machi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Machi Amayadori",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Madeleine",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Madoka Komoto",
+      "rarity": 68,
+      "aliases": [
+        "Koumoto Madoka"
+      ]
+    },
+    {
+      "name": "Mai Kagura",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Maki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Maria Kutschera",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Master Kongo",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Mikan Katsuragi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Miko Kazuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Miko Sakura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Minori",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Misora Kasuga",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Miya Asama",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mizuna Kuraki",
+      "rarity": 65,
+      "aliases": [
+        "Kuraki Mizuna"
+      ]
+    },
+    {
+      "name": "Mone",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Motoko Aoyama",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "M'quve",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mutsu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nagato",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nami Yamigumo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ni Jianyi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nikuma",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nozomi Kasuga",
+      "rarity": 65,
+      "aliases": [
+        "Kasuga Nozomi"
+      ]
+    },
+    {
+      "name": "Nun",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Orin Miyashiro",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Orsola Aquinas",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Oshou Ryounen / Monk",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ran Midou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rekka Hoshimiya",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Rico",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Rika Furude",
+      "rarity": 61,
+      "aliases": [
+        "Furude Rika"
+      ]
+    },
+    {
+      "name": "Riza Brenner",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rou Shinpu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ruka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ruka Urushibara",
+      "rarity": 58,
+      "aliases": [
+        "Urushibara Ruka"
+      ]
+    },
+    {
+      "name": "Saint Maria",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Saku Kajiwara",
+      "rarity": 65,
+      "aliases": [
+        "Kajiwara Saku"
+      ]
+    },
+    {
+      "name": "Sakura",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Sakura Sugai",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Salamandinay",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sancraid Phahn",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sanzo Koumyou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sanzouhoushi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Saraana",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Saya Kisaragi",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Sayless",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Seiran",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Senko-san",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sharon Holygrail",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shifu Chosho",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shinonome Hatsuho",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shizuko Amaike",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sister",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sister Kazuko",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sister Lily Aquaria",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sister Liz",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sister Margaret",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sister Simplice",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sister Yumiko",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sophie Sawallisch",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sougen",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Styx",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Sumire Midou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Suomi Konepi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Suseri Shimazu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Suzu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Suzuna Kuraki",
+      "rarity": 65,
+      "aliases": [
+        "Kuraki Suzuna"
+      ]
+    },
+    {
+      "name": "Tang Sanzang",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tanuma's father",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Teresa Beria",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Toichirou Kanae",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tomoe",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Tomoe Yukishiro",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Ulrike",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Uma-tan",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Uruuru",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Utao Kuga",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Willibald",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Wilma",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yae Shinatsuhiko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yolanda",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Yoshikuni XI",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yui Kusanagi",
+      "rarity": 68,
+      "aliases": [
+        "Kusanagi Yui"
+      ]
+    },
+    {
+      "name": "Yukino Oribe",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuko Amamiya",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Yumie Takagi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yumina",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuno",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuri Mariya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuri Noda",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuuko Atouda",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kon",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Suguru Geto",
+      "rarity": 10,
+      "aliases": []
+    }
+  ],
+  "timed-v4-wide-ascent-22-cyberpunk": [
+    {
+      "name": "Angel Cop",
+      "rarity": 80,
+      "aliases": [
+        "Enjeru Koppu"
+      ]
+    },
+    {
+      "name": "Avenger",
+      "rarity": 85,
+      "aliases": [
+        "Avenja"
+      ]
+    },
+    {
+      "name": "Black Magic M-66",
+      "rarity": 80,
+      "aliases": [
+        "Burakku Majikku Mario Shikkusutii Shikkusu"
+      ]
+    },
+    {
+      "name": "Bubblegum Crisis Tokyo 2040",
+      "rarity": 86,
+      "aliases": [
+        "Baburugamu Kuraishisu TOKYO 2040"
+      ]
+    },
+    {
+      "name": "Burst Angel - Bakuretsu Tenshi",
+      "rarity": 85,
+      "aliases": [
+        "Bakuretsu Tenshi",
+        "Burst Angel"
+      ]
+    },
+    {
+      "name": "Demon Lord 2099",
+      "rarity": 85,
+      "aliases": [
+        "Maou 2099"
+      ]
+    },
+    {
+      "name": "Dirty Pair",
+      "rarity": 81,
+      "aliases": []
+    },
+    {
+      "name": "EX-ARM",
+      "rarity": 85,
+      "aliases": [
+        "Ekusu Aamu"
+      ]
+    },
+    {
+      "name": "Ghost in the Shell: Arise - Border 2: Ghost Whispers",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Ghost in the Shell: SAC 2045",
+      "rarity": 83,
+      "aliases": []
+    },
+    {
+      "name": "Ghost in the Shell - Stand Alone Complex - 2nd GIG",
+      "rarity": 85,
+      "aliases": [
+        "GITS - Stand Alone Complex - 2nd GIG"
+      ]
+    },
+    {
+      "name": "Goku Midnight Eye",
+      "rarity": 80,
+      "aliases": [
+        "Midnight Eye Goku"
+      ]
+    },
+    {
+      "name": "Kaiba",
+      "rarity": 89,
+      "aliases": []
+    },
+    {
+      "name": "Lazarus",
+      "rarity": 81,
+      "aliases": []
+    },
+    {
+      "name": "Metallic Rouge",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Neo Tokyo",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Obsolete",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "The Animatrix",
+      "rarity": 80,
+      "aliases": [
+        "Animatrix"
+      ]
+    },
+    {
+      "name": "Twilight of the Dark Master",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Virgin Punk: Clockwork Girl",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "A.D. Police: To Protect and Serve",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Altered Carbon: Resleeved",
+      "rarity": 65,
+      "aliases": [
+        "Altered Carbon"
+      ]
+    },
+    {
+      "name": "Appleseed 2004",
+      "rarity": 48,
+      "aliases": []
+    },
+    {
+      "name": "Appleseed Alpha",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Appleseed: Ex Machina",
+      "rarity": 58,
+      "aliases": [
+        "Appleseed Saga Ex Machina"
+      ]
+    },
+    {
+      "name": "Appleseed XIII",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Armitage III Dual-Matrix",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Armitage III Poly-Matrix",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Baldr Force EXE Resolution",
+      "rarity": 68,
+      "aliases": [
+        "Baldr Force EXE",
+        "Barudo foosu eguze Resolution"
+      ]
+    },
+    {
+      "name": "Blade Runner: Black Lotus",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Blade Runner: Black Out 2022",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Blame!",
+      "rarity": 47,
+      "aliases": []
+    },
+    {
+      "name": "Blame! Prologue",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Bubblegum Crash!",
+      "rarity": 65,
+      "aliases": [
+        "Baburugamu Kurasshu!"
+      ]
+    },
+    {
+      "name": "Dirty Pair: Affair of Nolandia",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dirty Pair: Flight 005 Conspiracy",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dirty Pair OVA",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Download: Devil's Circuit",
+      "rarity": 65,
+      "aliases": [
+        "Download Namu Amida Butsu wa Ai no Uta"
+      ]
+    },
+    {
+      "name": "Genocidal Organ",
+      "rarity": 58,
+      "aliases": [
+        "Gyakusatsu Kikan",
+        "L'organo genocida"
+      ]
+    },
+    {
+      "name": "Genocyber",
+      "rarity": 65,
+      "aliases": [
+        "Jenosaibaa"
+      ]
+    },
+    {
+      "name": "Ghost in the Shell: SAC_2045 Season 2",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ghost in the Shell: SAC_2045 - Sustainable Warfare",
+      "rarity": 65,
+      "aliases": [
+        "Ghost in the Shell  SAC 2045 Movie",
+        "Ghost in the Shell: SAC_2045 - Guerra Sostenibile",
+        "Ghost in the Shell: SAC_2045 - Sustainable War",
+        "Koukaku Kidoutai: SAC_2045 - Jizoku Kanou Sensou"
+      ]
+    },
+    {
+      "name": "Ghost in the Shell - Stand Alone Complex 2nd GIG - Individual Eleven",
+      "rarity": 58,
+      "aliases": [
+        "GITS - Stand Alone Complex - 2nd GIG OAV",
+        "Ghost in the Shell: S.A.C. 2nd GIG - Individual Eleven",
+        "Koukaku Kidoutai S.A.C. 2nd GIG: Individual Eleven"
+      ]
+    },
+    {
+      "name": "Ghost in the Shell: Stand Alone Complex - Solid State Society",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ghost in the Shell - Stand Alone Complex - The Laughing Man",
+      "rarity": 58,
+      "aliases": [
+        "GITS - Stand Alone Complex OAV",
+        "Koukaku Kidoutai Stand Alone Complex: The Laughing Man"
+      ]
+    },
+    {
+      "name": "Ghost in the Shell: The New Movie",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "GITS Alternative Architecture",
+      "rarity": 58,
+      "aliases": [
+        "Ghost in the Shell Arise Alternative Architecture",
+        "Koukaku Kidoutai Arise: Alternative Architecture"
+      ]
+    },
+    {
+      "name": "Hero Mask",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Human Lost",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "ID: Invaded",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ingress",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Levius",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Love like aliens",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mezzo Forte",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Parasite Dolls",
+      "rarity": 68,
+      "aliases": [
+        "Parasaito Douruzu"
+      ]
+    },
+    {
+      "name": "Psycho Pass 3: First Inspector",
+      "rarity": 48,
+      "aliases": []
+    },
+    {
+      "name": "Psycho-Pass Providence",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Psycho-Pass: Sinners of the System Case 2 - First Guardian",
+      "rarity": 48,
+      "aliases": []
+    },
+    {
+      "name": "Sin: The Movie",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sound & Fury",
+      "rarity": 65,
+      "aliases": [
+        "Sound and Fury"
+      ]
+    },
+    {
+      "name": "Vexille - 2077 Nihon Sakoku",
+      "rarity": 68,
+      "aliases": [
+        "Vexille"
+      ]
+    },
+    {
+      "name": "Vivy: Fluorite Eye's Song",
+      "rarity": 49,
+      "aliases": [
+        "Vivy"
+      ]
+    },
+    {
+      "name": "Blame! movie",
+      "rarity": 35,
+      "aliases": [
+        "Blame film"
+      ]
+    },
+    {
+      "name": "Chaos;Head",
+      "rarity": 25,
+      "aliases": [
+        "Kaosu Heddo"
+      ]
+    },
+    {
+      "name": "Cowboy Bebop: The Movie",
+      "rarity": 40,
+      "aliases": [
+        "Knockin' on Heaven's Door"
+      ]
+    },
+    {
+      "name": "Ghost in the Shell - Innocence",
+      "rarity": 35,
+      "aliases": [
+        "Ghost in the Shell 2: Innocence",
+        "Innocence"
+      ]
+    },
+    {
+      "name": "No Guns Life",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Pale Cocoon",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Pluto",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Psycho-Pass 3",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Psycho-Pass: Sinners of the System Case 3 - On the Other Side of Love and Hate",
+      "rarity": 43,
+      "aliases": []
+    },
+    {
+      "name": "Psycho-Pass: The Movie",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Cowboy Bebop",
+      "rarity": 5,
+      "aliases": []
+    },
+    {
+      "name": "Inuyashiki Last Hero",
+      "rarity": 16,
+      "aliases": [
+        "Inuyashiki"
+      ]
+    },
+    {
+      "name": "Psycho-Pass 2",
+      "rarity": 16,
+      "aliases": []
+    }
+  ],
+  "timed-v4-wide-ascent-22-goggles": [
+    {
+      "name": "Adonis",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Agrippa Maintainer",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ai Shindou",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Annerize Mitake",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Asuka Kitamura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bisco Akaboshi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Blume",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chill",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chizuru Sakaki",
+      "rarity": 77,
+      "aliases": [
+        "Sakaki Chizuru"
+      ]
+    },
+    {
+      "name": "Cid Highwind",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Colossus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Cyclops",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Daichi Sawaguchi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Kusuriya",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Delacroix II",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Denpa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Densuke Aburaya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Desiree DeLite",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Dique Gunhale",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "DJ",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Dr. Nijinsky",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dr. Sadamaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Elmo Kridanik",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Erlock Sholmes",
+      "rarity": 85,
+      "aliases": [
+        "Herlock Sholmes"
+      ]
+    },
+    {
+      "name": "Fam Fan Fan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Felicia Mitsuki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Fritz",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Fuchou Sonoda",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Fukamichi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fumie Hashimoto",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Garnett",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gavane Gooney",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Giselle Collette",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Gora",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haru Shinkai",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hayashida Heihachi",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Heine",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Higuchi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hikari Nakazato",
+      "rarity": 80,
+      "aliases": [
+        "Nakazato Hikari"
+      ]
+    },
+    {
+      "name": "Ian Papov",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ikki Minami",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Inuko Shishidou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jaba",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jiron Amos",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Johann",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "John",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kaina",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Karena Nanjou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kasha Maverick",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kasumi Yashiro",
+      "rarity": 85,
+      "aliases": [
+        "Yashiro Kasumi"
+      ]
+    },
+    {
+      "name": "Kei Ayamine",
+      "rarity": 85,
+      "aliases": [
+        "Ayamine Kei"
+      ]
+    },
+    {
+      "name": "Kenji Tomosaka",
+      "rarity": 80,
+      "aliases": [
+        "Tomosaka Kenji"
+      ]
+    },
+    {
+      "name": "Kiefer",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Knotas",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Komiyan III",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Korojii",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kozue Satou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Labbas",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ladderrum Kune",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Leon Elliott",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Light",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Linne O'hara",
+      "rarity": 80,
+      "aliases": [
+        "Rinné O'Hara"
+      ]
+    },
+    {
+      "name": "Loki",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Mako",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Mamoru",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mashiro Kuna",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mathilda Alster",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Megumi Ookura",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Meiya Mitsurugi",
+      "rarity": 85,
+      "aliases": [
+        "Mitsurugi Meiya"
+      ]
+    },
+    {
+      "name": "Memenpu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mifuyu Torii",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Miki Tamase",
+      "rarity": 85,
+      "aliases": [
+        "Tamase Miki"
+      ]
+    },
+    {
+      "name": "Mikoto Yoroi",
+      "rarity": 85,
+      "aliases": [
+        "Yoroi Mikoto"
+      ]
+    },
+    {
+      "name": "Miri Unasaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Moukaku",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mugen Kaidou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nemo",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Number 20",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Oshaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Porche",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Potomuri Emnator",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Rag Uralo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ran Shushiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rinrin",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Rita Mordio",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Riten Mansei",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ruuji Familon",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Saki Nagatsuka",
+      "rarity": 77,
+      "aliases": [
+        "Nagatsuka Saki"
+      ]
+    },
+    {
+      "name": "Sakisaka",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Sam Coyne",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sandaime",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Sayoko Tsukinomori",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Seisaku",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Shinsaku Takasugi",
+      "rarity": 80,
+      "aliases": [
+        "Takasugi Shinsaku"
+      ]
+    },
+    {
+      "name": "Shuwajirou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sigma",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Sora Takeuchi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Stito",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sumika Kagami",
+      "rarity": 85,
+      "aliases": [
+        "Kagami Sumika"
+      ]
+    },
+    {
+      "name": "Suou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tagiru Akashi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Taichi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Taiki Kudou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tamonmaru Kusunoki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tank",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tom Benson",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tonpei Tachitsute",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Udon",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Usagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Valkyrie's Deus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Valya 'Valentine'",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Wataru Itabashi",
+      "rarity": 77,
+      "aliases": [
+        "Itabashi Wataru"
+      ]
+    },
+    {
+      "name": "Wizard",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wootbit Gunhale",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Xiao Ai",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Yamato Daiwa",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Yuni",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuuko Amasawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Zara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Zazu Torque",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Zephel",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Zoe Drake",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ade Kebe",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Akhmad",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Akisu",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Aletta Pace",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Anastasia Palma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Arale Norimaki",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Ayami Cherryblossom",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Baby 5",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Bardroy",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Bask Om",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Bellemer Cinq",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ben",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Benten no Chou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Bianchi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Bonnie Sparks",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Bun",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Cabbie",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Capote",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Cardia",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Chaa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Chad Taylor",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Chang Su Che",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Chao",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Chiyori",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chloe",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Chuck Lee",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Cicinho",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Coniel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Constanze Braunschbank Albrechtsberger",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Cookman",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Corone Dola",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Damian",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Dan Kuso",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Dersu Nizhny",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Doctor Gecko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Doctor J",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Doohan",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Dorian",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Dr. Shouko",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dylan Keats",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ethan",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Flamberge",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Franky (young)",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Friede",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Gareki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Garu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Gasur",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Gengai Hiraga",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Girarin",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Goro Hoshiwatari",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Go Seiba",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gouki Ichimonji",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Grizzly",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hamaoka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hanako Sagara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hanna-Justina Marseille",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Harvar de Eclair",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hippopotamus Gorgops",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hole",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hurley Kane",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ian Stein",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Impey Barbicane",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Iraga",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Iron Tager",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Iz",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Izayoi Miku",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Jan Russel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jirou Mochizuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Joco McDonnell",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Jou Anno",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jude Sharp",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Juri Sawai",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kagiri",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kaname Tosen",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Kanipan",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Karoo",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Keiichi Morisato",
+      "rarity": 68,
+      "aliases": [
+        "Morisato Keiichi"
+      ]
+    },
+    {
+      "name": "Kiev",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kino",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kiriwar",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kiyoshi Inukai",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Koala",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Komimasa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kotaro Mochizuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kuseta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kusunoki Rikka",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kyouhei Kashihara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Lal Mirch (adult)",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Lang Rangler",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Leo",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Leonardo Watch",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Lewis",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Lubbock",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Luis Garcia",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Lulis",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Madoka Amano",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mashira",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Matt",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Mayta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Meyer",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mika",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mikan",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mikoto Kiba",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mildred F. Fujimura",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Mimi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "MISAKA 10032",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Moegi Kazamatsuri",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Moria",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Motojirou Kajii",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mozu",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Nanaka Shirakawa",
+      "rarity": 68,
+      "aliases": [
+        "Shirakawa Nanaka"
+      ]
+    },
+    {
+      "name": "Nyanta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Odin",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Old Coco",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Oldface",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Oushirou Shirogane",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Pet",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Probs",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Quatre Rabarba Winner",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Rathty",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ravioli",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Retsuya Ichimonji",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Riku Nakano",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Roland Climbstein",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sabo (young)",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Selkie",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Shaia Hishizaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shinogu Hakuba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shougo Asagi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shun Midorikawa",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "SkyRider Shura",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Skywalk",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Suguru Oogushi",
+      "rarity": 68,
+      "aliases": [
+        "Oogushi Suguru"
+      ]
+    },
+    {
+      "name": "Summer",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Sunda Granitz",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Takuya Uozumi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuhito Ikoma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tetsuharu Fujita",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "TJ",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Umibozu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Vannie",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Vueko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Vulcan",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Wilbur",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Wings Alexander",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Yoshitaka Waya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Youtarou Rindou",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Yukina",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yurine",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yusho Sakaki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yusuke Fujisaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuya Sakaki",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Char Aznable",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Haruko Haruhara",
+      "rarity": 40,
+      "aliases": []
+    },
+    {
+      "name": "Jin Mo-Ri",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "License-less Rider",
+      "rarity": 33,
+      "aliases": []
+    },
+    {
+      "name": "Shinobu Oshino",
+      "rarity": 35,
+      "aliases": []
+    }
+  ],
+  "timed-v4-wide-ascent-22-named-weapons": [
+    {
+      "name": "Agrius Metamorphosis",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Akhilleus Kosmos",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Andreias Amarantos",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Antares Snipe",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Armor of Fafnir",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Avalon",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Balmung",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Bardiche",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bellerophon",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Blasted Tree",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Blitz Caliber",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Blood Fort Andromeda",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Breaker Gorgon",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Bridal Chest",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Caladbolg II",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Caliburn",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Casseur de Logistille",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Charity Bell",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Cross Mirage",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Crown Clown",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Crying Warmonger",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Dark Boots",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Diatrekhon Aster Lonkhe",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Dromeus Kometes",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "First Folio",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Gate of Babylon",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Golem Keter Malkuth",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Graf Eisen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hanging Gardens of Babylon",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Hippogriff",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Invisible Air",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Iron Hammer",
+      "rarity": 77,
+      "aliases": [
+        "Little Hammer Big Hammer"
+      ]
+    },
+    {
+      "name": "Judgment",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kavacha and Kundala",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kazikli Bei",
+      "rarity": 77,
+      "aliases": [
+        "Kazikli Bey"
+      ]
+    },
+    {
+      "name": "Kerykeion",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "La Black Luna",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Laevatein",
+      "rarity": 88,
+      "aliases": [
+        "Laevateinn"
+      ]
+    },
+    {
+      "name": "La Pucelle",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Left Hand - Xanadu Matrix",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Legend of Dracula",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Luminosite Eternelle",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mach Caliber",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Maria the Ripper",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mugen",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Nine Lives",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Phoebus Catastrophe",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Raising Heart",
+      "rarity": 88,
+      "aliases": [
+        "Raging Heart"
+      ]
+    },
+    {
+      "name": "Revolver Knuckle",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rho Aias",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Right Hand - Evil Eater",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "S2U",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Secret of Pedigree",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Sikera Ušum",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Strada",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Mist",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Trap of Argalia",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Troias Tragoidia",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Unlimited Blade Works",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Adramelech",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Aldan",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Ashisogi Jizo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Belvaac",
+      "rarity": 72,
+      "aliases": [
+        "Double-Bladed Axe: Belvaac"
+      ]
+    },
+    {
+      "name": "Benishidare",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Black Marlin",
+      "rarity": 72,
+      "aliases": [
+        "Water Dragon Possession: Black Marlin"
+      ]
+    },
+    {
+      "name": "Black Rope",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Bruiser Axe",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Camael",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Chain of a Thousand Miles",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Courechouse",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Crawstail",
+      "rarity": 72,
+      "aliases": [
+        "Infinite Uses: Crawstail"
+      ]
+    },
+    {
+      "name": "Cross Tail",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Daisenso",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Dragon Sword Reid",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Durandal",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Engetsu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Extase",
+      "rarity": 72,
+      "aliases": [
+        "Cutter of Creation: Extase"
+      ]
+    },
+    {
+      "name": "For Someone's Glory",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Franken",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Funkfreed",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gabriel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gaea Foundation",
+      "rarity": 72,
+      "aliases": [
+        "Phantasmagoria: Gaea Foundation"
+      ]
+    },
+    {
+      "name": "Gae Buidhe",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gae Dearg",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gegetsuburi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gideon",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Gonryomaru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gordius Wheel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Haguro Tonbo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Haineko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Haniel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hassaikai",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hekatonkheires",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Hina",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hisagomaru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hozukimaru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hyorinmaru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ichimonji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Incursio",
+      "rarity": 72,
+      "aliases": [
+        "Demon Armor: Incursio"
+      ]
+    },
+    {
+      "name": "Ionioi Hetairoi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Itegumo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kashu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Katen Kyokotsu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kazeshini",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kerubiel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kessui",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kinpika",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kinshara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kiribachi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kirisame",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Knight of Owner",
+      "rarity": 68,
+      "aliases": [
+        "Knight of Honor"
+      ]
+    },
+    {
+      "name": "Kogarashi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Konpira",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kubikiri Orochi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kyoka Suigetsu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Lionelle",
+      "rarity": 72,
+      "aliases": [
+        "Animal King Form: Lionelle"
+      ]
+    },
+    {
+      "name": "Mastema",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Metatron",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Michael",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Minazuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mirokumaru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mogura",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Muramasa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Napoleon",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nejibana",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nijigasumi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nonosama Bo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nozarashi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Oto",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Peacebringer",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Prelati's Spellbook",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Pretzel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Pumpkin",
+      "rarity": 72,
+      "aliases": [
+        "Roman Artillery: Pumpkin"
+      ]
+    },
+    {
+      "name": "Punishers",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Raika",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Raiu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Raphael",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Reppu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Rubicante",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Ruri'iro Kujaku",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sakanade",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Same-kiri Bocho",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sandalphon",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Scream",
+      "rarity": 72,
+      "aliases": [
+        "Military Music Dream: Scream"
+      ]
+    },
+    {
+      "name": "Shambhala",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Shekinah",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shigarami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shigure",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shinken Hakkyoken",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shinso",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shirauo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sode no Shirayuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sogyo no Kotowari",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Soto Muso",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Soul Solid",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Spectator",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Susanoo",
+      "rarity": 72,
+      "aliases": [
+        "The Speed of Lightning: Susanoo"
+      ]
+    },
+    {
+      "name": "Suzumebachi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Suzumushi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sword of Extermination",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tachikaze",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Takeru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tengumaru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tenken",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Terry Sword",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tobiume",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tsuchinamazu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tsunzakigarasu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Vimana",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Wabisuke",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Warabide Sword",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yamaoroshi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yatsufusa",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Yubashiri",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Zabaniya: Delusional Illusion",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Zabimaru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Zadkiel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Zafkiel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ace (One Piece sword)",
+      "rarity": 42,
+      "aliases": [
+        "Ace"
+      ]
+    },
+    {
+      "name": "Ame no Habakiri",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Arondight",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Clarent",
+      "rarity": 35,
+      "aliases": [
+        "Clarent Blood Arthur"
+      ]
+    },
+    {
+      "name": "Enkidu",
+      "rarity": 35,
+      "aliases": [
+        "Chains of Heaven"
+      ]
+    },
+    {
+      "name": "Kikoku",
+      "rarity": 30,
+      "aliases": [
+        "Kikoku Sword"
+      ]
+    },
+    {
+      "name": "Murakumogiri",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Nidai Kitetsu",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Rule Breaker",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Vasavi Shakti",
+      "rarity": 35,
+      "aliases": []
+    }
+  ],
+  "timed-v4-wide-ascent-22-mobile-games": [
+    {
+      "name": "Arknights: Perish in Frost",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hagane Orchestra",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Azur Lane: Queen's Orders",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Azur Lane: Slow Ahead!",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Bungo and Alchemist: Gears of Judgment",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Circlet Princess",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "#Compass 2.0",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Fate/Grand Order: First Order",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Girls' Frontline: Healing Chapter",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Girls' Frontline: Madness Chapter",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Seven Knights Revolution: Hero Successor",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "The Idolmaster Cinderella Girls Theater",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Fate/Grand Order: Absolute Demonic Front Babylonia",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Fate/Grand Order: Moonlight/Lostroom",
+      "rarity": 33,
+      "aliases": []
+    },
+    {
+      "name": "Rage of Bahamut: Virgin Soul",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Rage of Bahamut: Genesis",
+      "rarity": 16,
+      "aliases": []
+    }
+  ],
+  "timed-v4-wide-ascent-22-suits": [
+    {
+      "name": "Adam",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Adol Brinberg",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Agate Fluorite",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aika Sumeragi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ai Kawamoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aiko Tachibana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akane's Dad",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akari Komyouji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akatsuki Ogata",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Akeru Nishikura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Akihiko",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Aki Kagura",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Akimitsu Bizen",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Akino Yuugiri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Alain Kofune",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Alan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Alan Sylvasta",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Albert",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Albert Dux",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Alexandro Moretti",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Algard von Palettia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Allison Schultz",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Allo",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Almond",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Alpha",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Andou",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Andre Mancini",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Andrew",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Anju Munakata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Anoa McCormick",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Anri Teieri",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Anuma Kadou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Anzai Mitsuyoshi",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Anzu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Aoi-chan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Aoi Gouda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aoi Ogata",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Arachnea",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Aran Gardner",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Arata Kijitani",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Arayoshi Hatori",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Arbitro",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Arsene Lupin",
+      "rarity": 84,
+      "aliases": []
+    },
+    {
+      "name": "Arthur Milligan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Asako Tsukishima",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Asakusa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ash",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ashibe's Grandfather",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Ashiya Masaaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Assistant Principal",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aston Collins",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Asuka Kitamura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Atsushi Daikoku",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Atsushi Hayami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Atsushi Hirata",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Atsushi Kamiya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Auctioneer",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Augustus",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Ayaka Steiger",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ayame Jinguuji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ayano Yugiri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aya Yukishiro",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Azusa Miura",
+      "rarity": 84,
+      "aliases": []
+    },
+    {
+      "name": "Ban Klondike",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Barcode",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Baron Humbert von Gikkingen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Basil",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Battler Ushiromiya",
+      "rarity": 80,
+      "aliases": [
+        "Ushiromiya Battler"
+      ]
+    },
+    {
+      "name": "Bayler Barn",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Bear Walken",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Bekira",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Belze Rochefort",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Berga Gandor",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Bernard Simmons",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Bert Thomas",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Big Daddy",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Bill Travers",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Blood Dupre",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Bobby Ball",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Boccherini",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Brian J Mason",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Brist Blitz Broadhurst",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Bucket",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bunbee",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Byaku",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Byakuya Togami",
+      "rarity": 81,
+      "aliases": []
+    },
+    {
+      "name": "Cafe",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Calico",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Capo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Caramia",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Carlos",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Carmen",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Carrossea Doon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Cavi Campbell",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Cécile Croomy",
+      "rarity": 86,
+      "aliases": []
+    },
+    {
+      "name": "Cedric Jeanne Elmir",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chairman Moriyama",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Chief Buddha",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chiharu Kashima",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Chikage Kobayakawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chisato Ibara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Chizuru Sakaki",
+      "rarity": 77,
+      "aliases": [
+        "Sakaki Chizuru"
+      ]
+    },
+    {
+      "name": "Chosuke Nakamoto",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Chris Redgrave",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Christopher Aonuma",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Christopher Patagos",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chuck Sweagar",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Claudia McCunnen",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Cliff Gilbert",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Cognite Announcer",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Connery",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Cornelius Alba",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Cristiano Savonarola",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Daichi Narukami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Daido",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Daigo Ooedo",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Dai Kurotsuki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Akimi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Aoki",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Aritani",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Godou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Kiryuu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Seki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Daitetsu Kunikida",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Dalem",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Daley Wong",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Daniel Peterson",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Dantalion",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dario Garcini",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Daryl Cavendish",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "David",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "David Lawrence",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "David Pepper",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "David Rosenthal",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Demetrio Earthwold",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Demidemon",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Deputy Chief",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dick Gumshoe",
+      "rarity": 87,
+      "aliases": []
+    },
+    {
+      "name": "Director Mikuni",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Dmitri Romanee",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Don Bombie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Don Boyage",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Doni",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Doppo Kannonzaka",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Doppo Kunikida",
+      "rarity": 81,
+      "aliases": []
+    },
+    {
+      "name": "Dougen Takayanagi",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Draluc",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Duc d'Orleans",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Duke of Death",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Dylan Heim",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Earl Court Dorin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Edgar J. C. Ashenbert",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Edward",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Edward Lawrence",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eiichirou Kushima",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Eiichi Takahashi",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Eiji Sagimiya",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Eizo Yokoyama",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Elmo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Emilio",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Emilio Lowe",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Emilio Surre",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Emily",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Enrico Stivaletti",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Eri's Mom",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Erizona",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Escartin Mutsumune",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eufinley Tsuge",
+      "rarity": 77,
+      "aliases": [
+        "Tsuge Eufinley"
+      ]
+    },
+    {
+      "name": "Eugene Frosty",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fabious Verritti",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Federico",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Femieanne",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Fenrir",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Finn Oldman",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Fjodor Gergiev",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Forte Sherard",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Francis Carpenter",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Frederic March",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Free",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "French Language Teacher",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Fujisaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fukamachi School Headmaster",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Fukujirou Yasunaga",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Fukuma",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Fumihiko Matsumaru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fumiyuki Nielsen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Funaki Hiromasa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Funakoshi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Funetarou Momoki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Furio Tigre",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Fuyuharu Momozono",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Gauche's Aide",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Genbu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Gento Kuraku",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "George Koizumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Georges",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "George's Father",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "George Yamamori",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Gerhard Waltmuller",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Gibetto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Giuliano Flip",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Glenn Radars",
+      "rarity": 81,
+      "aliases": []
+    },
+    {
+      "name": "Godey",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Godot",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Goromaki Gondou",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Gouri Suidou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gras",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Guardian",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Guillaume",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Guin Sard Lineford",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Gustav",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gust Turbulence",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Hadenya",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hagi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Haizen",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hajime Katahira",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hajime Masatoki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hajime Yanagida",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hakase Clark",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hakuoh",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hanabusa's Dad",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hänsel",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Haori",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Haroku",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Harry Robert",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Haruka Luciela",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Haruka Nakatsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haru Natsume",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Haruo Oosugi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Harvey Livingston",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Hashimoto",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hatsue Nobidome",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Headmaster",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Heihachi Gonda",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Heinojo Nagatsuki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Heinrichs Berger",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Heitarou Onizuka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hellmann",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Helpart",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hematite Ramsbeck",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Henry Henderson",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Henry Marker",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hercule Poirot",
+      "rarity": 87,
+      "aliases": []
+    },
+    {
+      "name": "Herlock",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hideki",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hideo Kuki",
+      "rarity": 92,
+      "aliases": [
+        "Kuki Hideo"
+      ]
+    },
+    {
+      "name": "Hideo Matsumoto",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hideo Mochiyama",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hideo Nowake",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hidetoshi Nakata",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hideyoshi Sekigahara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hifumi Izanami",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Hiiragi Kyouichirou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hijiri Himuro",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Himuro-kun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hirofumi Satake",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hirokazu Arai",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hirokazu Takezaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiroki Kamikura",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Hiroki Segawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiroki Takasugi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiromi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiroshi Ochanomizu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hiroyuki Sugi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hitomi Shinano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hitou",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Hiver",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Honey Suzuki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hoojirou Samejima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Horike-sensei",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hosoya",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Host",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hotel Owner",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Howard Glass",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hozumi Sayaka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Hyou",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ibuki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ichigo Saitou",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Ichiro",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Ichiro Tendou",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ichirou Irabu",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Inspector Sakaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Irina Pyatkh",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Iru",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Isao Oota",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ishiyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Isshin Kakihara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Isuke Matsukawa",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Itaru Chigasaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Itsuki Ogiwara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Iwao Takatsuki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Izumi Shimomura",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Jack Barbazza",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jack Barron",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jack Renfield",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Jack Roth",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Jail Scaglietti",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "James Bond",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "James Ironside",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Jasper Varie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jean Benigni",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jean Croce",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jeeves",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jeeves Wodehouse",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jenos Hazard",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jeremy Charles Ferhlan",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Jewelry Dealer",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jill Konia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jin Kazama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jin Majima",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jinsaku Ajou",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Jin Tachibana",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jirou Semonsaburou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Joe Gibson",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Joe Kido",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Joel Goldschmidt VI",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Johnny Rayflo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jones",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Jouji Kitou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jouji Oba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Journalist",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Julius Monrey",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Julius Unios",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "June",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Junichi Hagio",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jun Takigawa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Jun Yamamoto",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Justice",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Jyuto Iruma",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kadena Mai",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kaede's Father",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kagali",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kagami",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kagano Heisuke",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kaitou Hyakushiki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kajihara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kametani",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kamio Haruko",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kamishima-bucho",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kamiya Tsukasa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanade Hanamine",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kanade Tsukishiro",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kannuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaori",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Hanayama",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Kunikida",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Orizuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Karashima-sensei",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Karato Hijiri",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kare",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Karel van der Werf",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Karr",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kasumi Yashiro",
+      "rarity": 85,
+      "aliases": [
+        "Yashiro Kasumi"
+      ]
+    },
+    {
+      "name": "Katori-kun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Katsuhiro Takei",
+      "rarity": 86,
+      "aliases": []
+    },
+    {
+      "name": "Katsuragi Ginji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Katsutoshi Nakazawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Katsuya Kumagai",
+      "rarity": 85,
+      "aliases": [
+        "Kumagai Katsuya"
+      ]
+    },
+    {
+      "name": "Katsuya Mori",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Katsuya Serizawa",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Kawarino",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kawori Sanada",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kazue Souma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazuhiro Kinjo",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kazuki Sakuraba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazukiyo Gouwa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazuma Nonagase",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kazumichi Irie",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kazuo Wakashika",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kazuo Yoshida",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Kazuya Yanagiba",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kei Ayamine",
+      "rarity": 85,
+      "aliases": [
+        "Ayamine Kei"
+      ]
+    },
+    {
+      "name": "Keigo Haji",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Keigo Taitou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kei Hiwatari",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Keiichi Ikari",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Keiichi Ogino",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Keiichirou Tachibana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Keiji Terada",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Keita Maki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Keita Sakuraba",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Keith Black",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Keith Gandor",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Keith Green",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Keith Violet",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Keiya Utou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Keizaburou Ouchi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Keizou Kirishima",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Kelly Vincent",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kengo",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kengo Kagemori",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kenji Yamazaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kensaku Ban",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kevin Hamilton",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kichine",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kikyou Kiri",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kimihiko Kimizuka",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "King of Fenarinarsa",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "King Yemma",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kiriko",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kiri Nikadou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kiriya Erika",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kisaragi Ninomai",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kiyoharu Gouwa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kiyota",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Koala Genkaku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kobayashi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Koharu Hondoumachi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kokuryuu Matsuoka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Doushita",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Iwahata",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Senoo",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Souma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kouki Takeda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kou Norizuki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kousuke Yagi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Koutarou Tokura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kouta Washio",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kouyaren Kaichou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kouzaburou Mizuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kubo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kuhonbutsu Taishi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kureson",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kurokawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kuromatsu",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kurtz",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kusui",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyou",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kyouhei Misawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyouichi Majima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyouko Shitou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kyousuke Kousaka",
+      "rarity": 75,
+      "aliases": [
+        "Kousaka Kyousuke"
+      ]
+    },
+    {
+      "name": "Kyouya",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Kyrie",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Kyuutaro Oba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lee Hastings",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Leicester Maycraft",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Leo Constantine Pinochle",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Leo Millafoden",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Leon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Leslie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Leslie Harris",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Linna Yamazaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lin Xiao Li",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Li Qian-De",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Loki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Long-Range Uncle",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Luke Atmey",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Luke Valentine",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Madoka Kokubunji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Maitre d'",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Majin Senbee",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mako",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Male Customer",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mama",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mamoru Sugita",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Man A",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Managariastinockle Lagu Edraikerius",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Maneo",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mao Kisaragi",
+      "rarity": 83,
+      "aliases": []
+    },
+    {
+      "name": "Marbas",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Maria Tachibana",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Marigan Howell",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Martha",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Mary Fastia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mary Gowland",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masaharu Ogata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masahiro Gotouda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masahiro Oda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masakaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masami Kudou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masami Oyamada",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masami Yamase",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masamune Habutae",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masanori Iseki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masashi Kusugi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masatoshi Minami",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masaya Hayami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masaya Kuroiwa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masaya Orihara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masayasu Wakabayashi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Masaya Wado",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mason Ordrosso",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Master T",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masumi Hayami",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Matsukawa Toranosuke",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Matsumoto",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Matsuura",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Max Watson",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Meister Kirisaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Meisuke 'Nube' Nueno",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Meiya Mitsurugi",
+      "rarity": 85,
+      "aliases": [
+        "Mitsurugi Meiya"
+      ]
+    },
+    {
+      "name": "Menou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mera",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Merooro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Michael Johnson",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Michael Steven",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Michel Kasugano",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Michihiko Suwa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Michiru's Father",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mickey Miller",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Midori Kuriyama",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Midori Okuike",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mihoshi Sensei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mikazuchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mikinosuke Shiraki",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Miki Tamase",
+      "rarity": 85,
+      "aliases": [
+        "Tamase Miki"
+      ]
+    },
+    {
+      "name": "Mikoto Shiratori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mikoto Yoroi",
+      "rarity": 85,
+      "aliases": [
+        "Yoroi Mikoto"
+      ]
+    },
+    {
+      "name": "Mimi Tachikawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Minami Yuri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minato",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minato Shin'ichirou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Minister Allan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Minister Brantz",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Misa Anehara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Misaki Kanou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Misao Yamamura",
+      "rarity": 83,
+      "aliases": []
+    },
+    {
+      "name": "Mishiro Executive Director",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Miss Bush-warbler",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mister Lewd Talk",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mita",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mitsugu Oota",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mitsuhiko Azuma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mitsuhiro Maniwa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mitsuki Mashiba",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Mitsuo Oikawa",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Miyako Tomaru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miyanomori Tadashi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Miya's Father",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mizubuchi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mizukoshi Mako",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Monio",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Monsieur Leon",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Moonface",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Morihito Chinen",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mori no Kuma-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Morris",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Motoi Yazaki",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Motoka Nogisaka",
+      "rarity": 88,
+      "aliases": [
+        "Nogisaka Motoka"
+      ]
+    },
+    {
+      "name": "Mototsugu Shirahama",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Mouton",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Hayward",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Ishikarii",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Kenneth",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Mayor",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Minami",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Shige",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Shishamo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ms. Manager",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ms. Producer",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mu He",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Muraoka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Nabuu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nagi",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Nakao",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Namie Sasaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Nanako Kuroi",
+      "rarity": 81,
+      "aliases": []
+    },
+    {
+      "name": "Nanato Mukaidou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Naoakira Saimon",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Naoe Shuro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Natsuki Sugano",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Natsume Kagiya",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Nazootona",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nebatakos",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Neil Kasdan",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Neuro Nogami",
+      "rarity": 86,
+      "aliases": []
+    },
+    {
+      "name": "Nick Lajuck",
+      "rarity": 92,
+      "aliases": []
+    },
+    {
+      "name": "Nina Stratoski",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ninzaburo Shiratori",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Noah Voltaire Wynknight",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nobuo Komiya",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Nono",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Noriyuki Izuna",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Norman Kingstadt",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Nova Grave",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Nozomu Kanou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nya",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Nyuikku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Obata",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Observer",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ogata",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ogma",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Oliver Thornton",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "One",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Onoue Producer",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Orc Politician",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Orlin Dunhill",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Osamu Kiba",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Osamu Kirin",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Owen Alldays",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Owen Kaios",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Owen Nicht",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Pace (young)",
+      "rarity": 77,
+      "aliases": [
+        "Pace"
+      ]
+    },
+    {
+      "name": "Patricia Haruna",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Patrick",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Patrick Rembrandt",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Paul Ferman",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Paul Moriyama",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Paul Radhabinod",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Paz",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Peppino",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Peter White",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Phoenix Wright",
+      "rarity": 76,
+      "aliases": []
+    },
+    {
+      "name": "Pietro Bradinov",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Pino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pootan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "President Hammond",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "President Shimaoka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Producer",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Professor Leff Lynor",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Professor Lund",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Professor Nicolas",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Professor Utonium Kitazawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Raita Oguma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ramon Mequinez",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Raveena Khan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Raven",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Raymond McGuire",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Rei Izumi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Reiji Amaha",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Reiji Fujita",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Reiji Kokonoe",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Reiji Takayama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Reika Tachibana",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Reiko Minami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Reinforce Zwei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rei Suwa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Remy Brefford",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Reno",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ricardo Martinez",
+      "rarity": 82,
+      "aliases": []
+    },
+    {
+      "name": "Richard Wellington",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Rie Nishida",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rihoko Furuta",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Riku Takatsuki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Rina Tachibana",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Risa Hayami",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Riyoko Ikeuchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rob",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Roger Emerson",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Roger Smith",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Roger T Stanford",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Rokurou",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Ronald Knox",
+      "rarity": 86,
+      "aliases": []
+    },
+    {
+      "name": "Rose Aleon",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Rosenberg",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Rudolf Hagen",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Rui Maita",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ryou Amakusa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryou Kikuchi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ryouma Mogami",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ryouta Kogure",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryusuke Inogami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuheita Iwazakura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuichi Minegishi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuji Mineyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryuunosuke Kataoka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryuunosuke Takamatsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuto Asamiya",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sabu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sadatsugu Nagaishi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sae Chabashira",
+      "rarity": 81,
+      "aliases": []
+    },
+    {
+      "name": "Saeki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Saeko Mizuki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sae Shirai",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Saginomiya Saya",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Saijou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakamoto",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sakano",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sakiko Tsuzuragawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakomizu Kaiji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Saku Fukuzawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakurako Soda",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sanada",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sanae",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sanan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sanzu",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Saori Shikijo",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Saori Shiraishi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sarara Saeki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sarina Tougou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sasagoi Touichirou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sasaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Satoru Takishima",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Satoru Watabe",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Satoshi Kouzuki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Satoshi Miwa",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Satsuki Kurogiri",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Satyajit Shyamalan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sayu's Mother",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Scarlet",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Scissors Sorcerer",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Seba Suuchan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Secretary",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Seiichiro Hara",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Seiji Midou",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Seiya Uzaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sekia",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sen'ichi Tamari",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sennosuke Shiratake",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sensei",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sergey Tarsian",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Setsuko Saijou (Saijo Joshi)",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Shalle Fen Shalle",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Shasho",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shengxue Mu",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Shibata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shie Sugihara",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Shigemichi Morimoto",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shigeo Gori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shiitake",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Shimada",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shimoda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinichi Watanabe",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shinji Ibuki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shinji Yamajiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinnosuke Kamei",
+      "rarity": 87,
+      "aliases": []
+    },
+    {
+      "name": "Shinozaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shintarou Mashuu",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Shiokawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shion Sonozaki",
+      "rarity": 80,
+      "aliases": [
+        "Sonozaki Shion"
+      ]
+    },
+    {
+      "name": "Shirou Kokufu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Shito Tachibana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shobon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shogo Muramasa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Shoutarou Hidari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shuji Inada",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shun Imaoji",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Shunsuke Akagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shuntarou Michikusa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Shunya Satou",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Shuuji Mashima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Slava Koronin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sniper Mask",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sommer",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sonata Kanzaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sora's Dad",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sosei Arakida",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Soshi Kikukawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Souichirou Nahashi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Souma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sourou Katou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Souryuu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sousuke Tanaka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Souta Saeki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Stephen Jounouchi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sugar Peas",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Suguro Ebitani",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Suguru Shimura",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Sully",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Supervisor Gooley",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Suteking",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Suzuri",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Sven Vollfied",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Sylia Stingary",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tadahiro Akutagawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tadashi Morizono",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tadashi Yasuoka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Taguchi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "T-AI",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Taichi Hoshimiya",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tajima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Taka'aki Morofushi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takahiko Hayaseura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takao Hiyama",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Takaomi Hiyama",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Takao Yamanobe",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takao Yatsuka",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Takashiro Giou",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Shiginuma",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Tobe",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Takeru Shirogane",
+      "rarity": 85,
+      "aliases": [
+        "Shirogane Takeru"
+      ]
+    },
+    {
+      "name": "Takuro Amano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takuto Endo",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Takuya Nakagura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tamaki Shima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tamamo Sakuraba",
+      "rarity": 77,
+      "aliases": [
+        "Sakuraba Tamamo"
+      ]
+    },
+    {
+      "name": "Tamayoshi Shima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tamotsu Houjou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tanaka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Taremimi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tarou Mitsuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Taro Yukishiro",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuhiko Umemiya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tatsumi Mino",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuru Miyazumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tawarayama Mangan",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Teddy Phillips",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tei",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tenkai Sumeragi",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Tenma Todoroki",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Teru Minamoto",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tetsuo Tosu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tetsuya Mikami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tezuka",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "That Man",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Theodore Constantine Pinochle",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "The Principal",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "The Rafflesia Man",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Thomas Morrison",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Titus",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Tobari Durandal Kumohira",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Togusa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tojuro Hattori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tokugawa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tokumaru Tatsumi",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tokunaga",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Tokuo Yanase",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tomiko Sakura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tomonari Kusano",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tomoya Kuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tooku Tokui",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tooru Shiga",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Toshihiko Momota",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toshimasa Wakasaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Toshio Nagasawa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Touka Nishikujou",
+      "rarity": 85,
+      "aliases": [
+        "Nishikujou Touka"
+      ]
+    },
+    {
+      "name": "Touki Ryuukotsuji",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Touya Saeki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Travis",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsukasa Asagiri",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tsukasa Jinguuji",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsuki Aoyama",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tsukimaru Nishimura",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsuneo Saikawa",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Tsunetomo Yamamoto",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Tsurusaki",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsuyoshi Kondo",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Tsuyoshi Segawa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Tubalcain Alhambra",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "TV News Reporter",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Twenty / Kai Nijuuri",
+      "rarity": 77,
+      "aliases": [
+        "Nijuuri Kai / Twenty"
+      ]
+    },
+    {
+      "name": "Ukon Kijima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ukyo",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Utaroku Ebisuya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Van Argiano",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Vanilla M. Repairs",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Vendredi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Verossa Acous",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Vespasianus",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Victor Hilshire",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Vijay Kumar Singh",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Vincent Coral",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Vincent Phantomhive",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Virgil Walsh",
+      "rarity": 79,
+      "aliases": []
+    },
+    {
+      "name": "Vlad",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Von Herder",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Waka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Walrus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Walter",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Wendy Satou",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Whisper (Shadowside)",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Wilfrid Kijima",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "William T. Spears",
+      "rarity": 84,
+      "aliases": []
+    },
+    {
+      "name": "Winfield",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Winston Geybridge",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wizard of Oz",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Yae Oda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yahiro Ifukube",
+      "rarity": 88,
+      "aliases": [
+        "Ifukube Yahiro"
+      ]
+    },
+    {
+      "name": "Yamaguchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yamino Ryuusuke",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yashi Nagomi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yasuhiko Shirabyoshi",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yasuhiro Nakajima",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Yayoi Konno",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yoshio Hatakeda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yoshitatsu Matori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yotsuya",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Youko Ayukawa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Yu",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Yujin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuka Okitsu",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Yukari Oosawa",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Yukari Ooshima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yukie Mishiro",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yukihiro Kiyomizu",
+      "rarity": 87,
+      "aliases": []
+    },
+    {
+      "name": "Yukiji Bandou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yukio Kurosu",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yukio Oikawa",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yuna",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Yuri Shibasaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yutaka Gotanda",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yuuichirou Nagata",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yuu Kojou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuuno Scrya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuuri Mashiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuusei Kondou",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yuuto Toshioka",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Yuuzou Mikami",
+      "rarity": 85,
+      "aliases": []
+    },
+    {
+      "name": "Yuzuru Suoh",
+      "rarity": 75,
+      "aliases": []
+    },
+    {
+      "name": "Yuzuyu's Father",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "Zack Patterson",
+      "rarity": 77,
+      "aliases": []
+    },
+    {
+      "name": "Zwei",
+      "rarity": 80,
+      "aliases": []
+    },
+    {
+      "name": "2V",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Aaron Adams",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Abesen",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Abraham Van Helsing",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Abrego",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Acca",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Adam Black",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Adolf Reinhart",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Aeon",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Agent Blend",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Agent Sugar",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Aion",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Airin Kizaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akagane Hakushiki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Aka Ibuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akane Hoshi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Akane Tsunemori",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Akari Koumoto",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Akatsuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akiharu Hino",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Akihiko Usami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Akihito Tsuwabuki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Aki Hiyami",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Aki Kikuchihara",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Akiko Nanbara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akio Manjoume",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Akira",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Akira Amamiya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Akira Touya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Aki Sekidera",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Aki Yosano",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Albert d'Andrésy",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Albert James Moriarty",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Albert Valentino",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Alexander W. Wood",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Alexis Leskinen",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Alfaro",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Alice Nonoyama",
+      "rarity": 65,
+      "aliases": [
+        "Nonoyama Arisu"
+      ]
+    },
+    {
+      "name": "Alikred",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Alucard",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Alucard (female form)",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Amari",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Amshel Goldsmith",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Angel Devil",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Announcer",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Anthony Lester",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Aoba Seragaki",
+      "rarity": 68,
+      "aliases": [
+        "Seragaki Aoba"
+      ]
+    },
+    {
+      "name": "April May",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Aquamarine Hoshino",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Arata Imamiya",
+      "rarity": 68,
+      "aliases": [
+        "Imamiya Arata"
+      ]
+    },
+    {
+      "name": "Arata Shindou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Arisa Mitaka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ariyoshi Hanta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Arnold Trancy",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Arsene Lupin II",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Arthur",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Asahiko Kakei",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Asami Kagari",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Asato Hidetaka",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ashiro",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ash Landers",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Aunt Herb",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ayaha Tsuge",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Aya Katsuragi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ayako Hiiragi",
+      "rarity": 68,
+      "aliases": [
+        "Hiiragi Ayako"
+      ]
+    },
+    {
+      "name": "Azusa Ishida",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Banaboster",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Baphomet",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Barbero",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Baron Kaidou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Baron Mayor",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Bastille",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Bazett Fraga Mcremitz",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Beatrice Roguena",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Bellboy",
+      "rarity": 68,
+      "aliases": [
+        "Booi"
+      ]
+    },
+    {
+      "name": "Bem",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Benika Takatori",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Benjamin",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Benjamin Woodman",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Benten",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Berg Katse",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Bianca's Father",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Biggs",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Big Saigo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Bill Sullivan",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Billy Katagiri",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Biting Snake Fist Sneck",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Biu Yuen",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Black Jack",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Bob",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Bobby Singer",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Borscht",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Brad Crawford",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Brandon Heat",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Brian Meno Moderato",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Brita",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Bunny Higgins",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Butler",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Cadis Etrama di Raizel",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Cain Warlock",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Cait Sith",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Campanella the Fool",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Camus",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Canary",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Capone Bege",
+      "rarity": 46,
+      "aliases": []
+    },
+    {
+      "name": "Caracal",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Carl",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Carl Rosenthal",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Carmine",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Carny",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Cathy",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Chad Adkins",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Chain Sumeragi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Chairman",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Chairman Mashita",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Chan",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Chapati Lola",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chiara Farrell",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Chief",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Chief Editor",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chief Konoe",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Chifuyu Orimura",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Chiharu Kiyohara",
+      "rarity": 68,
+      "aliases": [
+        "Kiyohara Chiharu"
+      ]
+    },
+    {
+      "name": "Chihiro Ayasato",
+      "rarity": 68,
+      "aliases": [
+        "Ayasato Chihiro"
+      ]
+    },
+    {
+      "name": "Chihiro Kawashima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Chin",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Chisa Sakurai",
+      "rarity": 65,
+      "aliases": [
+        "Sakurai Chisa"
+      ]
+    },
+    {
+      "name": "Chitose Takatsukasa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chiyo Shimada",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Chizuru Tachibana",
+      "rarity": 58,
+      "aliases": [
+        "Tachibana Chizuru"
+      ]
+    },
+    {
+      "name": "Christophe Blanc",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Classroom Teacher",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Claude",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Cliff",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Clive Roland",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Cody Balfour",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Colonel",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Corgy",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Count Magnus Lee",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Courfeyrac",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Co-worker A",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Cynthia Moore",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Czeslaw Meyer",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Daichi Kuraki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Daidouji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Daiki Isurugi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Daishi Akita",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Aramaki",
+      "rarity": 57,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Kambe",
+      "rarity": 69,
+      "aliases": []
+    },
+    {
+      "name": "Dallas Genoard",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Dalmecia",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Damian",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Daniel Monroe",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Dante",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Daphne",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Daten City High School Principal",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Dayōn",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dean",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Death the Kid",
+      "rarity": 62,
+      "aliases": []
+    },
+    {
+      "name": "Debito",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Decetive Yamazaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dee Dunstan",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Delico",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Demiurge",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Detective A",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Detective Todo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dice man",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dietrich von Lohengrin",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Dio Brando (young)",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Dirrell",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Doctor Zed",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Dogusaburou Oniyama",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dominic",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Donald Brown",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Donovan Desmond",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Douglas Rosenberg",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Douki-kun",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dr. Abraham Van Helsing",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Drei",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dr. Jason Bates",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dr. Kenzo",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Dr. Shamal",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Dr. Stylish",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Duke Everlue",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dustiness Ford Ignis",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Dwhite Gordon",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Ebuchi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Eddie Cassano",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Edgar",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Edo Phoenix",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Edward Kent",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Edward Midford",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Edward Rutherford",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Eiji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Eizou Netsuki",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Ekoda",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Elis Kastinen",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Elmer C. Albatros",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Elvis",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Embryo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Emiya Shirou",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "En",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Ennis",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Enomoto",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Eric Nishijima",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Eric the Whirlwind",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Eri Kagurazaka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Eri Ochiai",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Erito Juumonji",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Eri Watabe",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ernst Zimmerman",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ero Hon G Men",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Eusine",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Eve Tearm",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Fad",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Fafnir",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Falco",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Fecor",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Felicita",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Fin Cruda",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Fire Defense Agency Chief",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Flide",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Fool",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Franklin Bidan",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Frank Sahwit",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Franz Bonaparta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Freddy O'Martian",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Fred Porlock",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Friederich Tanner",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Fujii Ren",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Fujiwara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Fujiyama Mayumi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Fukumoto",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Fukuro",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Fumiaki Uchida",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Fumio Atsuhiko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Futaba Igarashi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Future Wonder",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Fuyuhiko Kuzuryuu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Fuyuto Kyougoku",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gabriel",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Gabriel Sekaibashi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gajeel (Edolas)",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Gakuto Shimazu",
+      "rarity": 68,
+      "aliases": [
+        "Shimazu Gakuto"
+      ]
+    },
+    {
+      "name": "Gaku Yashiro",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Galdo Gasper",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Gara",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Gareth",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gato",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Gavin Hunter",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Genbu Kururugi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "General Manager",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Genichi Norose",
+      "rarity": 65,
+      "aliases": [
+        "Norose Gen'ichi"
+      ]
+    },
+    {
+      "name": "Genji Kajarishi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Genji Ronoue",
+      "rarity": 68,
+      "aliases": [
+        "Ronoue Genji"
+      ]
+    },
+    {
+      "name": "Genjuurou Kazanari",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Genma Shizume",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Gentou Nogizaka",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Genya Tachibana",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Genzou Kawai",
+      "rarity": 71,
+      "aliases": [
+        "Kawai Genzou"
+      ]
+    },
+    {
+      "name": "George Joestar I",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "George Ushiromiya",
+      "rarity": 68,
+      "aliases": [
+        "Ushiromiya George"
+      ]
+    },
+    {
+      "name": "Georg Tanner",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gidrel",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Gigas Terano",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gin Dojima",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Ginshiro Toyama",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Gin Toudou",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Ginzo Nakamori",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Giorgio",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Giovanni Rammsteiner",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Goat Butlers",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gonzo Komiya",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Good Night Shimokawa",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Goone",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Goose Perkins",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gordon",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Goro Otaki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Gorou Kobayashi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Goro Yatagarasu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Gotou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Gouzou Kamekura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Gozaburo Kaiba",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Grell Sutcliff",
+      "rarity": 69,
+      "aliases": []
+    },
+    {
+      "name": "Grevil de Blois",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Grimsley",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Grings Kodai",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Gui Balville Abeilles",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Gunzou Chihaya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Guren Soshigaya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gustave St. Germain",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gustavo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gustavo Bagetta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Gyan Cinquedea",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Habahiro Hige",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hachirou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hagashima-sensei",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hairein",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Hajime Kindaichi",
+      "rarity": 57,
+      "aliases": []
+    },
+    {
+      "name": "Hajime Menjyou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hajime Saitou",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Hajime Shibata",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hakim Atawari",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hakuto Kunai",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hamura",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Hana Somei",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Handsomely Masked Sweet Mask",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Hans",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Harold West Jeb",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Harry Anders",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Harry Burnsworth",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Haruhiko Ichijo",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Haruhiko Usami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Haruka Hoshimiya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Haru Kato",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Haruka Uehara",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Haruno Yanagi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Haruta",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hasegawa Kodaka",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Hatano",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hatori Sohma",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Hawes",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Hayami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hayate",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hayato Goshogawara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hazama",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hazuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hazuki Shinonome",
+      "rarity": 68,
+      "aliases": [
+        "Shinonome Hazuki"
+      ]
+    },
+    {
+      "name": "Heath Kazama Flick",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Heath Oslo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Heinlein",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Helmut Felt",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Henrietta Akaba",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hera",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Herbert Muller",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hiasa Sekuro",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hideo Toyotomi",
+      "rarity": 68,
+      "aliases": [
+        "Toyotomi Hideo"
+      ]
+    },
+    {
+      "name": "Hideto Tange",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hideyoshi Ushiromiya",
+      "rarity": 68,
+      "aliases": [
+        "Ushiromiya Hideyoshi"
+      ]
+    },
+    {
+      "name": "Hideyuki Maeda",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Hiiko Oosugi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hikari Nire",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Hikigaya Hachiman",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Himeno Kimihara",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hinata Tachibana",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Hirama",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hiro",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hiroe Ogawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hirokazu Tainaka",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Hirokazu Ukita",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Hiroki Hanzawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hiroki Irushima",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hiromi Miyagawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hirooka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hiroshi Nohara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hiroshi Uchiyamada",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hiroto",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hiroto Minaka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hisako Kajiura (v2)",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hisui Kisaragi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hitsuji-san",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hizuru Minamikata",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hoichiro Ohma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hokusai Azuma",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Homare Kuba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Homeless Man",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Homeroom Teacher",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Honami Chiwaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hoodlum",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hoou Ban",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hopkins",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Hoshio Yamano",
+      "rarity": 68,
+      "aliases": [
+        "Yamano Hoshio"
+      ]
+    },
+    {
+      "name": "Hosokawa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Houjou Omamori",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Howard Link",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Hurry Taylar",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hyouta Ashikaga",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Hyuse",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Ian Smith",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Iceburg",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Ichiro Inuyashiki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Ichiryuu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ichiyou Higuchi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Iemitsu Sawada",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Igor",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ikkei Takamine",
+      "rarity": 68,
+      "aliases": [
+        "Takamine Ikkei"
+      ]
+    },
+    {
+      "name": "Ill Ratt",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Inspector Anderson",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Inspector Heinrich Lunge",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Inspector Yuminaga",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Inugami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Inugami (Female)",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Io Hokari",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Irina Jelavic",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Isaac Morton",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Isaac Ray Pelham Westcott",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Isaka Ryuuichirou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Isamu Kenmochi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Isamu Tamaru",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ishigami",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ishihara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ishikawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Itsuki Isozaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ivan Glaziev",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Ivlenkov",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Iwao Uesugi",
+      "rarity": 65,
+      "aliases": [
+        "Uesugi Iwao"
+      ]
+    },
+    {
+      "name": "Iyami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Izumi Hayakawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Izuru Kamukura",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Jackal",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jake Russell",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "James Black",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "James's Father",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Janitor",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jenaro",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Jeremiah",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Jessica Ushiromiya",
+      "rarity": 68,
+      "aliases": [
+        "Ushiromiya Jessica"
+      ]
+    },
+    {
+      "name": "Jim Hayward",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jinpei Matsuda",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Jinzaburou Matoba",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jirou Gamou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jirou Tomitake",
+      "rarity": 58,
+      "aliases": [
+        "Tomitake Jirou"
+      ]
+    },
+    {
+      "name": "Jitsui",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "JK",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jody Hayward",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Joe Kenneddy",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Joel Woods",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Johannes",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "John",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "John Doe",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "John Elbourne",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "John H. Watson",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "John Smith",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Joker",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jolly",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jonathan",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Jonathan Joestar",
+      "rarity": 56,
+      "aliases": []
+    },
+    {
+      "name": "Jonathan Joestar (young)",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Josef Kankaansyrja",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Joseph Copeland",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Joseph Eschonbach",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Joshua Christopher",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Jouji Tanaka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jun Harazuka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Junigh Coolph",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Junya Kaneshiro",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Juuza Amakusa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kadokura",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kaede Tenjouji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kagari",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kagari Shuusei",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kagetane Hiruko",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kageyama",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kagezaki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kagurazaka Jun",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kai",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kaibara",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kai Ichinose",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kaika Itsuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kaishounachi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kakeru Ozawa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kakizaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kaminaga",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kanae Satou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kaname Junko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kanda",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kane McDougall",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Kan Kikuchi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kanzaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kanzo Mogi",
+      "rarity": 57,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Daichi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kaoruko Usui",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Misato",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Murasaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Tanimura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Karanomori Shion",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Karl Househoff",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Karsten",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Karuta Roromiya",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kashiwagi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kasumi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Katashiro Ryousuke",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Katou-sensei",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Katsuji Kamiya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Katsumi Karasawa",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Katsuragi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Katsuyuki Kamiyama",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kawamata",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kawasaki Saki",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kazane Kagari",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kazuhiko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kazuhiko Sugihara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kazuhisa Kiryuu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kazuko Mogi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kazuma",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kazunori Honma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kazuo Matayoshi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kazuomi Hoshina",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kazuomi Sakaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kazushi Serimiya",
+      "rarity": 65,
+      "aliases": [
+        "Serimiya Kazushi"
+      ]
+    },
+    {
+      "name": "Kazutaka Muraki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Keigo Kurusu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Keiichi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Keiichirou Shinozaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Keiji Akimoto",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Keiji Kisaragi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Keiji Kuganuma",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Keiji Tanaka",
+      "rarity": 65,
+      "aliases": [
+        "Tanaka Keiji"
+      ]
+    },
+    {
+      "name": "Keiji Yagi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kei Matoba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kei Mikhail Ignatov",
+      "rarity": 72,
+      "aliases": []
+    },
+    {
+      "name": "Keisuke Kagami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Keisuke Ootori",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Keith",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kelly",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kemo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kengo Akechi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ken Goshiki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kengo Shinzaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ken Itou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kenji Makabe",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kenji Meshiya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kenji Mitsuura",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kennedy",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kenneth",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kenny",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kentaro Sanada",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kentaro Yamamoto",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kenya Kobayashi (Adult)",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Khi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kiba Sameoka",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kiichiro Misumi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kimihiko Komaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kinnosuke Ikezawa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kinshiro Morooka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kirameki Mikawa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kirika Tachibana",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kirisame",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kitamura Yuusaku",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kiyonaga Matsumoto",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kiyonori Yakumo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kiyoshi Maeda",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Klaus Grad",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Koichi Azuma",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Koichi Moroha",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Koichi Shido",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kojuurou Takeda",
+      "rarity": 68,
+      "aliases": [
+        "Takeda Kojuurou"
+      ]
+    },
+    {
+      "name": "Koko Hekmatyar",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Kometsuki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Koori Ui",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Koreyoshi Kitamura",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Koroshiya Sazaemon",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Korshikov Ulchenko",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kosaku Kawajiri",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kosame",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kotaro Tatsumi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kotaro Tomoe",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kotarou Tennouji",
+      "rarity": 48,
+      "aliases": [
+        "Tennouji Kotarou"
+      ]
+    },
+    {
+      "name": "Kotetsu Segawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kotoko Fujioka",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kotori's Mother",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kouchou Tendou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Koudai Arima",
+      "rarity": 68,
+      "aliases": [
+        "Arima Koudai"
+      ]
+    },
+    {
+      "name": "Kouhei Araki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kou Honda",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kouichi Nimura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kouichirou Toudou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Aono",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Fujiyoshi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Matsuoka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Koujindani",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kou Seiya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kousuke Houji",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Kou Taiki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Koutarou Katsuragi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kou Yaten",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Koyomi Shirakawa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Krauss Uchiromiya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kujaku Nijou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kumicho",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kuniharu Ogino",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kunio Itou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kunio Matsumoto",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kunizuka Yayoi",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Kuraha",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kurahashi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kuramoto Itou",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Kuranosuke Momiyama",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kuraudo Ooishi",
+      "rarity": 58,
+      "aliases": [
+        "Ooishi Kuraudo"
+      ]
+    },
+    {
+      "name": "Kuriyagawa Kouji",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kurosaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kuroto Mogari",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kurou Amano",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Kuroudo Akabane",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kuroudo Dazai",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kutou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kyle",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Kyoji Mujou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Kyouichi Teshigahara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kyouji Atsuzawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kyouko Kagami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kyoushirou Jimon",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kyousuke Iwaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kyousuke Kamijou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kyousuke Kishi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Kyousuke Munakata",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kyrie Ushiromiya",
+      "rarity": 68,
+      "aliases": [
+        "Ushiromiya Kyrie"
+      ]
+    },
+    {
+      "name": "L",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "L. A.",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Laciff",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ladd Russo",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Laigle",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Lambo Bovino (adult)",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Lamorak",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Laomoto Khan",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Laplace no Ma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Larry Butz",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Larry Markson",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Lawyer",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Lech Szymanowski",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Leo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Leo Baskerville",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Leonardo Apollo",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Leonardo Silva",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Leorio Paladinight",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Liam Diethel",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Liberta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Linda",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Lin Sui-Xi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Lion",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Litchi Faye-Ling",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Little Demon",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Lizard",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Lobos",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Loke",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Looker",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Louie",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Louis",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Louis James Moriarty",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Lovro",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Luc",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Luca",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Lucette Audevie",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Lucian",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Luck Gandor",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Luigi Claes",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Lussuria",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Machiko Iwabuchi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Machine Gun Sanada",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Madiath Mesa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Madoka Amano",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Madoka Narumi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Magenta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Maid Cafe Manager",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mai Kannazuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Maiza Avaro",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Hitouji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Horii",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Kagami",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Kakizaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mama Nagataki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mamoru Suwa",
+      "rarity": 65,
+      "aliases": [
+        "Suwa Mamoru"
+      ]
+    },
+    {
+      "name": "Manabu Hara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Manabu Honma",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Manabu Nishizono",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Manager",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Manager Kano",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Manager Yoshizawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mana Walker",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mandarin Kinoshita",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Manfred Beriam",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Manfred von Karma",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mao Nakaizumi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mao Yenrai",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Marc",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Marco Adriano",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Marco Peperoncino",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Marero",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Margit Eberbach",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mario Higuma",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mari's father",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mark",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Martin Geese",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Marvin Grossberg",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masaharu Date",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masahiko Kida",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Masahito Shibata",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masa Hoshika",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masakazu Masaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masamune Kido",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Masamune Matsuoka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Masanobu Honda",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masao Kume",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Masaru Honjou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Masaru Konaka",
+      "rarity": 68,
+      "aliases": [
+        "Konaka Masaru"
+      ]
+    },
+    {
+      "name": "Masaru Oofuna",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masataka Ashiya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Masataka Hiki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Masato",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masato Ikegaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masato's father",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masaya Hinata",
+      "rarity": 68,
+      "aliases": [
+        "Hinata Masaya"
+      ]
+    },
+    {
+      "name": "Masayoshi Satsuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masayuki Oogami",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Masuda",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Masumi Nishijima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Masuo Fuguno",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Match",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Math teacher",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Matsumura",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Matsuno Choromatsu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Matsuno Ichimatsu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Matsuno Karamatsu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Matsuno Osomatsu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Matsuno Todomatsu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mattalast Balory",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Max Galactica",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Maya Takahashi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mayer Amit",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mayhem",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mayor of Blytonbury",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mayor Shimazu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mayumi Tsuwabuki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "MC Mya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "MCQ",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Meiga",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Melt-Anything Wizard",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mia Fey",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Michel Belmont",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Midori Kishibe",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mihari Otosuna",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mikihiro Tsukimura",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Miki Ishimoto",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mikiko Kashiwagi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Miki Magata",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Miles Edgeworth",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Milly Thompson",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Mimiko Katsuragi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mina Hazuki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Mina Simington",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Minoru Fujii",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Miracle Itou",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mirei",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Misaki Kirihara",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Misako Yagami",
+      "rarity": 65,
+      "aliases": [
+        "Yagami Misako"
+      ]
+    },
+    {
+      "name": "Mister Kaneari",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Misuzu Hasue",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mitsuka Yoshimine",
+      "rarity": 68,
+      "aliases": [
+        "Yoshimine Mitsuka"
+      ]
+    },
+    {
+      "name": "Mitsuki Hayase",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mitsuzo Soroi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Miyako",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Miyoshi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Miyo Takano",
+      "rarity": 48,
+      "aliases": [
+        "Takano Miyo"
+      ]
+    },
+    {
+      "name": "Mizuno Ami",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Moeka Kiryuu",
+      "rarity": 58,
+      "aliases": [
+        "Kiryuu Moeka"
+      ]
+    },
+    {
+      "name": "Momokichi Momoi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Momonga",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Monchen Zao",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mondo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Monokuma",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Moretti",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Morio Osanai",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mori Sonou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Moritsuka Shun",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Morozumi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Moses",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mosquito",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Motoba Takeshi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Motokichi Kinuta",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Mougan Tanakamaru",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Aizawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Backlot",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Chang",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Ishibashi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Legend",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Saridakis",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Mrs. Okumoto",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Stone",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Sukizo",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Tanaka",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Wild",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Yamazaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Muchi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mukasa",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Murdoch Swan",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mutsuki Nenga",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mutsumi Chino",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Mutta Nanba",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Mysterious Man",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nadeshiko Benibara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Naegi Makoto",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Nagafukada Sumio",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nagamasa Makihara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nagamichi Aidou",
+      "rarity": 59,
+      "aliases": []
+    },
+    {
+      "name": "Nagare Konoe",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Nakamura",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nakasago",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nanako's father",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nana Up",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nandarou-kun",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Naoto Tachibana",
+      "rarity": 64,
+      "aliases": []
+    },
+    {
+      "name": "Naoya Nitta",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Naoyasu Kirihara",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Narumi Kure",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Natose",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Natsuhiko Moriaki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Natsuki Aoi",
+      "rarity": 65,
+      "aliases": [
+        "Aoi Natsuki"
+      ]
+    },
+    {
+      "name": "Natsuki Subaru",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Natsume Ichinose",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Natsuo Ichinomi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Negi Springfield",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Neil Leagan",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nelson Thorndyke",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Nene Sonono",
+      "rarity": 65,
+      "aliases": [
+        "Sonono Nene"
+      ]
+    },
+    {
+      "name": "Nerin Simmons",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nero Vanetti",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nicholas D. Wolfwood",
+      "rarity": 48,
+      "aliases": []
+    },
+    {
+      "name": "Nicholas Wayne",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Niko Hirata",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ninja Master M",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "No.502",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Noboru Yoshikawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nobuyuki Sugou",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Nogiku Nago",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Noss",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Nova",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "November 11",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Obsidian",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ochiai",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Odagiri",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Oda Raika",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ohgi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Okano",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Okita",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Old Man",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Onihei Yamamoto",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Onsen-Mark",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Onyx",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Oonishi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ootake",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Orias Oswell",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Orimura Chifuyu",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Osamu Tejima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Oscar Claudel",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Otojirou Kawakami",
+      "rarity": 71,
+      "aliases": [
+        "Kawakami Otojirou"
+      ]
+    },
+    {
+      "name": "Pakunoda",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Palamedes",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Palnedo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Pannacotta Fugo",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Papa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Park Mu-Jin",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Pat Box",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Pekoms",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Petr Čapek",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Pezzo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Pisco",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Placido Russo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "President David Hoope",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "President Inomoto",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "President Tanaka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Prince Diamond",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Prince Justin",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Principal",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Principal Kuno",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Principal Shinonome",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Private Sakharov",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Professor Kusco",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Prosciutto",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Purse Snatcher",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rai Fudatsuki",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Raito Shiba",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ram",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ramuda",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Randy",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ran Mori",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Ratel",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Raymond Bishop",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Reborn (adult)",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Redd White",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Reegs",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rei",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Rei Asaka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rei Hidaka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rei Hoomaru",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Reiji",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Reiji Maruko",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Reiji Mitsurugi",
+      "rarity": 68,
+      "aliases": [
+        "Mitsurugi Reiji"
+      ]
+    },
+    {
+      "name": "Reiji Namikawa",
+      "rarity": 60,
+      "aliases": []
+    },
+    {
+      "name": "Reiko Asakura",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Rei Sagara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Rena Asaoka",
+      "rarity": 65,
+      "aliases": [
+        "Asaoka Rena"
+      ]
+    },
+    {
+      "name": "Ren Tsukimi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Ren Tsuruga",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ren Uesugi",
+      "rarity": 68,
+      "aliases": [
+        "Uesugi Ren"
+      ]
+    },
+    {
+      "name": "Resasuke",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Richard Hellsing",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Richard Riesman",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Richten Marlheit",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Rihito Hiyakawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rikurou Aisaka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Riley",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Rindou Shinouji",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ring",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rinsuke Akai",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Rintarou Okabe",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Rin Yamabuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Risako Nagisa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rizou Nakimoto",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Robert E. O. Speedwagon",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Roberto Materazzi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Roland",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Rollo",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Romario",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Ronnie Sukiart",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ronnie 'The Jaws'",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ronove",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Roses",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Rudolf Ushiromiya",
+      "rarity": 68,
+      "aliases": [
+        "Ushiromiya Rudolf"
+      ]
+    },
+    {
+      "name": "Ruhi Jiston",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rui",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ruizawa",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Ryo Kanzato",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Ryoko Masudamasu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ryotaro Dojima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ryou Tachibana",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ryouto Mitsuka",
+      "rarity": 65,
+      "aliases": [
+        "Mitsuka Ryouto"
+      ]
+    },
+    {
+      "name": "Ryou Utagawa",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Ryudo",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Ryuichiro Nomaru",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuichi Morikami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuji Gondou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuji Munakata",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuya Hyuuga",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuzouji Kouzou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ryuuzou Kusunoki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sachiko Fujinuma",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Sade",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sae Niijima",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Saeno Hiiragi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Saiki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sainan",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Saint-Germain",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sakae Kadowaki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Sakaguchi Haruo",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sakakibara Genichirou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sakon",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sakuma",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sakura Kagurazaka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sakura Yoshino",
+      "rarity": 61,
+      "aliases": [
+        "Yoshino Sakura"
+      ]
+    },
+    {
+      "name": "Sakuya Ootori",
+      "rarity": 68,
+      "aliases": [
+        "Ootori Sakuya"
+      ]
+    },
+    {
+      "name": "Sakyou Furuichi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Salva Ene Tibesti",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Samuel Hardy",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "San",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sandy",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sango Yokomizo",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Sanoyo Kanzaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "San Xu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sarzant Evol",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sasha",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sasha Dejanstahl Voban",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Satori Magiru",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Satoru Kido",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sawada Tsunayoshi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Sawatari",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Sayaka Ichinose",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sayaka Minami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sayuri's father",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Scarface",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Scott",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sean Cone Cone",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Segal Crekessa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Seido Hishigata",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seidou Takizawa",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Seifu Kiyokaze",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Seigou Sasayama",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seiichi Inoba",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Seiichiro Tatsumi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Seiji Haitani",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seiji Manabe (young)",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seiji Nanatsuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Seijirou Inui",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seimei Aoyagi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seishirou Klaus",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seizaki Zen",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seizou Amagi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Selim Bradley",
+      "rarity": 48,
+      "aliases": []
+    },
+    {
+      "name": "Senmu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Senpai-san",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sergeant Menshov",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Sergio Bucksworth",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seri Agawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Serika Itou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Seth Rich Carter",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shachou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shadow Joker",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shaft",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shain",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shao Lan",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sheldon",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Sheril Kamelot",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sherlock Holmes",
+      "rarity": 57,
+      "aliases": []
+    },
+    {
+      "name": "Shigeki Ozaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shiho Miyano",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Shiho Nishizumi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shin Fukuhara",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Shin Funaba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shingo Midou",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Shingo Souma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shinichi Yoshizumi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shining Saotome",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Shinji Kume",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shinji Ogawa",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Shinji Yoshimatsu",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shinobu Enomoto",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shinobu Takatsuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shino Hizuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shintaro Chaki",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Shinya Kougami",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shiomi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shione Kouzuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shion Kuresato",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shiro Mibu",
+      "rarity": 65,
+      "aliases": [
+        "Mibu Shiro"
+      ]
+    },
+    {
+      "name": "Shizuka Hiratsuka",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Shizuku Ninomiya",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Shizumu Ekuso",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shougo Jinnai",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shougo Mizorogi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shouhei Kuzuya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shouji Arima",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shouko Baba",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shouko Inari",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shouta Sawada",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shouzou Tadokoro",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shuichi Aizawa",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Shuuhei Amamiya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shuuichi Wagatsuma",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Shuu Koibuchi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Shyuuichi Wakui",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sidaris",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Silver Heart",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Silvia van Hossen",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sir Arthur Hellsing",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sir Hugh Irons",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sir Integra Fairbrook Wingates Hellsing",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sir Shelby M. Penwood",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Smith",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sol",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Solomon Goldsmith",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Somuku Kanou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sonia Summers",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Sophia Nishikinomiya",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Soranosuke Hoshikage",
+      "rarity": 68,
+      "aliases": [
+        "Hoshikage Soranosuke"
+      ]
+    },
+    {
+      "name": "Sorata Arisugawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sougen Esaka",
+      "rarity": 68,
+      "aliases": [
+        "Esaka Sougen"
+      ]
+    },
+    {
+      "name": "Sougetsu Ootori",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Souichi Nagamori",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Souichirou Kadotake",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Souichirou Kuzuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Souichirou Sena",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Souichiro Yabe",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Soushi Miketsukami",
+      "rarity": 46,
+      "aliases": []
+    },
+    {
+      "name": "Soushi Sazanami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sousuke Ajino",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sousuke Yaotome",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Souta Kazama",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Spirit Albarn (Death Scythe)",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Springfield",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Stanley A. Dickenson",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Stella Bremer",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Stephen Loud",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Steve Mason",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Steven Stone",
+      "rarity": 59,
+      "aliases": []
+    },
+    {
+      "name": "Suemaru Wataya",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Suezou Hokari",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Suginami",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Sugura Sasaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Suguru Teshigawara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sukuna Gojou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Sumire Muroto",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Suzuka Takinami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Suzukaze Aoba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Suzuko Nozawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Syunpei",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tadanori Urushibara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tadokoro",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Taihei Doma",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Taisuke Sawanaga",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Takafumi Yokozawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takako Kubo",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Takami",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Takamichi T. Takahata",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Takamine",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takasaki Manabu",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Inagaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Kiuchi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Nasujima",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Terada",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takasu Ryuuji",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Takasu Yasuko",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Takaya Kurisu",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Takayuki Mima",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takeaki Enomoto",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takefumi Auchi",
+      "rarity": 68,
+      "aliases": [
+        "Auchi Takefumi"
+      ]
+    },
+    {
+      "name": "Take Hirako",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Takeo Gouda",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Takeo Takemura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takeru",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takeru Kuroki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Takeshi Hirokawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takeshi Ooi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Takeshi Shinjou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takuma Torao",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Takumi Hayakawa",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Takumi Kubomura",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Takumi Kudo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Takumi Rindou",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Tamo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tamotsu Yanagihara",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tarou Kanou",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Taruelle",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuma Ushiyama",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tatsumi Nojima",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tatsumi Saiga",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuo Hori",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuya Katori",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuya Yuasa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuyoshi Kasai",
+      "rarity": 65,
+      "aliases": [
+        "Kasai Tatsuyoshi"
+      ]
+    },
+    {
+      "name": "Tatsuzo",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Taylor Green",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tearju Lunatique",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tejima",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Tenma Hidaka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Teppei Iwaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Teruhiko Kumakashi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Teruki Maeno",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Terumasa Takai",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tetsuma Kusaribe",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Tetsuro Okonogi",
+      "rarity": 50,
+      "aliases": [
+        "Okonogi Tetsurou"
+      ]
+    },
+    {
+      "name": "Thatch",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "The Baby",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "The Fourth",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "The Major",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "The Violence Fiend",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tiko (male form)",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tina",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Toby Tredwell",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Togami Byakuya",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Tohru Adachi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Toichiro Suzuki",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Tokikage",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tokiomi Tohsaka",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Tokisada Kaga",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tokiwadai Dorm Supervisor",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tomako Inugaya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tommy Fujioka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tomoaki Watanabe",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tomohiro Narasaki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tomoki Hashizume",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tomomi Masaoka",
+      "rarity": 53,
+      "aliases": []
+    },
+    {
+      "name": "Tomosuke Matsumoto",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tom Tanaka",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Tonio Andretti",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Tony Montana",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tooru Ogasawara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tooru Sayonaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Toratarou Kobayashi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Toshiharu Shibahime",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Toshimi Konagawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Toshiyuki Aoshima",
+      "rarity": 71,
+      "aliases": [
+        "Aoshima Toshiyuki"
+      ]
+    },
+    {
+      "name": "Totomaru Isshiki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Toucan",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tougo Takise",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Touma  Amakasu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Touma Kusaka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tousuke Iwasaki",
+      "rarity": 71,
+      "aliases": [
+        "Iwasaki Tousuke"
+      ]
+    },
+    {
+      "name": "Towa Higurashi",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Toyosumi P",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Triela",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tsubasa Katagiri",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tsubota",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tsuchiya",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Tsugio Bando",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Tsukino",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Tsunenaga Tamaki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Tsuyoshi Samejima",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Turner",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Turner Grey",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ugoro Kanzaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Umehara Masayoshi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Urie Sogami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Uro",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ushiromiya Krauss",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "US National Security Advisor",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Vainney Halter",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Vance",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Vanno Clemente",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Vasili Laptev",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Vector",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Veratos",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Verrocchio",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Vice Foreign Minister Darlian",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Vice President",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Vicky",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Vidso",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Vincent Vanetti",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Vincent Van Hossen",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Virus",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Visa",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Viscount of Druitt",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Visitor",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Walter Evans",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Warlock",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Warmer",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Watanabe",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Wataru Ozawa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Wataru Takagi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Watchdog-Man",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Weevil Underwood",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Wei Pang",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Wen",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Wild Wolf",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Wilhelm Molders",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Wilhelm van Astrea",
+      "rarity": 48,
+      "aliases": []
+    },
+    {
+      "name": "Will A. Zeppeli",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "William James Moriarty",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Wilson Phillips",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Winston Payne",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "WISE Agent",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Wish / Prince Chris",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yabouki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yakumo Koizumi",
+      "rarity": 68,
+      "aliases": [
+        "Koizumi Yakumo"
+      ]
+    },
+    {
+      "name": "Yakunin",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yakuza Underboss",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yamamoto-sensei",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yamato",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yamato Naoe",
+      "rarity": 68,
+      "aliases": [
+        "Naoe Yamato"
+      ]
+    },
+    {
+      "name": "Yanagi",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Yanaoka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yang",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Yano",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yasuharu Funasaka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yasuji Ban",
+      "rarity": 65,
+      "aliases": [
+        "Ban Yasuji"
+      ]
+    },
+    {
+      "name": "Yasuoka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yasushi Takagi",
+      "rarity": 68,
+      "aliases": [
+        "Takagi Yasushi"
+      ]
+    },
+    {
+      "name": "Yasutaka Morinaga",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yayoi Aoyagi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yayoi Shinozuka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yohei Fujita",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yoko Takahashi",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Yoshida",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Yoshihiko Hasegawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yoshihiro Kurosaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yoshiki Fukasawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yoshimitsu Hourai",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yoshinaka Amadeus Nishina",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yoshitoki Washuu",
+      "rarity": 50,
+      "aliases": []
+    },
+    {
+      "name": "Yoshiuo Minamoto",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yoshiyuki Kusunoki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yoshiyuki Terada",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Yoshua McBear",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Youichi Aikawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Youichi Takatoo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Youko Itoigawa",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Youko Nakaizumi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "You Miyagi",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "You Qi Lu",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yousuke Tsuji",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yui Saitou",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Yui Takamura",
+      "rarity": 71,
+      "aliases": [
+        "Takamura Yui"
+      ]
+    },
+    {
+      "name": "Yukie Satou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yukihiro Saitou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yukihito Yashiro",
+      "rarity": 71,
+      "aliases": [
+        "Yashiro Yukihito"
+      ]
+    },
+    {
+      "name": "Yukiji Yamai",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yukina Kurotsuka",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yukino Chrysant",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yukio Hirayama",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yukio Tonegawa",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuko 'Kaoru' Imai",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuna D. Kaito",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuria Harudera",
+      "rarity": 68,
+      "aliases": [
+        "Harudera Yuria"
+      ]
+    },
+    {
+      "name": "Yuri Petrov",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yusho Sakaki",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yusuke Sakurai",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Yuu Himura",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuuji Date",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuuji Katakura",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuuji Kenmi",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Yuuji Kiryuu",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuuji Tsuwabuki",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Yuuka Amino (adult)",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuuki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuuko Maruyama",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuuko Tanabe",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuu Nikaidou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuusuke Nakanishi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuusuke Saitou",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Yuutaro Fukuda",
+      "rarity": 61,
+      "aliases": []
+    },
+    {
+      "name": "Yuutarou Ishii",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuu Tosaki",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Yuya Kazami",
+      "rarity": 51,
+      "aliases": []
+    },
+    {
+      "name": "Yuzuru Akie / Joe",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Zachary",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Zachry Feiss",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Zange Natsume",
+      "rarity": 58,
+      "aliases": []
+    },
+    {
+      "name": "Zen",
+      "rarity": 71,
+      "aliases": []
+    },
+    {
+      "name": "Zenji Saiga",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Zeroemon Kiryuin Sakon",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Zhou",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ziege",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Zigfried von Schroeder",
+      "rarity": 68,
+      "aliases": []
+    },
+    {
+      "name": "Ange Ushiromiya",
+      "rarity": 35,
+      "aliases": [
+        "Ushiromiya Ange"
+      ]
+    },
+    {
+      "name": "Ciel Phantomhive",
+      "rarity": 33,
+      "aliases": []
+    },
+    {
+      "name": "Firo Prochainezo",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Hayate Ayasaki",
+      "rarity": 43,
+      "aliases": []
+    },
+    {
+      "name": "Hina",
+      "rarity": 38,
+      "aliases": []
+    },
+    {
+      "name": "Ippei Kusaba",
+      "rarity": 40,
+      "aliases": []
+    },
+    {
+      "name": "Isshin Kurosaki",
+      "rarity": 39,
+      "aliases": []
+    },
+    {
+      "name": "Iwao Kuroiwa",
+      "rarity": 40,
+      "aliases": []
+    },
+    {
+      "name": "Kasumi Miwa",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Katsuya Honda",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Kiritsugu Emiya",
+      "rarity": 33,
+      "aliases": []
+    },
+    {
+      "name": "Kobeni Higashiyama",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Koutarou Amon",
+      "rarity": 20,
+      "aliases": []
+    },
+    {
+      "name": "Kuro",
+      "rarity": 20,
+      "aliases": []
+    },
+    {
+      "name": "Kyosuke Higuchi",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Lind L. Tailor",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Mephisto Pheles",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Mikazuki Yozora",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Monkey D. Garp",
+      "rarity": 39,
+      "aliases": []
+    },
+    {
+      "name": "Naki",
+      "rarity": 40,
+      "aliases": []
+    },
+    {
+      "name": "Noiz",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Pegasus J. Crawford",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Reinhard van Astrea",
+      "rarity": 42,
+      "aliases": []
+    },
+    {
+      "name": "Ryo Saeba",
+      "rarity": 44,
+      "aliases": []
+    },
+    {
+      "name": "Shin",
+      "rarity": 35,
+      "aliases": []
+    },
+    {
+      "name": "Soichiro Yagami",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Tadaomi Karasuma",
+      "rarity": 39,
+      "aliases": []
+    },
+    {
+      "name": "Tenten",
+      "rarity": 25,
+      "aliases": []
+    },
+    {
+      "name": "Tooru Mutsuki",
+      "rarity": 24,
+      "aliases": []
+    },
+    {
+      "name": "Touta Matsuda",
+      "rarity": 33,
+      "aliases": []
+    },
+    {
+      "name": "Van Hohenheim",
+      "rarity": 28,
+      "aliases": []
+    },
+    {
+      "name": "Vergo",
+      "rarity": 40,
+      "aliases": []
+    },
+    {
+      "name": "Yoshikage Kira",
+      "rarity": 26,
+      "aliases": []
+    },
+    {
+      "name": "Yukinori Shinohara",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Akira Mado",
+      "rarity": 8,
+      "aliases": []
+    },
+    {
+      "name": "Brook",
+      "rarity": 16,
+      "aliases": []
+    },
+    {
+      "name": "Conan Edogawa",
+      "rarity": 10,
+      "aliases": []
+    },
+    {
+      "name": "Muzan Kibutsuji",
+      "rarity": 12,
+      "aliases": []
+    },
+    {
+      "name": "Shigeru Akagi",
+      "rarity": 15,
+      "aliases": []
+    },
+    {
+      "name": "Yuri Briar",
+      "rarity": 15,
+      "aliases": []
+    }
+  ]
+};
+for(const q of bank)if(DEC02_ANSWER_ADDITIONS[q.id])q.answers.push(...DEC02_ANSWER_ADDITIONS[q.id]);
+const DEC02_ALIAS_MERGES={
+  "timed-v4-wide-ascent-22-athletes": {
+    "Kojiro Hyuga": [
+      "Kojirou Hyuga"
+    ],
+    "Ko Kitamura": [
+      "Kou Kitamura"
+    ],
+    "Ichiro Miyata": [
+      "Ichirou Miyata"
+    ],
+    "Kunimitsu Tezuka": [
+      "Tezuka Kunimitsu"
+    ],
+    "Ryota Kise": [
+      "Ryouta Kise"
+    ],
+    "Shintaro Midorima": [
+      "Shintarou Midorima"
+    ],
+    "Hanamichi Sakuragi": [
+      "Sakuragi Hanamichi"
+    ]
+  },
+  "timed-v4-wide-ascent-22-clergy": {
+    "Shiro Fujimoto": [
+      "Shirou Fujimoto"
+    ],
+    "Kikyo": [
+      "Kikyou"
+    ]
+  },
+  "timed-v4-wide-ascent-22-suits": {
+    "Kogoro Mouri": [
+      "Kogoro Mori"
+    ],
+    "Reigen Arataka": [
+      "Arataka Reigen"
+    ]
+  }
+};
+for(const q of bank)if(DEC02_ALIAS_MERGES[q.id])for(const [name,aliases] of Object.entries(DEC02_ALIAS_MERGES[q.id])){const a=q.answers.find(a=>a.name===name);a.aliases=[...(a.aliases||[]),...aliases];}
 return bank;})();
 if(typeof module!=="undefined")module.exports=POWER_LEVEL_QUESTIONS;
