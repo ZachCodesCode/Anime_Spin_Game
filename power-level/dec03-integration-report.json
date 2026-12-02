@@ -1,0 +1,261 @@
+[
+  {
+    "mode": "ascent",
+    "topic": "earth-powers",
+    "id": "timed-v4-wide-ascent-23-earth-powers",
+    "original": 17,
+    "incoming": 432,
+    "added": 432,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 449,
+    "expected_final": 449,
+    "tiers": {
+      "Fodder": 5,
+      "Side Character": 13,
+      "Rare": 121,
+      "Limit Break": 1,
+      "Deep Cut": 309
+    }
+  },
+  {
+    "mode": "ascent",
+    "topic": "gamblers",
+    "id": "timed-v4-wide-ascent-23-gamblers",
+    "original": 22,
+    "incoming": 207,
+    "added": 207,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 229,
+    "expected_final": 229,
+    "tiers": {
+      "Fodder": 4,
+      "Side Character": 13,
+      "Rare": 19,
+      "Limit Break": 1,
+      "Deep Cut": 192
+    }
+  },
+  {
+    "mode": "ascent",
+    "topic": "slice-of-life",
+    "id": "timed-v4-wide-ascent-23-slice-of-life",
+    "original": 34,
+    "incoming": 1000,
+    "added": 1000,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 1034,
+    "expected_final": 1034,
+    "tiers": {
+      "Fodder": 9,
+      "Side Character": 25,
+      "Rare": 14,
+      "Limit Break": 1,
+      "Deep Cut": 985
+    }
+  },
+  {
+    "mode": "ascent",
+    "topic": "dogs",
+    "id": "timed-v4-wide-ascent-23-dogs",
+    "original": 17,
+    "incoming": 959,
+    "added": 959,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 976,
+    "expected_final": 976,
+    "tiers": {
+      "Fodder": 5,
+      "Side Character": 9,
+      "Rare": 71,
+      "Limit Break": 1,
+      "Deep Cut": 890
+    }
+  },
+  {
+    "mode": "ascent",
+    "topic": "towns",
+    "id": "timed-v4-wide-ascent-23-towns",
+    "original": 40,
+    "incoming": 74,
+    "added": 74,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 114,
+    "expected_final": 114,
+    "tiers": {
+      "Fodder": 9,
+      "Side Character": 26,
+      "Rare": 37,
+      "Limit Break": 1,
+      "Deep Cut": 41
+    }
+  },
+  {
+    "mode": "ascent",
+    "topic": "mystery",
+    "id": "timed-v4-wide-ascent-23-mystery",
+    "original": 25,
+    "incoming": 572,
+    "added": 572,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 597,
+    "expected_final": 597,
+    "tiers": {
+      "Fodder": 6,
+      "Side Character": 15,
+      "Rare": 54,
+      "Limit Break": 1,
+      "Deep Cut": 521
+    }
+  },
+  {
+    "mode": "ascent",
+    "topic": "spirit-seers",
+    "id": "timed-v4-wide-ascent-23-spirit-seers",
+    "original": 27,
+    "incoming": 332,
+    "added": 332,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 359,
+    "expected_final": 359,
+    "tiers": {
+      "Fodder": 7,
+      "Side Character": 17,
+      "Rare": 4,
+      "Limit Break": 1,
+      "Deep Cut": 330
+    }
+  },
+  {
+    "mode": "descent",
+    "topic": "plant-powers",
+    "id": "timed-v4-descent-14-plant-powers",
+    "original": 18,
+    "incoming": 139,
+    "added": 139,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 157,
+    "expected_final": 157,
+    "tiers": {
+      "Fodder": 5,
+      "Side Character": 8,
+      "Rare": 27,
+      "Deep Cut": 117
+    }
+  },
+  {
+    "mode": "descent",
+    "topic": "spiky-hair",
+    "id": "timed-v4-descent-14-spiky-hair",
+    "original": 45,
+    "incoming": 1036,
+    "added": 1036,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 1081,
+    "expected_final": 1081,
+    "tiers": {
+      "Fodder": 11,
+      "Side Character": 26,
+      "Rare": 130,
+      "Deep Cut": 914
+    }
+  },
+  {
+    "mode": "descent",
+    "topic": "comedy",
+    "id": "timed-v4-descent-14-comedy",
+    "original": 38,
+    "incoming": 2411,
+    "added": 2411,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 2449,
+    "expected_final": 2449,
+    "tiers": {
+      "Fodder": 12,
+      "Side Character": 30,
+      "Rare": 38,
+      "Deep Cut": 2369
+    }
+  },
+  {
+    "mode": "descent",
+    "topic": "student-council",
+    "id": "timed-v4-descent-14-student-council",
+    "original": 23,
+    "incoming": 184,
+    "added": 184,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 207,
+    "expected_final": 207,
+    "tiers": {
+      "Fodder": 6,
+      "Side Character": 8,
+      "Rare": 10,
+      "Deep Cut": 183
+    }
+  },
+  {
+    "mode": "descent",
+    "topic": "magic-items",
+    "id": "timed-v4-descent-14-magic-items",
+    "original": 30,
+    "incoming": 78,
+    "added": 78,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 108,
+    "expected_final": 108,
+    "tiers": {
+      "Fodder": 6,
+      "Side Character": 17,
+      "Rare": 80,
+      "Deep Cut": 5
+    }
+  },
+  {
+    "mode": "descent",
+    "topic": "at-sea",
+    "id": "timed-v4-descent-14-at-sea",
+    "original": 15,
+    "incoming": 5,
+    "added": 5,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 20,
+    "expected_final": 20,
+    "tiers": {
+      "Fodder": 3,
+      "Side Character": 6,
+      "Rare": 6,
+      "Deep Cut": 5
+    }
+  },
+  {
+    "mode": "descent",
+    "topic": "staffs-wands",
+    "id": "timed-v4-descent-14-staffs-wands",
+    "original": 26,
+    "incoming": 204,
+    "added": 204,
+    "duplicates": 0,
+    "other_exclusions": 0,
+    "final": 230,
+    "expected_final": 230,
+    "tiers": {
+      "Fodder": 5,
+      "Side Character": 15,
+      "Rare": 30,
+      "Deep Cut": 180
+    }
+  }
+]
