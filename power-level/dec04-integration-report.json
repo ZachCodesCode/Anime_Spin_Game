@@ -17,7 +17,8 @@
       "Limit Break": 1,
       "Deep Cut": 293
     },
-    "baseline_hash": "d4300a3a04b29acebde8c70dcd7e25b877ad464729d440b3016b9aa5134eff8b"
+    "baseline_hash": "d4300a3a04b29acebde8c70dcd7e25b877ad464729d440b3016b9aa5134eff8b",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "ascent",
@@ -25,19 +26,20 @@
     "id": "timed-v4-wide-ascent-24-artists",
     "original": 20,
     "incoming": 14752,
-    "added": 13922,
+    "added": 14752,
     "baseline_alias_merges": 0,
-    "production_holds": 830,
-    "final": 13942,
+    "production_holds": 0,
+    "final": 14772,
     "projected": 14772,
     "tiers": {
       "Fodder": 6,
-      "Side Character": 223,
-      "Rare": 258,
+      "Side Character": 240,
+      "Rare": 296,
       "Limit Break": 1,
-      "Deep Cut": 13454
+      "Deep Cut": 14229
     },
-    "baseline_hash": "7c963b4fef8f44409fd2d42910b543dea932486ac90219ed79b6fd4eb6424ce8"
+    "baseline_hash": "7c963b4fef8f44409fd2d42910b543dea932486ac90219ed79b6fd4eb6424ce8",
+    "owner_reviewed_additions": 830
   },
   {
     "mode": "ascent",
@@ -57,7 +59,8 @@
       "Limit Break": 1,
       "Deep Cut": 361
     },
-    "baseline_hash": "2310b447ab978f11fe09e3cd4b32d6c27e8ee92c78db66fe30ca5ab05ac8278f"
+    "baseline_hash": "2310b447ab978f11fe09e3cd4b32d6c27e8ee92c78db66fe30ca5ab05ac8278f",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "ascent",
@@ -65,19 +68,20 @@
     "id": "timed-v4-wide-ascent-24-giant-swords",
     "original": 16,
     "incoming": 128,
-    "added": 5,
+    "added": 128,
     "baseline_alias_merges": 0,
-    "production_holds": 123,
-    "final": 21,
+    "production_holds": 0,
+    "final": 144,
     "projected": 144,
     "tiers": {
       "Fodder": 5,
-      "Side Character": 9,
-      "Rare": 4,
+      "Side Character": 30,
+      "Rare": 22,
       "Limit Break": 1,
-      "Deep Cut": 2
+      "Deep Cut": 86
     },
-    "baseline_hash": "b8bba656f6c9116aa361a0f23a37a9b02b4d121741bb93bd945d34e36e40e3e3"
+    "baseline_hash": "b8bba656f6c9116aa361a0f23a37a9b02b4d121741bb93bd945d34e36e40e3e3",
+    "owner_reviewed_additions": 123
   },
   {
     "mode": "ascent",
@@ -97,7 +101,8 @@
       "Limit Break": 1,
       "Deep Cut": 634
     },
-    "baseline_hash": "0cc2cc9630febccb244bea874d4a7e483064daf823e3025449fd2899de8feb3c"
+    "baseline_hash": "0cc2cc9630febccb244bea874d4a7e483064daf823e3025449fd2899de8feb3c",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "ascent",
@@ -117,7 +122,8 @@
       "Limit Break": 1,
       "Deep Cut": 606
     },
-    "baseline_hash": "c9c3a1c26b0f1a00b6cac86f5512601b5143661f67107aee7f78da76c70b12ba"
+    "baseline_hash": "c9c3a1c26b0f1a00b6cac86f5512601b5143661f67107aee7f78da76c70b12ba",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "ascent",
@@ -137,7 +143,8 @@
       "Deep Cut": 123,
       "Rare": 17
     },
-    "baseline_hash": "21d06f1091a85f6495e0e1ab88e3b5de68ceddc3a321890e0013cda4e1db30c0"
+    "baseline_hash": "21d06f1091a85f6495e0e1ab88e3b5de68ceddc3a321890e0013cda4e1db30c0",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "descent",
@@ -156,7 +163,8 @@
       "Rare": 121,
       "Deep Cut": 482
     },
-    "baseline_hash": "feac7963197005885dd71eedcaad6703eccbe826beb9c502b10990551baec10c"
+    "baseline_hash": "feac7963197005885dd71eedcaad6703eccbe826beb9c502b10990551baec10c",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "descent",
@@ -175,7 +183,8 @@
       "Rare": 19,
       "Deep Cut": 42
     },
-    "baseline_hash": "a1b06f5f33bc402f1617a9c6f6a0d4fdcf9979688bce6e3a7aaebd027a98d1ce"
+    "baseline_hash": "a1b06f5f33bc402f1617a9c6f6a0d4fdcf9979688bce6e3a7aaebd027a98d1ce",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "descent",
@@ -194,7 +203,8 @@
       "Rare": 21,
       "Deep Cut": 33
     },
-    "baseline_hash": "a96f7a463459ceb156d8a6e5c40679a3b753b600d20666485b01255e82b102e3"
+    "baseline_hash": "a96f7a463459ceb156d8a6e5c40679a3b753b600d20666485b01255e82b102e3",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "descent",
@@ -213,7 +223,8 @@
       "Rare": 29,
       "Deep Cut": 101
     },
-    "baseline_hash": "617e4813b207a945628629fad41afb366d32c0d45fe5d2e61aca7a8f3baeb5c5"
+    "baseline_hash": "617e4813b207a945628629fad41afb366d32c0d45fe5d2e61aca7a8f3baeb5c5",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "descent",
@@ -231,7 +242,8 @@
       "Side Character": 10,
       "Rare": 4
     },
-    "baseline_hash": "df8ef586a9196feb15b57c6ab4924f5bc3b7875116a2e071bcae87f0622dd76c"
+    "baseline_hash": "df8ef586a9196feb15b57c6ab4924f5bc3b7875116a2e071bcae87f0622dd76c",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "descent",
@@ -250,7 +262,8 @@
       "Rare": 99,
       "Deep Cut": 94
     },
-    "baseline_hash": "f841d3f84d266909bd864f7f14e256341e1f8a7b55f536051fc08d83416301b5"
+    "baseline_hash": "f841d3f84d266909bd864f7f14e256341e1f8a7b55f536051fc08d83416301b5",
+    "owner_reviewed_additions": 0
   },
   {
     "mode": "descent",
@@ -269,6 +282,7 @@
       "Rare": 238,
       "Deep Cut": 635
     },
-    "baseline_hash": "617a0cd8a83254ce7cf564b604bfce9d87ee9ee6d2db2600f119d6105b5d45f1"
+    "baseline_hash": "617a0cd8a83254ce7cf564b604bfce9d87ee9ee6d2db2600f119d6105b5d45f1",
+    "owner_reviewed_additions": 0
   }
 ]

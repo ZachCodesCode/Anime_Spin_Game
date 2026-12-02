@@ -7,7 +7,8 @@ const digest=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('he
 test('December 4 scheduled banks reconcile, preserve baselines and retain scoring',()=>{
  assert.deepEqual(R.select(A,'2026-12-04'),report.filter(x=>x.mode==='ascent').map(x=>x.id));
  assert.deepEqual(D.select(all,'2026-12-04'),report.filter(x=>x.mode==='descent').map(x=>x.id));
- assert.equal(report.reduce((n,x)=>n+x.final,0),20111);
+ assert.equal(report.reduce((n,x)=>n+x.final,0),21064);
+ assert.equal(report.reduce((n,x)=>n+x.owner_reviewed_additions,0),953);
  for(const x of report){const q=all.find(q=>q.id===x.id);assert.ok(q);assert.equal(q.answers.length,x.final);assert.equal(x.original+x.added,x.final);assert.equal(x.incoming,x.added+x.production_holds);assert.equal(digest(q.answers.slice(0,x.original).map(a=>[a.name,a.rarity])),x.baseline_hash);
   const forms=new Map();for(const a of q.answers){assert.ok(Number.isInteger(a.rarity)&&a.rarity>=0&&a.rarity<=100,x.id+': '+a.name);for(const form of [a.name,...a.aliases||[]]){const key=C.normalize(form);assert.ok(key,x.id+': '+form);assert.ok(!forms.has(key)||forms.get(key)===a.name,x.id+': '+form);forms.set(key,a.name);}}
   const playable=x.mode==='descent'?D.bank(all).find(y=>y.id===x.id):q;

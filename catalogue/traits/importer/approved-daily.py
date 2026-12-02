@@ -33,6 +33,10 @@ CREATE TABLE IF NOT EXISTS approved_daily_evidence(
  id TEXT PRIMARY KEY, entity_id TEXT NOT NULL, question_id TEXT NOT NULL,
  source_kind TEXT NOT NULL, rights_review TEXT NOT NULL, release_gate TEXT NOT NULL,
  status TEXT NOT NULL, source_payload TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS approved_daily_review_events(
+ id TEXT PRIMARY KEY, entity_id TEXT NOT NULL, question_id TEXT NOT NULL,
+ candidate TEXT NOT NULL, decision TEXT NOT NULL, basis TEXT NOT NULL,
+ recorded_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
 '''
 
 def norm(value):
@@ -63,10 +67,10 @@ def fact(db,entity,predicate,value,scope,status):
  value=str(value).strip()
  if not value:return
  fid=ident([entity,predicate,value,scope])
- db.execute('INSERT OR IGNORE INTO approved_daily_assertions VALUES(?,?,?,?,?,?,0)',(fid,entity,predicate,value,scope,status))
+ db.execute('INSERT INTO approved_daily_assertions VALUES(?,?,?,?,?,?,0) ON CONFLICT(id) DO UPDATE SET review_status=excluded.review_status',(fid,entity,predicate,value,scope,status))
 
 def import_rows(db,rows):
- old={t:db.execute('SELECT count(*) FROM '+t).fetchone()[0] for t in ['approved_daily_entities','approved_daily_aliases','approved_daily_links','approved_daily_assertions','approved_daily_evidence']}
+ old={t:db.execute('SELECT count(*) FROM '+t).fetchone()[0] for t in ['approved_daily_entities','approved_daily_aliases','approved_daily_links','approved_daily_assertions','approved_daily_evidence','approved_daily_review_events']}
  existing_binding=dict(db.execute('SELECT provider_id,character_id FROM bindings'))
  for row in rows:
   kind=KINDS[row['answer_type']];name=row['answer_candidate'].strip();key=source_key(row);entity='daily-'+ident([kind,key])[:32]
@@ -98,9 +102,13 @@ def import_rows(db,rows):
   if kind=='organization':fact(db,entity,'fictional_business_name',name,scope,status)
   payload=json.dumps(row,ensure_ascii=False,sort_keys=True,separators=(',',':'))
   eid=ident([entity,qid,row['answer_candidate'],row['source_urls'],row['import_action']])
-  db.execute('INSERT OR IGNORE INTO approved_daily_evidence VALUES(?,?,?,?,?,?,?,?)',(eid,entity,qid,row['source_kind'],rights,row['release_gate'],status,payload))
+  db.execute('INSERT INTO approved_daily_evidence VALUES(?,?,?,?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET status=excluded.status,source_payload=excluded.source_payload',(eid,entity,qid,row['source_kind'],rights,row['release_gate'],status,payload))
+  basis=row.get('production_review_resolution','').strip()
+  if basis:
+   event_id=ident([entity,qid,name,'owner_approved_added',basis])
+   db.execute('INSERT OR IGNORE INTO approved_daily_review_events(id,entity_id,question_id,candidate,decision,basis) VALUES(?,?,?,?,?,?)',(event_id,entity,qid,name,'owner_approved_added',basis))
  new={t:db.execute('SELECT count(*) FROM '+t).fetchone()[0]-old[t] for t in old}
- return {'new_entities':new['approved_daily_entities'],'new_aliases':new['approved_daily_aliases'],'new_existing_identity_links':new['approved_daily_links'],'new_assertions':new['approved_daily_assertions'],'new_evidence_records':new['approved_daily_evidence']}
+ return {'new_entities':new['approved_daily_entities'],'new_aliases':new['approved_daily_aliases'],'new_existing_identity_links':new['approved_daily_links'],'new_assertions':new['approved_daily_assertions'],'new_evidence_records':new['approved_daily_evidence'],'new_review_events':new['approved_daily_review_events']}
 
 def run(path,database):
  db=sqlite3.connect(database,timeout=60)
