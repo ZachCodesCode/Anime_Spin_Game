@@ -18672,5 +18672,26003 @@ const DEC02_ALIAS_MERGES={
   }
 };
 for(const q of questions)if(DEC02_ALIAS_MERGES[q.id])for(const [name,aliases] of Object.entries(DEC02_ALIAS_MERGES[q.id])){const a=q.answers.find(a=>a.name===name);a.aliases=[...(a.aliases||[]),...aliases];}
+const DEC03_ANSWER_ADDITIONS={
+  "timed-v4-descent-14-plant-powers": [
+    {
+      "name": "Abomasnow",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Arboliva",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Arbormon",
+      "rarity": 65,
+      "aliases": [
+        "Arbormon (Digimon Frontier)",
+        "Petaldramon"
+      ]
+    },
+    {
+      "name": "Asura Otsutsuki",
+      "rarity": 65,
+      "aliases": [
+        "Ashura Otsutsuki"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Bayleef",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Bellossom",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Bellsprout",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Bow Nocde",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Brambleghast",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Bramblin",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Breloom",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Budew",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Bulbasaur",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Cacturne",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Capsakid",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Carnivine",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Charla",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Charlotte Roselei",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Cherrim",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Cherrymon",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Cherubi",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Chesnaught",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Chespin",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Chikorita",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Clefable",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Clefairy",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Cosmos",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Cottonee",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Cradily",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Dartrix",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Decidueye",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Digit Taliss",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dolliv",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Eevee",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Exeggcute",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Exeggutor",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Ferrothorn",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Flabébé",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Floette",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Floragato",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Floramon",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Florges",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Fomantis",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Gardevoir",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Giorno Giovanna",
+      "rarity": 65,
+      "aliases": [
+        "Giorno"
+      ]
+    },
+    {
+      "name": "Gloom",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Gogoat",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Gourgeist",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Greedent",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Grookey",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Grotle",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Grovyle",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Hakuryuu Ren",
+      "rarity": 78,
+      "aliases": [
+        "Hakuryu Ren",
+        "Ren Hakuryuu"
+      ]
+    },
+    {
+      "name": "Hoppip",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Imitatia",
+      "rarity": 65,
+      "aliases": [
+        "Michelle Lobster"
+      ]
+    },
+    {
+      "name": "Ivysaur",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Jack",
+      "rarity": 42,
+      "aliases": []
+    },
+    {
+      "name": "Jumpluff",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Kirlia",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Kirsch Vermillion",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kosuke Ueki",
+      "rarity": 78,
+      "aliases": [
+        "Kousuke Ueki"
+      ]
+    },
+    {
+      "name": "Kricketune",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Kunieda",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Leafeon",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Leavanny",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Lilligant",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Lombre",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Lotad",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Ludicolo",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Lurantis",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Mantine",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Maractus",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Meganium",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Meowscarada",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Mimikyu",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Mismagius",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Mokuren Nagai",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Nuzleaf",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Oddish",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Palmon",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Pansage",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Petilil",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Plusle",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Potrof",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Pumpkaboo",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Quilladin",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Rillaboom",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Riolu",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Roselia",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Roserade",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Rowlet",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Sceptile",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Scovillain",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Seedot",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Serperior",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Servine",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Sewaddle",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Shaymin",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Shiftry",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Shigeo Kageyama",
+      "rarity": 15,
+      "aliases": [
+        "Mob"
+      ]
+    },
+    {
+      "name": "Shinji Nishiya",
+      "rarity": 65,
+      "aliases": [
+        "Kamui Woods"
+      ]
+    },
+    {
+      "name": "Shroomish",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Simisage",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Skiploom",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Skitty",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Skwovet",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Snivy",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Snover",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Sprigatito",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Steenee",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Sudowoodo",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Sugino",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Sunflora",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Swadloon",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Swalot",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Tangela",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Tangrowth",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Tapu Bulu",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Ten-Tails",
+      "rarity": 65,
+      "aliases": [
+        "Juubi",
+        "Jūbi",
+        "God Tree"
+      ]
+    },
+    {
+      "name": "Togetic",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Torterra",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Toshiki Minegishi",
+      "rarity": 65,
+      "aliases": [
+        "Minegishi"
+      ]
+    },
+    {
+      "name": "Toucannon",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Treecko",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Trevenant",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Treyni",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Tropius",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Trumbeak",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Tsareena",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Turtwig",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Venusaur",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Victreebel",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Vileplume",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Virizion",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Weepinbell",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Woodmon",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Zagan",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Zarude",
+      "rarity": 78,
+      "aliases": []
+    }
+  ],
+  "timed-v4-descent-14-spiky-hair": [
+    {
+      "name": "666",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "A",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "A.J.",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Abe Takaya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Abi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Abraham Van Helsing",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Abuto Usui",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ace",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Adam Blade",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Adrian Gecko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akatsuki Ousawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akaza",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Akiba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akihiro Altland",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akira",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akira Imamura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akira Kaburagi Regendorf",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akira Kogami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akira Sakamoto",
+      "rarity": 88,
+      "aliases": [
+        "Sakamoto Akira"
+      ]
+    },
+    {
+      "name": "Akira Takajou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akita Oga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akua Aino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Alan Master",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Alan Stuart",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Alder",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Alice Liddell",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Alphonse Elric",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Alzack Connell",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Amane Kusaba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amidamaru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amou Shiiba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Andreas Darlton",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Angie Hinomoto",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Aoi Nagisa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aotabou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Apollo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Araya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ares",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Arthur",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ashuna",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Asuka Tenjouin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Asuta Soro",
+      "rarity": 88,
+      "aliases": [
+        "Soro Asuta"
+      ]
+    },
+    {
+      "name": "Atemu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Atsushi Doujou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ayamine Kei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ayumu Narumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ayumu Tanaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Azzurro Vanel",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Baal",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Baker Panchorero",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Baku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ban Midou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ban Yasuji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bandit Chief",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bandit King Bakura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Banri Watanuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Banshomaru Shinra",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Bardock",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Baron Abel",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Baron Leltoy",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Barry",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bartolomeo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Basara Toujo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bell",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Benimaru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Benmaru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Benten no Chou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bert Thomas",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Biggs",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bisco Akaboshi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Blood",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Blue",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Boris Ivanov",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Brad Van Darn",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Brawly",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Brick",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Brock",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Brod",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Brodie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bruno",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Bryan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Buck",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Byakuran",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Byakuya Yaiba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Byron",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Cabba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Can Lang",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Captain Aidan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Carol",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Casshern",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Caulifla",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Cayenne Suzushiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chaozii Han",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chiaki Fujimiya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chip Flashman",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chiri Nakazato",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chisato Higuchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chisato Takatsukasa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chocobaba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chocoimo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chopper",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chou Sawagejou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chris",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Christopher Armalite",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chumley Huffington",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Cipher",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Claude Beacons",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Claudius",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Colonel",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Coud Van Giruet",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Courfeyrac",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Crow Hogan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Daggrull",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dai Mugen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Daichi Hino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Daiki Sendou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Daikichi Komusubi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Daina Kurogami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Daisuke Tanaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Danny",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "David",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Davis Motomiya",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Delacroix II",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Demiurge",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Demon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Devitt",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Diarmuid Ua Duibhne",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dick Gumshoe",
+      "rarity": 88,
+      "aliases": [
+        "Itonokogiri Keisuke"
+      ]
+    },
+    {
+      "name": "Diego Armando",
+      "rarity": 88,
+      "aliases": [
+        "Godot"
+      ]
+    },
+    {
+      "name": "Distol Eldo Asteria",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Doctor Bible",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Doctor West",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dokugakuji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dot Barrett",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Drasso Sou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dufort",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Duke Devlin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dunamis",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Edoardo Petrov",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Edward Walker",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Edward Walker 'Eddy'",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eifuku Takeshi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eiji Busujima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Elbert Nox",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Elfman Strauss",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Elny Tachibana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Elsworth",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "En",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "England",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Entarou Hojou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Envy",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Eor",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Epizo Evans",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ergo Proxy",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Etna",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Execution Division Master",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Falgar Batros",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Farrah Umlauf",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fen Bock",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Flannery",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Flint",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Forrest",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Foster",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Four",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Franken Billy",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Franky (young)",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Fred Porlock",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Free De La Hoya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fubuki Sumie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fudou Aikawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fujimori Sunao",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fujiyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fukumoto Ikurou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Furio Tigre",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fushimi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fushimi Saruhiko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gaara",
+      "rarity": 10,
+      "aliases": []
+    },
+    {
+      "name": "Gagin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gaito",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Galdo Gasper",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gale Raregroove",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gallon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gammon Sakanoue",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gary Oak",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Gau Ban",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Geek",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gen Shishio",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Genjuurou Kazanari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Genzo Soga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ghost Bonz",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gid Lucion Deviluke",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gien Bunchou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gilgamesh",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gimmy Adai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ginji Amano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ginji Shikano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Giriko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gladius",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Go Asahi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Godou Kusanagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gogeta",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Gohan (adult)",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Goku (young)",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Golden Bat",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Goshi Norito",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Goten (adult)",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Goten (child)",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Gouda Jouji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gouda Tetsuya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gouki Komusubi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gouta Nakamura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Greed",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Greg Fou Seberg",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gusto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Guts",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gwen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gyoumei Himejima",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hacchan",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hachiya Tetsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hades",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haganemaru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hajime Iwaizumi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hakumen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hakuoh",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Halimede",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hamaguchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hamrio Musica",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hamura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hamura Shou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Han Dae-Wi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hanabi Oomagari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Handa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Harada Sanosuke",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Harrison",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haru Glory",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haruhiko Amami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haruka Hashida",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haruko Shido",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Harumi Takeda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Harumichi Tamura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hashiru Nekota",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hatano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hayama Hayato",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hayato Akiyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hayato Hayasugi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hazama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Heads Hydra",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Heymans Breda",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Hibiki Kazaguruma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hibiki Tokai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hidetora Tojo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "High",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Higure",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hikaru Asahi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hilary Tatibana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hinohikari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiro Enryuu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiromi Kunimatsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiromichi Gou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiromoto Utou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiroshi Midorikawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiroshige Ushijima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiroyuki Kurusu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hisashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hisshuu Kanoya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hitto Tamaga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Homura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Honda George",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Horu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hoshino Ayumu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Houi Oh",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Houjou Buntarou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Howlingstar",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hugo Raidoh",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hunter Steele",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hyakume",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hyaweh",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hyosuke Magumo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hyou Fuwa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hyuuga Asahi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hyuuga Ryuuya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ian Papov",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ichikawa Gaku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ichimura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ichiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ichiro Dougo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ida Amatsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Igneous",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ikki Minami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ikkyuu Hosokawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ikuhara Takeya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ikuto Touhouin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Imamiya Arata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Impey Barbicane",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Inori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Insect Wizard",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Inukai Kyoushirou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Io Fleming",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ippo Makunouchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Iron Tager",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Isami Aldini",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Isao Kondo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ishimaru Kiyotaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Isshin Kurosaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ito",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Itsuki Koizumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ittoki Otoya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Iwanoi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Iwao Akatsuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Izo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Izumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Izumi Nijou",
+      "rarity": 88,
+      "aliases": [
+        "Nijou Izumi"
+      ]
+    },
+    {
+      "name": "Jack Walker",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jako",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jamie Hemeros",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Japan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jean",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jenus Dira",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jeremiah Gottwald",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jet Link",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jidama Kodama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jim Crocodile Cook",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jin Mo-Ri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jing",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jinta Yadomi",
+      "rarity": 88,
+      "aliases": [
+        "Yadomi Jinta"
+      ]
+    },
+    {
+      "name": "Jiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jirou Kusano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Joe Shimamura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Johan Andersen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "John",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "John Dingbat",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "John H. Watson",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "John Smith",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Joseph Joestar (young)",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Joshua Christopher",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Joshua Phrygianos",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jubee Sanada",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Juichi Fukutomi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jun Hiiragi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jun Manjoume",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jung von Ferdinand",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Junichi Wanima",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Junji Sagawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Junpei Hyuuga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Junpei Kousaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Junpei Ryuzouji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Junta Momonari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Junzou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Juugo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Jyun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaburagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kagari Shuusei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kai Mikawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kai Nishida",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kai Xin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kail",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaito Daimon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaito Kuroba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kaiza",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kakeru Daichi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kallen Stadtfeld",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kalos Eido",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kamihito Kagura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kamon Godai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kamui Katsuragi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanade Amou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaname Sankurou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanata Age",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanata Hoshijima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanechika Umehara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanipan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanroji Nanami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanto Mad Lobster Leader",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Indou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Matsubara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Yamaguchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Karen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Karenbana",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kashiwagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kashiwagi Sora",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kasuga Misora",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Katsumi Morikawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Katsumi Takahashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaz",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kazama Shouichi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazu Shioda",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kazuhiko Kozuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazuichi Arai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazuki Muto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazuki Nishina",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazuma Azuma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazuma Hoshino",
+      "rarity": 88,
+      "aliases": [
+        "Hoshino Kazuma"
+      ]
+    },
+    {
+      "name": "Kazuma Satomi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazumasa Isono",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazumi Asakura",
+      "rarity": 88,
+      "aliases": [
+        "Asakura Kazumi"
+      ]
+    },
+    {
+      "name": "Kazunobu Chiba",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kazuomi Amegai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazuya Yamamura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kefla",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kei Nozaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Keigo Kajiyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Keisei Tagami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Keita Amano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Keita Suminoe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ken'ichi Oono",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kenichi Saruyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kenji Hotta",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kenjuro Kurogane",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kenroku Sanada",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kensuke Midorikawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kent",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kenta Usui",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ketarou Kosugi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kevin McDougall",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Khi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kiko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kilmaria",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kim",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kimmy Shoney",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kimura Kaoru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "King Salmon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kinji Ninomiya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kino Kohinata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kippei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kippei Uwajima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kiriwar",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kirsch",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kiryu Kuro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kisame Hoshigaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kisara Nanjou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kishinuma Yoshiki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kitamura Fuuta",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kite Unabara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kiyomasa Senji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kobayakawa Yuuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Koga",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Koichi Madanbashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Koji Rokumasu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kojirou Kageyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kojuurou Takeda",
+      "rarity": 88,
+      "aliases": [
+        "Takeda Kojuurou"
+      ]
+    },
+    {
+      "name": "Kokoro Misaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Komori Maniwa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Konohamaru Sarutobi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Koshino Masayuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Koshiriko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kosuke Niwa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kosuke Ueki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kota Furuya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kotetsu Hagane",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kotetsu Segawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kotetsu T. Kaburagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kou Ide",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kougami Shin'ya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kouichi Hibino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kouji Sekimukai",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kousuke Asazuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kouta Kawamura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kouta Nakatsuta",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Koutarou Kannagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Koutarou Sasaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kratt",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kunieda Momoko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kuniharu Ogino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kurama Shindou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kurogane's Father",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kurtis",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kurusu Fuyukawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kuwata Leon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyle Hakim",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyle Hamm",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyo Sogoru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyohei Sera",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyohei Takano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyoujurou Rengoku",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kyouma Mabuchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyousuke Imadori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyouya Saibara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "L Lawliet",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Laban Vanot",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lag Seeing",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lakshmi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lance",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Larry Butz",
+      "rarity": 88,
+      "aliases": [
+        "Yahari Masashi"
+      ]
+    },
+    {
+      "name": "Laura Bianchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lawrence III",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Leiben Ashera",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Leica Crusade",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Leo Amachi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Leon Luis",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Leonardo Watch",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Leviathan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lewis",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Liberta",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lief",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Light",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lily C Sherbet",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lisbeth",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Little Washu Hakubi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Liza",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lizzie Garland",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lodin Hajima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Loke",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Love Aikawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Lt. Surge",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Lucien Morel",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Luis Garcia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Luke Atmey",
+      "rarity": 88,
+      "aliases": [
+        "Hoshiidake Aiga"
+      ]
+    },
+    {
+      "name": "Luke fon Fabre",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lupin III",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Mac Robingo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Machiko Himura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Machine Gun Sanada",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Madara Uchiha",
+      "rarity": 28,
+      "aliases": []
+    },
+    {
+      "name": "Maeda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Magma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mahya Blythe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mako Tsunami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Makoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Niwa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Ootawara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Makoto Takai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mamoru Urakawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Manabu Konishi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Manigoldo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Marcos E. Garcia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Marcus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Margit Eberbach",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mariah",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Marik Ishtar",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Maron",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mars",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Maru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masafumi Takeuchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masaharu Niou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masaki Hinaoka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masaoka Tomomi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masaru Komyoji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masato Inohara",
+      "rarity": 88,
+      "aliases": [
+        "Inohara Masato"
+      ]
+    },
+    {
+      "name": "Masatomo Yonekura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masayuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mason Ordrosso",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masquerade",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masuda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Matsuri Kazamaki (female)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Matsuri Kazamaki (male)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Max Tate",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mayuzumi Asuma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Medusa Gorgon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Meguru Tetsubou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Meisuke 'Nube' Nueno",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Meito Anizawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Melissa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Meme Oshino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Menma Uzumaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Midnight",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Miharu Yoshitome",
+      "rarity": 88,
+      "aliases": [
+        "Yoshitome Miharu"
+      ]
+    },
+    {
+      "name": "Mihashi Ren",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mikan Yuuki",
+      "rarity": 88,
+      "aliases": [
+        "Yuuki Mikan"
+      ]
+    },
+    {
+      "name": "Mikazuchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miki Hatori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mikoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mimi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mina Hibino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minamoto Tadakatsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minato Shin'ichirou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minazuki Haruka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minene Uryuu (Disguise)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mio Tsukushi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mitch Mitchum",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mitsukake",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miyabi Reiji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miyazawa Kengo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mizuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Momiji Teruyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Momo'o Inugami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Momoko Takamachi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Monbi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mondo Ooya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mordred",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Morioka Gin'ei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mou Bu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mr. Stone",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mugen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mugen Kaidou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Munto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Musashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mysterious Man",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Naegi Makoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nagakura Shinpachi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nagatsuka Nobuhiko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nagi Dai Artai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nagi Ichinose",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nagisa Saitou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Naji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nakahito Kagura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nangou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nao Tezuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Naofumi Iwatani",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Naoki Kojima ''Eroesu''",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Naomi Minamoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Naotora Takeda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Narimasa Sassa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Natsuhi Takenaka",
+      "rarity": 88,
+      "aliases": [
+        "Takenaka Natsuhi"
+      ]
+    },
+    {
+      "name": "Natsumi Kurobe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Natsumi Murakami",
+      "rarity": 88,
+      "aliases": [
+        "Murakami Natsumi"
+      ]
+    },
+    {
+      "name": "Nawaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Negi Springfield",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Neku Sakuraba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nenji Nagihara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nero",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nick",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nishijou Takumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nishino Fuyuhiko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nishio Nishiki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Nobuhiko Fukamichi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nobuo Komiya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nobuo Terashima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Noiz",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nono Hiiragi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Noriaki Kashiwabara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Norito Saga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Noto Hisamitsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nue",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ogam",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ogawara Ryouhei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Oidemai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Old Man Swamp",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Om",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Omi Kiriyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Osamu Ishihama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ouri Kagami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ozuma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pace",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Page Claus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Panty Anarchy",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Parco Folgore",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Peter",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Peter Grill",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Phoenix Wright",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pluie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pluto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Poniki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pot Hope",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Preston Princeton",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Prince",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Profesor Miina",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Professor Alden",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Professor Cozmo",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Raditz",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ragna the Bloodedge",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Raidou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Raiga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rainer",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Raishin Akabane",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Raki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Randegyoku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ranjirou Kiyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Razor",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Rebecca",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Reborn",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Recca Hanabishi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rekka Hoshimiya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rekka Shirogane",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ren",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ren Takaya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Renton Thurston",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Retto Enjou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Reycom",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rikei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rikido Sato",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Riley",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rin Okumura",
+      "rarity": 88,
+      "aliases": [
+        "Okumura Rin"
+      ]
+    },
+    {
+      "name": "Riou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Risa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Risu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Riten Mansei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rito Yuuki",
+      "rarity": 88,
+      "aliases": [
+        "Yuuki Rito"
+      ]
+    },
+    {
+      "name": "River Zastory",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Roa Kirishima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Road Kamelot",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rock Suzuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rock Volcan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Roland",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Roman Goodwin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Romario",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ron",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ros",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Roxy",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rui / Louie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ruka Kondou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryo Akiyama",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ryo Bakura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryo Kurokiba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryoko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryota Hayashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryota Sato",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryou Igarashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryou Mizuhara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryouga Kamishiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryouta Minamino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryuk",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ryuugamine Mikado",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryuzaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sabiru",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sabnock Saburo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sadaharu Inui",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sagin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Saishu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakuraba Keisuke",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakurada Jun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakurai Tomoki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakuya Fujitaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Salima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sandaime",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sandalphon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sanemi Shinazugawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sanpeita Kobayashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Santana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sara Gallagher",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sarashiki Tatenashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sasaki Makie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sasamori Karin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Saten",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Satetsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Satoru Gojou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Satoshi Fukube",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Satsuki Tawaraya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Savage Feelia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sawanaga Taisuke",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Schuyler",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Scooter",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Seimei",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Seiryan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sekia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sekima Hiwatari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sena Kobayakawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Senjurou Rengoku",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Senta",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sera Eguchi",
+      "rarity": 88,
+      "aliases": [
+        "Eguchi Sera"
+      ]
+    },
+    {
+      "name": "Seragaki Aoba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Serina Akesaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Serizawa Kamo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Setsu Oiwa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sha",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shain",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shayla Shayla",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sheets Beetwin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shigeichi Sakanami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shiho Nagumo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shiida",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shikadai Nara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shiki Granbell",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shimojima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shin Arata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shingo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinichi Chiba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinichi Okazaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinichi Sakurai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinichiro Tokizane",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinji Date",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinji Koganei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinji Mizuhashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinya Makio",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shiori Sumeragi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shirayuki Mizore",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shiren Quartzheart",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shiro",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Shishigami Bang",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sho Suzuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shori Kirifuda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shou Marufuji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shou Oota",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shoubu Kirifuda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shouei Barou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shouko Tsuchida",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shouta",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shouyou Hinata",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Shouzou Toganou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shu Akitsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shuichi Minamino",
+      "rarity": 70,
+      "aliases": []
+    },
+    {
+      "name": "Shun Asanaga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shunsuke Aoba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shunsuke Yoshino",
+      "rarity": 88,
+      "aliases": [
+        "Yoshino Shunsuke"
+      ]
+    },
+    {
+      "name": "Shuu Inuzuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shuu Maiko",
+      "rarity": 88,
+      "aliases": [
+        "Maiko Shuu"
+      ]
+    },
+    {
+      "name": "Shuuji Harima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shuuya Gouenji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sigurd Sveinsson Svarthaed",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sirius",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sirzechs Lucifer",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sisco Karlisle",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Skin Bolic",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Solo / Rogue - Burai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sora",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sora Hashiba",
+      "rarity": 88,
+      "aliases": [
+        "Hashiba Sora"
+      ]
+    },
+    {
+      "name": "Sora Kurumatani",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sou Hishigata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Souji Terasaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Souma Yukihira",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sousuke Kagura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Souta Kazama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sparky",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Spectra Phantom",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Spencer Petrov",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Spice",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Spike",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "SSS Secretary",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Stephan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Suguru Aizawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sukuna",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sumika's Brothers",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Suoh Goshuin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Suou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Super Saiyan 4 Goku",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Super Saiyan Gohan",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Super Saiyan Goku",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Susumu Inohara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Suzushirou Asano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sylvester",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tacchan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tachibana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tadano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tadaomi Karasuma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tagiru Akashi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Taiga Kagami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Taiga Samejima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Taiichi Nanao",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Taijyuu Togakushi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Taiki Kudou",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Taito Magatsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takahiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takamine Ikkei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takamizo Hachisuke",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Fujiyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Sagano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Tobe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takashi Yoshizawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takatora Fujimoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takatora Kirishima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takeda Shingen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takeru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takeru Aizawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takeru Kakuryuu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takeru Takemoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takeru Totsuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takeshi Aiza",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takeshi Tatsumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takeshi Tomoe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Taketo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takuma Egawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takumi  Fujiwara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takumi Usui",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takuro Kaburagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takurou Mukoujima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tamago Tosaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tamotsu Asaba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tanba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tarou Raimon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tarou Tsubameno",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tasuku Fujiomi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tasuku Takatou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuhiko Gorvic Zaycech IV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuki Arisawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tatsumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuo Ishigami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tatsuo Isozaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tauri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Temari",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Temari Nara",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tenkawa Akito",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tenma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tennouji Kotarou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Teoro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Teppa Aizen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Teruya Tadashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tetsuo Takeda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tetsuya Kotake",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Fourth",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Southern Winds Owner",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Thorfinn",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Thoth Caduceus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Thunder Garaga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tinkerbell",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Titan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Titus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tobio Suwano",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tokiko Mima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tokio",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tokiyoshi Honganji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tommy",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tooru Kirishima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tooru Kishiri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tooru Muhyou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toposte",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toppa Bashin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tora",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Torakichi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toru Hanagata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toshiki Kai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toshio Ozaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tou Handa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toua Tokuchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Touma Kamijou",
+      "rarity": 88,
+      "aliases": [
+        "Kamijou Touma"
+      ]
+    },
+    {
+      "name": "Toushirou Hitsugaya",
+      "rarity": 65,
+      "aliases": [
+        "Hitsugaya Toushirou"
+      ]
+    },
+    {
+      "name": "Tousuke Rokudou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tower Tycoon Palmer",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Train Heartnet",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Trip",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsao-Lon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsubaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsubasa Kashiwagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsume Inuzuka",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tsunashi Takuto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsunekichi Hatadaira",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsuranuki Daimonyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsutomu Iwamura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsuwabuki Masaharu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tulio Orito",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Turles",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tyson Granger",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Udo Ayanokohji the 51st (Woody)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ueshita Kamado",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ukitsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Urabe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Usagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ushiromiya Battler",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Uten",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Uvogin",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Uzumaru Mizunagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Valeria Vertone",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Valgaav",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Valt Aoi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Valtom",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Van Fanel",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Vareth",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Vegito",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Verde",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Villagulio",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Viridian",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Virus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Volkner",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Waji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wakiya Komurasaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wang Chen",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ward Office Worker",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Washu Hakubi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Washu Kozuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wataru Ikusabe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wataru Tachibana",
+      "rarity": 88,
+      "aliases": [
+        "Tachibana Wataru"
+      ]
+    },
+    {
+      "name": "Watase Shingo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "White Star",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wild Wolf",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wilhem Schultz",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Will Powers",
+      "rarity": 88,
+      "aliases": [
+        "Niboshi Saburou"
+      ]
+    },
+    {
+      "name": "Winfield",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wolf",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wonrei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Xaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Xhan Bogard",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Xiang Chu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yagyu Suo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yahiko Myojin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yaiba Kurogane",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yaichirou Shimogamo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yajirobe",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yamada Hifumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yamato",
+      "rarity": 20,
+      "aliases": []
+    },
+    {
+      "name": "Yamato Akitsuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yamato Ichidaiji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yamazaki Susumu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yami Bakura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yami Yugi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yatch",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yato",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yatora Yaguchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yayoi Amane",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yoh Asakura",
+      "rarity": 15,
+      "aliases": []
+    },
+    {
+      "name": "Yoru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yoshiaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yoshiaki Ogawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yoshinori Konishi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yoshitake Tanaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Youichi Hiruma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Youichirou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yu Ominae",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuga Ohdo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yujiro Hanma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuka Nishimura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yukihira Soma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yukimura Sanada",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yukino Chrysant",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yukio Hirayama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yukio Kasamatsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuma Tsukumo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yume Kitaoka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yurika Kochikaze",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuu Kotegawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuugi Mutou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuuichirou Nagata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuuji Itadori",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Yuuka Sasaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuuma Motoki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuusei Fudou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuusuke Yotsuya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuuto Sakurai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zack Walker",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zackie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zaimokuza Yoshiteru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zakard",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zancrow",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Zantetsu Tsurugi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "ZD",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zen Kusanagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zephel",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zephyr Try",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zephyrodai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zin Kusanagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zink",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Zora Ideale",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Zorin Blitz",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zwei",
+      "rarity": 88,
+      "aliases": []
+    }
+  ],
+  "timed-v4-descent-14-comedy": [
+    {
+      "name": "+Tic Elder Sister",
+      "rarity": 88,
+      "aliases": [
+        "Plastic Nee-san"
+      ]
+    },
+    {
+      "name": "+tic Nee-san",
+      "rarity": 88,
+      "aliases": [
+        "Purasu Chikku Neesan / Purasuchikku Neesan"
+      ]
+    },
+    {
+      "name": ".hack//GIFT",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": ".hack//Legend of the Twilight",
+      "rarity": 88,
+      "aliases": [
+        "Dotto Hakku Tasogare no Udewa Densetsu"
+      ]
+    },
+    {
+      "name": "100% Pascal-sensei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "100% Teacher Pascal",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "15-sai, Kyō Kara Dōsei Hajimemasu.",
+      "rarity": 88,
+      "aliases": [
+        "15 sai Kyou kara Dousei Hajimemasu"
+      ]
+    },
+    {
+      "name": "3-Nen D-Gumi Glass no Kamen",
+      "rarity": 88,
+      "aliases": [
+        "The Glass Mask Year 3 Class D"
+      ]
+    },
+    {
+      "name": "47 Todoufuken R / Nyamen",
+      "rarity": 88,
+      "aliases": [
+        "Inu Neko Hour"
+      ]
+    },
+    {
+      "name": "_Summer",
+      "rarity": 88,
+      "aliases": [
+        "Underbar Summer"
+      ]
+    },
+    {
+      "name": "A Boring World Where the Concept of Dirty Jokes Doesn't Exist",
+      "rarity": 88,
+      "aliases": [
+        "Shimoneta",
+        "Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai",
+        "Shimoneta: A Boring World Where the Concept of Dirty Jokes Doesn`t Exist",
+        "Shimoseka"
+      ]
+    },
+    {
+      "name": "A Bridge to the Starry Skies",
+      "rarity": 88,
+      "aliases": [
+        "Hoshizora e Kakaru Hashi",
+        "Hoshizora he Kakaru Hashi",
+        "Un puente al cielo estrellado"
+      ]
+    },
+    {
+      "name": "A Centaur's Life",
+      "rarity": 88,
+      "aliases": [
+        "Centaur no Nayami",
+        "Sentooru no Nayami"
+      ]
+    },
+    {
+      "name": "A Channel",
+      "rarity": 88,
+      "aliases": [
+        "Ee Channeru"
+      ]
+    },
+    {
+      "name": "A Channel + Smile",
+      "rarity": 88,
+      "aliases": [
+        "A Channel + Smile (OAV)"
+      ]
+    },
+    {
+      "name": "A Channel: The Animation",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "A Couple of Cuckoos",
+      "rarity": 88,
+      "aliases": [
+        "Cuckoo no Iinazuke",
+        "Kakkou no Iinazuke",
+        "Una pareja de cucos"
+      ]
+    },
+    {
+      "name": "A Dark Rabbit has Seven Lives",
+      "rarity": 88,
+      "aliases": [
+        "Dark Rabbit",
+        "Itsuka Tenma no Kuro Usagi"
+      ]
+    },
+    {
+      "name": "A day of Chameko",
+      "rarity": 88,
+      "aliases": [
+        "Chameko no Ichinichi",
+        "Chamiko"
+      ]
+    },
+    {
+      "name": "A Destructive God Sits Next to Me",
+      "rarity": 88,
+      "aliases": [
+        "Boku no Tonari ni Ankoku Hakaishin ga Imasu"
+      ]
+    },
+    {
+      "name": "A Galaxy Next Door",
+      "rarity": 88,
+      "aliases": [
+        "Otonari ni Ginga",
+        "Uma Vizinha de Outro Mundo"
+      ]
+    },
+    {
+      "name": "A Miko's Job!",
+      "rarity": 88,
+      "aliases": [
+        "Miko no Tsutome"
+      ]
+    },
+    {
+      "name": "A Peephole",
+      "rarity": 88,
+      "aliases": [
+        "Heimliche Blicke",
+        "Nozoki Ana"
+      ]
+    },
+    {
+      "name": "A Penguin's Troubles",
+      "rarity": 88,
+      "aliases": [
+        "Líos de Pingüino",
+        "Penguin no Mondai",
+        "Pinguim Chanfrado"
+      ]
+    },
+    {
+      "name": "A place further than the Universe",
+      "rarity": 30,
+      "aliases": [
+        "Sora yori mo Tooi Basho",
+        "Vzdálenější než vesmír"
+      ]
+    },
+    {
+      "name": "A Simple Thinking About Blood Type",
+      "rarity": 88,
+      "aliases": [
+        "Ketsuekigata kun"
+      ]
+    },
+    {
+      "name": "A Simple Thinking About Blood Type 2",
+      "rarity": 88,
+      "aliases": [
+        "Ketsuekigata kun 2"
+      ]
+    },
+    {
+      "name": "A Sister's All You Need",
+      "rarity": 88,
+      "aliases": [
+        "Imouto sae Ireba Ii",
+        "Imôto sae ireba ii"
+      ]
+    },
+    {
+      "name": "A Summer Colored Miracle",
+      "rarity": 88,
+      "aliases": [
+        "Natsu-iro Kiseki"
+      ]
+    },
+    {
+      "name": "A Sumo Wrestler's Tail",
+      "rarity": 88,
+      "aliases": [
+        "Chuuzumou"
+      ]
+    },
+    {
+      "name": "A Thirty-Year Old's Health and Physical Education",
+      "rarity": 88,
+      "aliases": [
+        "30 sai no hoken taiiku",
+        "Sanjussai no Hoken Taiiku"
+      ]
+    },
+    {
+      "name": "A Town Where You Live",
+      "rarity": 88,
+      "aliases": [
+        "Kimi no Iru Machi"
+      ]
+    },
+    {
+      "name": "A3! Season Autumn & Winter",
+      "rarity": 88,
+      "aliases": [
+        "A3 Season Autumn and Winter",
+        "Act! Addict! Actors! Season Autumn & Winter"
+      ]
+    },
+    {
+      "name": "ABCiee Working Diary",
+      "rarity": 88,
+      "aliases": [
+        "Abciee Shuugyou Nikki"
+      ]
+    },
+    {
+      "name": "Abnormal Physiology Seminar",
+      "rarity": 88,
+      "aliases": [
+        "Hen zemi OAV"
+      ]
+    },
+    {
+      "name": "Abnormal Physiology Seminar (TV)",
+      "rarity": 88,
+      "aliases": [
+        "Hen semi (2011)",
+        "Hen zemi TV"
+      ]
+    },
+    {
+      "name": "About a Boy / The Monster Next to Me",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "About Girls",
+      "rarity": 88,
+      "aliases": [
+        "Onnanoko tte"
+      ]
+    },
+    {
+      "name": "Absolute Justice Love Pheromone",
+      "rarity": 88,
+      "aliases": [
+        "Akahori Gedou Hour Rabuge",
+        "Zettai Seigi Love Pheromone"
+      ]
+    },
+    {
+      "name": "Act Addict Actors",
+      "rarity": 88,
+      "aliases": [
+        "A3! Season Spring & Summer"
+      ]
+    },
+    {
+      "name": "Action Heroine Cheer Fruits",
+      "rarity": 88,
+      "aliases": [
+        "Akushon Hiroin Chia Furuutsu"
+      ]
+    },
+    {
+      "name": "Actually, I am",
+      "rarity": 88,
+      "aliases": [
+        "In realtà io sono...",
+        "Jitsu wa Watashi wa"
+      ]
+    },
+    {
+      "name": "Adachi to Shimamura Mini Anime",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Adult Armor Shop - Reverse Side",
+      "rarity": 88,
+      "aliases": [
+        "Otona no Bouguya san Rimen"
+      ]
+    },
+    {
+      "name": "Adventures of Maya the Honeybee",
+      "rarity": 88,
+      "aliases": [
+        "Abelha Maia",
+        "Ape Maia",
+        "Bitė Maja",
+        "Die Biene Maja",
+        "L'ape Maia (1° serie)",
+        "L`ape Maia",
+        "Maija Mehiläinen",
+        "Maja,a méhecske",
+        "Maya de Bij",
+        "Maya l`abeille",
+        "Maya the Bee",
+        "Mitsubachi Maaya no Bouken",
+        "Pszczółka Maja",
+        "Pčelica Maja",
+        "Včelka Mája",
+        "Včielka Maja",
+        "Čebelica Maja"
+      ]
+    },
+    {
+      "name": "Adventures of the little koala",
+      "rarity": 88,
+      "aliases": [
+        "Kolby ed i suoi piccoli amici"
+      ]
+    },
+    {
+      "name": "Adventures of the Monkey King",
+      "rarity": 88,
+      "aliases": [
+        "Goku`s Adventure",
+        "Gokuu no Daibouken",
+        "The Monkey",
+        "The Monkey - La grande avventura di Goku",
+        "The Monkey - Le grandi avventure di Goku"
+      ]
+    },
+    {
+      "name": "African Office Worker (TV)",
+      "rarity": 88,
+      "aliases": [
+        "Africa no Salaryman (TV)"
+      ]
+    },
+    {
+      "name": "After School Dice Club",
+      "rarity": 88,
+      "aliases": [
+        "Houkago Saikoro Club",
+        "Houkago Saikoro Kurabu",
+        "Hōkago Saikoro"
+      ]
+    },
+    {
+      "name": "After School Midnighters",
+      "rarity": 88,
+      "aliases": [
+        "Houkago Midnighters",
+        "La scuola più pazza del mondo"
+      ]
+    },
+    {
+      "name": "After School Series: Tinker Bell",
+      "rarity": 88,
+      "aliases": [
+        "Houkago no Tinker Bell"
+      ]
+    },
+    {
+      "name": "Afterschool Midnighters 2",
+      "rarity": 88,
+      "aliases": [
+        "Houkago Midnighters 2",
+        "Houkago Midnighters: Short Movies Season 2"
+      ]
+    },
+    {
+      "name": "Aggressive Retsuko",
+      "rarity": 88,
+      "aliases": [
+        "Aggressive Retsuko 2018",
+        "Aggretsuko"
+      ]
+    },
+    {
+      "name": "Aggressive Retsuko (2016)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aggressive Retsuko 3",
+      "rarity": 88,
+      "aliases": [
+        "Aggretsuko 3"
+      ]
+    },
+    {
+      "name": "Aggretsuko 4",
+      "rarity": 88,
+      "aliases": [
+        "Aggressive Retsuko 4"
+      ]
+    },
+    {
+      "name": "Aggretsuko 5",
+      "rarity": 88,
+      "aliases": [
+        "Aggressive Retsuko 5"
+      ]
+    },
+    {
+      "name": "Aggretsuko: We Wish You a Metal Christmas",
+      "rarity": 88,
+      "aliases": [
+        "Aggressive Retsuko We Wish You a Metal Christmas"
+      ]
+    },
+    {
+      "name": "Agriculture Girl",
+      "rarity": 88,
+      "aliases": [
+        "Nougyou Musume!: Episode 0"
+      ]
+    },
+    {
+      "name": "Agriculture Girls!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ah My Goddess",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ah! My Goddess - The Movie",
+      "rarity": 88,
+      "aliases": [
+        "AA Megami Sama Movie",
+        "Ah! My Goddess - Le film",
+        "Gekijouban Aa! Megami-sama!",
+        "Oh! My Goddess - Der Film",
+        "Oh, Mia Dea! - the Movie"
+      ]
+    },
+    {
+      "name": "Ah! My Goddess TV",
+      "rarity": 88,
+      "aliases": [
+        "AA Megami Sama TV",
+        "Oh, Mia Dea! TV"
+      ]
+    },
+    {
+      "name": "Ah! My Goddess! (2011)",
+      "rarity": 88,
+      "aliases": [
+        "Aa Megami-sama Itsumo Futari de",
+        "Oh, Mia Dea! - Itsumo Futari de"
+      ]
+    },
+    {
+      "name": "Ah! My Goddess: Everyone Has Wings",
+      "rarity": 88,
+      "aliases": [
+        "AA Megami Sama TV  2",
+        "Aa! Megami-sama! Sorezore no Tsubasa",
+        "Ah! My Goddess TV - Saison 2",
+        "Ah! My Goddess: Flights of Fancy",
+        "Oh, mia Dea! - Sorezore no Tsubasa"
+      ]
+    },
+    {
+      "name": "Ah! My Goddess: Fighting Wings",
+      "rarity": 88,
+      "aliases": [
+        "AA Megami Sama OAV",
+        "Oh, Mia Dea! - Fighting Wings"
+      ]
+    },
+    {
+      "name": "Aharen-san Is Indecipherable",
+      "rarity": 88,
+      "aliases": [
+        "Aharen thật khó hiểu",
+        "Aharen-san wa Hakarenai"
+      ]
+    },
+    {
+      "name": "Aho-Girl",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ai Mai Mi",
+      "rarity": 88,
+      "aliases": [
+        "Choboraunyopomi Gekijou Ai Mai Mii"
+      ]
+    },
+    {
+      "name": "Ai Mai Mi 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "Ai Mai Mi: Mousou Catastrophe",
+        "Ai Mai Mii 2",
+        "Choboraunyopomi Gekijou Dai Ni Maku Ai Mai Mii: Mousou Catastrophe"
+      ]
+    },
+    {
+      "name": "Ai Mai Mii: Surgical Friends",
+      "rarity": 88,
+      "aliases": [
+        "Ai Mai Mi 2017",
+        "Ai-Mai-Mi Surgical Friends",
+        "Choboraunyopomi Gekijou Dai San Maku Ai Mai Mii: Surgical Friends",
+        "I My Me 3: Surgical Friends"
+      ]
+    },
+    {
+      "name": "Ai Yori Aoshi",
+      "rarity": 88,
+      "aliases": [
+        "Ai Yori Aoshi (Azul)",
+        "Bluer Than Indigo"
+      ]
+    },
+    {
+      "name": "Ai Yori Aoshi Enishi - Beatiful Snow",
+      "rarity": 88,
+      "aliases": [
+        "Ai Yori Aoshi Enishi - Miyuki",
+        "Ai Yori Aoshi Enishi Special"
+      ]
+    },
+    {
+      "name": "Ai: Tenchi Muyo!, Tenchi Muyo! Love",
+      "rarity": 88,
+      "aliases": [
+        "Ai Tenchi Muyo!",
+        "Ai Tenchi Muyou"
+      ]
+    },
+    {
+      "name": "Aikatsu Stars!",
+      "rarity": 88,
+      "aliases": [
+        "Aikatsu Sutaazu!"
+      ]
+    },
+    {
+      "name": "Aikatsu!",
+      "rarity": 88,
+      "aliases": [
+        "Aikatsu! Idol Katsudou!"
+      ]
+    },
+    {
+      "name": "Aikatsu! Music Award: Minna de Shou o Moraccha Ima Show!",
+      "rarity": 88,
+      "aliases": [
+        "Aikatsu Music Award Movie 2015"
+      ]
+    },
+    {
+      "name": "Air Master",
+      "rarity": 88,
+      "aliases": [
+        "Ea Masutaa"
+      ]
+    },
+    {
+      "name": "Aiseki Mogol Girl",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aiura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ajimu Beach Story",
+      "rarity": 88,
+      "aliases": [
+        "Ajimu Kaigan Monogatari"
+      ]
+    },
+    {
+      "name": "Akazukin Chacha",
+      "rarity": 88,
+      "aliases": [
+        "L’adorabile Lily"
+      ]
+    },
+    {
+      "name": "Akazukin Chacha OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "AKB0048 - AKB48",
+      "rarity": 88,
+      "aliases": [
+        "AKB0048",
+        "Eekeebiizerozerofootieito"
+      ]
+    },
+    {
+      "name": "Akebi's Sailor Uniform",
+      "rarity": 88,
+      "aliases": [
+        "Akebi chan no Sailor Fuku",
+        "Akebi-chan no Seeraa Fuku"
+      ]
+    },
+    {
+      "name": "Akiba Maid War",
+      "rarity": 88,
+      "aliases": [
+        "Akiba Maid Sensou",
+        "Akiba Meido Sensou"
+      ]
+    },
+    {
+      "name": "Akiba-chan",
+      "rarity": 88,
+      "aliases": [
+        "Maison de Castle"
+      ]
+    },
+    {
+      "name": "Akikan!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akikan! (OAV)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akindo Sei Little Peso",
+      "rarity": 88,
+      "aliases": [
+        "Akindo Sei no Little Peso"
+      ]
+    },
+    {
+      "name": "Akko-chan's Secret 3",
+      "rarity": 88,
+      "aliases": [
+        "Himitsu no Akko-chan"
+      ]
+    },
+    {
+      "name": "Akubi Girl",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akuma no Memumemu-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Alibaba and the Forty Theives",
+      "rarity": 88,
+      "aliases": [
+        "Ali Baba",
+        "Ali Baba e i 40 ladroni",
+        "Ali Baba to Yonjuppiki no Touzoku",
+        "Ali Babá e os 40 Ladrões",
+        "Alibaba und die 40 Räuber",
+        "Alí Babá y los 40 ladrones"
+      ]
+    },
+    {
+      "name": "Alice Academy",
+      "rarity": 88,
+      "aliases": [
+        "Gakuen Alice"
+      ]
+    },
+    {
+      "name": "Alice in Deadly School Paradox",
+      "rarity": 88,
+      "aliases": [
+        "Alice in Deadly School",
+        "Arisu in Deddorii Sukuru"
+      ]
+    },
+    {
+      "name": "Alice or Alice - The Brother With a Sister Complex and His Twin Sisters",
+      "rarity": 88,
+      "aliases": [
+        "ALICE or ALICE"
+      ]
+    },
+    {
+      "name": "All Saints Street",
+      "rarity": 88,
+      "aliases": [
+        "Ban Sei Gai",
+        "Strada Sfinților",
+        "Wan Sheng Jie"
+      ]
+    },
+    {
+      "name": "All Saints Street 2",
+      "rarity": 88,
+      "aliases": [
+        "Ban Sei Gai 2"
+      ]
+    },
+    {
+      "name": "Alps Stories: My Annette",
+      "rarity": 88,
+      "aliases": [
+        "Alps Monogatari Watashi no Annette",
+        "Anette",
+        "Arupusu Monogatari Watashi no Annetto",
+        "Dans les Alpes avec Annette",
+        "Die Kinder vom Berghof",
+        "Las montañas de Ana",
+        "Là sui Monti con Annette",
+        "Story of the Alps: My Annette"
+      ]
+    },
+    {
+      "name": "Always My Santa",
+      "rarity": 88,
+      "aliases": [
+        "Itsudatte My Santa"
+      ]
+    },
+    {
+      "name": "Always! Super Radical Gag Family",
+      "rarity": 88,
+      "aliases": [
+        "Maido Urayasu Tekkin Kazoku"
+      ]
+    },
+    {
+      "name": "Amagami SS",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amagami SS Plus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amagi Brilliant Park",
+      "rarity": 88,
+      "aliases": [
+        "Amagi Buririanto Paku",
+        "Cudowny Park Amagi"
+      ]
+    },
+    {
+      "name": "Amanchu!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amanchu! Advance",
+      "rarity": 88,
+      "aliases": [
+        "Amanchu! Adovansu"
+      ]
+    },
+    {
+      "name": "Amazing Nurse Nanako",
+      "rarity": 88,
+      "aliases": [
+        "Nanako",
+        "Nanako - Manuale di genetica criminale",
+        "Nanako Kaitai Shinsho",
+        "Nanako, manuel de génétique criminelle"
+      ]
+    },
+    {
+      "name": "Amazing Stranger",
+      "rarity": 88,
+      "aliases": [
+        "Chou Kadou Girl - Súper Chica Móvil 1/6",
+        "Chou Kadou Girl 1 6"
+      ]
+    },
+    {
+      "name": "Ame-iro Cocoa Series: Ame-con!!",
+      "rarity": 88,
+      "aliases": [
+        "Ame-Con!!"
+      ]
+    },
+    {
+      "name": "An Adventure in the Otaku Galaxy",
+      "rarity": 88,
+      "aliases": [
+        "Otaku no Seiza"
+      ]
+    },
+    {
+      "name": "And yet the Town Moves",
+      "rarity": 88,
+      "aliases": [
+        "Soredemo Machi wa Mawatte Iru"
+      ]
+    },
+    {
+      "name": "And You Thought There is Never a Girl Online?",
+      "rarity": 88,
+      "aliases": [
+        "Netoge no Yome",
+        "Netoge no Yome wa Onnanoko ja Nai to Omotta?"
+      ]
+    },
+    {
+      "name": "Android Ana Maico 2010",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ane Log",
+      "rarity": 88,
+      "aliases": [
+        "Ane Log: Moyako Nee-san no Tomaranai Monologue",
+        "Ane Rogu Moyako Nee-san no Tomaranai Monoroogu"
+      ]
+    },
+    {
+      "name": "Angel Tales",
+      "rarity": 88,
+      "aliases": [
+        "Otogi Story Tenshi no Shippo",
+        "Otogi Stourii Tenshi no Shippo"
+      ]
+    },
+    {
+      "name": "Angel's 3Piece!",
+      "rarity": 88,
+      "aliases": [
+        "Tenshi no 3P",
+        "Tenshi no Three Piece!"
+      ]
+    },
+    {
+      "name": "Angel's Drop",
+      "rarity": 88,
+      "aliases": [
+        "Tenshi no Drop"
+      ]
+    },
+    {
+      "name": "Angelique - White Wing Memoirs",
+      "rarity": 88,
+      "aliases": [
+        "Angelique - OAV 1",
+        "Angelique - Shiroi Tsubasa no Memoire"
+      ]
+    },
+    {
+      "name": "Ani ni Tsukeru Kusuri wa Nai 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Animal Detective Kuruminzoo",
+      "rarity": 88,
+      "aliases": [
+        "Animal Detective Kiruminzoo",
+        "Anyamal Tantei Kiruminzoo",
+        "Anyamaru Tantei Kiruminzuu",
+        "Anymal Tantei Kiruminzoo"
+      ]
+    },
+    {
+      "name": "Animal Treasure Island",
+      "rarity": 88,
+      "aliases": [
+        "A Ilha do Tesouro (Dos Animais)",
+        "Die Schatzinsel - Der Film",
+        "Doubutsu Takarajima",
+        "Dzieci wśród piratów",
+        "Gli allegri pirati dell'isola del tesoro",
+        "La Isla del Tesoro",
+        "Les joyeux pirates de l`île au trésor"
+      ]
+    },
+    {
+      "name": "Animal Yokocho",
+      "rarity": 88,
+      "aliases": [
+        "Animal Yokochou",
+        "Animaru Yokochou",
+        "Il Mondo Segreto di Ani Yoko"
+      ]
+    },
+    {
+      "name": "Animation Runner Kuromi",
+      "rarity": 88,
+      "aliases": [
+        "Animation Seisaku Shinkou Kuromi-chan"
+      ]
+    },
+    {
+      "name": "Animation Runner Kuromi 2",
+      "rarity": 88,
+      "aliases": [
+        "Animation Seisaku Shinkou Kuromi-chan 2"
+      ]
+    },
+    {
+      "name": "Anime Stories",
+      "rarity": 88,
+      "aliases": [
+        "Anime Gataris"
+      ]
+    },
+    {
+      "name": "Anime Tenchou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Anime TV de Hakken! Tamagotchi",
+      "rarity": 88,
+      "aliases": [
+        "Animated Tamagotchi Found on Television!"
+      ]
+    },
+    {
+      "name": "Anne-Happy",
+      "rarity": 88,
+      "aliases": [
+        "Anhapi♪",
+        "Unhappy"
+      ]
+    },
+    {
+      "name": "Antique Bakery",
+      "rarity": 88,
+      "aliases": [
+        "Antique",
+        "Seiyou Kottou Yougashiten Antique",
+        "Seiyou Kottou Yougashiten ~Antiiku~"
+      ]
+    },
+    {
+      "name": "Ao-chan Can't Study!",
+      "rarity": 88,
+      "aliases": [
+        "Midara na Ao-chan wa Benkyou ga Dekinai",
+        "Midara na Ao-chan wa Benkyō ga Dekinai"
+      ]
+    },
+    {
+      "name": "Arakawa Under the Bridge",
+      "rarity": 88,
+      "aliases": [
+        "Arakawa Andaa za Burijji"
+      ]
+    },
+    {
+      "name": "Arakawa Under the Bridge × Bridge",
+      "rarity": 88,
+      "aliases": [
+        "Arakawa Under the Bridge 2",
+        "Arakawa Under the Bridge II",
+        "Arakawa Under the Bridge x Bridge"
+      ]
+    },
+    {
+      "name": "Archenemy and Hero",
+      "rarity": 88,
+      "aliases": [
+        "Maoyu: Archenemy & Hero",
+        "Maoyuu Maou Yuusha"
+      ]
+    },
+    {
+      "name": "Are You Lost?",
+      "rarity": 88,
+      "aliases": [
+        "Sounan Desu ka"
+      ]
+    },
+    {
+      "name": "Aria The Avvenire",
+      "rarity": 88,
+      "aliases": [
+        "아리아 The AVVENIRE"
+      ]
+    },
+    {
+      "name": "Aria the Crepuscolo",
+      "rarity": 88,
+      "aliases": [
+        "Aria 2020"
+      ]
+    },
+    {
+      "name": "Aria the Scarlet Ammo Double A",
+      "rarity": 88,
+      "aliases": [
+        "Aria the Scarlet Ammo AA",
+        "Hidan no Aria AA"
+      ]
+    },
+    {
+      "name": "Arisa Good Luck",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Armor Shop for Ladies & Gentlemen",
+      "rarity": 88,
+      "aliases": [
+        "Armor Shop for Ladies and Gentlemen",
+        "Otona no Bouguya-san"
+      ]
+    },
+    {
+      "name": "Armor Shop for Ladies & Gentlemen 2",
+      "rarity": 88,
+      "aliases": [
+        "Otona no Bouguya-san 2"
+      ]
+    },
+    {
+      "name": "Arslan Corporate Warrior",
+      "rarity": 88,
+      "aliases": [
+        "Arslan Kigyo Senshi",
+        "Arslan Senki OAD"
+      ]
+    },
+    {
+      "name": "As Miss Beelzebub Likes It",
+      "rarity": 88,
+      "aliases": [
+        "As Miss Beelzebub Likes.",
+        "Beelzebub jou no Oki ni Mesu Mama"
+      ]
+    },
+    {
+      "name": "Asa made Jugyou Chu!",
+      "rarity": 88,
+      "aliases": [
+        "See Me After Class"
+      ]
+    },
+    {
+      "name": "Asatte no Houkou",
+      "rarity": 88,
+      "aliases": [
+        "Living for the Day After Tomorrow"
+      ]
+    },
+    {
+      "name": "Asobi Asobase OAD",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Asobi ni Iku yo! Asobi ni Oide",
+      "rarity": 88,
+      "aliases": [
+        "Cat Planet Cuties OVA"
+      ]
+    },
+    {
+      "name": "Asobi ni Ikuyo: Bombshells from the Sky",
+      "rarity": 88,
+      "aliases": [
+        "Asobi ni Iku yo",
+        "Cat Planet Cuties"
+      ]
+    },
+    {
+      "name": "Assault Lily: Fruits",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Astarotte no Omocha! EX",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Astarotte's Toy",
+      "rarity": 88,
+      "aliases": [
+        "Astarotte no Omocha"
+      ]
+    },
+    {
+      "name": "Asteroid in Love",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Asu no Yoichi!",
+      "rarity": 88,
+      "aliases": [
+        "High School Samurai",
+        "Samurai Harem",
+        "Samurai Harem: Asu no Yoichi"
+      ]
+    },
+    {
+      "name": "At Last! Turtle Detective Agency",
+      "rarity": 88,
+      "aliases": [
+        "Yattokame Tanteidan"
+      ]
+    },
+    {
+      "name": "Atashin'chi",
+      "rarity": 88,
+      "aliases": [
+        "My Family"
+      ]
+    },
+    {
+      "name": "Attack on Titan: Junior High",
+      "rarity": 55,
+      "aliases": [
+        "Shingeki Kyojin Chuugakkou"
+      ]
+    },
+    {
+      "name": "Aura: Koga Maryuin's Last War",
+      "rarity": 88,
+      "aliases": [
+        "Aura",
+        "Aura: Maryuuin Kouga Saigo no Tatakai"
+      ]
+    },
+    {
+      "name": "Awaji Island's Seven Gods of Fortune",
+      "rarity": 88,
+      "aliases": [
+        "Awajishima no Shichifukujin"
+      ]
+    },
+    {
+      "name": "Aware! Meisaku-kun",
+      "rarity": 88,
+      "aliases": [
+        "Ahare Meisaku-kun"
+      ]
+    },
+    {
+      "name": "Ayakashi Triangle",
+      "rarity": 88,
+      "aliases": [
+        "Ayakashi Toraianguru"
+      ]
+    },
+    {
+      "name": "Ayu Mayu Theater",
+      "rarity": 88,
+      "aliases": [
+        "Ayu Mayu Gekijou",
+        "Teatro Ayu Mayu"
+      ]
+    },
+    {
+      "name": "Azuki-Chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Azur Lane: Slow Ahead!",
+      "rarity": 88,
+      "aliases": [
+        "Azur Lane Bisoku Zenshin"
+      ]
+    },
+    {
+      "name": "B Gata H Kei: Yamada's First Time",
+      "rarity": 88,
+      "aliases": [
+        "B Gata H Kei",
+        "Yamada : Ma première fois",
+        "Yamada’s First Time"
+      ]
+    },
+    {
+      "name": "B Rappers Street",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Baby please kill me",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Baby Princess 3D Paradise Love",
+      "rarity": 88,
+      "aliases": [
+        "Baby Princess 3D Paradise 0 (Love)",
+        "Beibii Purinsesu Surii Dii Paradaisu Zero Rabu"
+      ]
+    },
+    {
+      "name": "Baccano!",
+      "rarity": 88,
+      "aliases": [
+        "Bakkaano!"
+      ]
+    },
+    {
+      "name": "Back Street Girls - Gokudols",
+      "rarity": 88,
+      "aliases": [
+        "Back Street Girls",
+        "Back Street Girls: Gokudolls"
+      ]
+    },
+    {
+      "name": "Bad Teacher's Equation / Equation of a Degenerate",
+      "rarity": 88,
+      "aliases": [
+        "Bad Teacher Equation",
+        "Kusatta Kyoushi no Houteishiki",
+        "L'equazione del professore"
+      ]
+    },
+    {
+      "name": "Baka and Test - Summon the Beasts 2",
+      "rarity": 88,
+      "aliases": [
+        "Baka to Test II",
+        "Baka to Test to Shoukanjuu Ni!"
+      ]
+    },
+    {
+      "name": "Baka and Test: Summon the Beasts",
+      "rarity": 88,
+      "aliases": [
+        "Baka to Test",
+        "Baka to Test to Shokanju",
+        "Baka to Test to Shoukanjuu"
+      ]
+    },
+    {
+      "name": "Baka and Test: Summon the Beasts OVA / The Idiot, the Tests, and the Summoned Creatures OVA",
+      "rarity": 88,
+      "aliases": [
+        "Baka and Test: Summon the Beasts - OVA",
+        "Baka to Test to Shoukanjuu OVA",
+        "Baka to Test to Shoukanjuu: Matsuri"
+      ]
+    },
+    {
+      "name": "Bakemonogatari",
+      "rarity": 88,
+      "aliases": [
+        "Canavar Hikayeleri"
+      ]
+    },
+    {
+      "name": "Bakuman",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bakuman (2011)",
+      "rarity": 88,
+      "aliases": [
+        "Bakuman II"
+      ]
+    },
+    {
+      "name": "Bakuman 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bakuman. (2012)",
+      "rarity": 88,
+      "aliases": [
+        "Bakuman III"
+      ]
+    },
+    {
+      "name": "Bana cat",
+      "rarity": 88,
+      "aliases": [
+        "Bananya"
+      ]
+    },
+    {
+      "name": "Bananya and the Curious Bunch",
+      "rarity": 88,
+      "aliases": [
+        "Bananya Fushigi na Nakamatachi"
+      ]
+    },
+    {
+      "name": "Bang Dream! Garupa Pico",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "BanG Dream! Garupa Pico: Fever!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "BanG Dream! Girls Band Party! ☆ Pico ~Ohmori~",
+      "rarity": 88,
+      "aliases": [
+        "Bang Dream Garupa Pico Oomori",
+        "Bang Dream! Garupa Pico Ōmori"
+      ]
+    },
+    {
+      "name": "BAR Hated Vegetables",
+      "rarity": 88,
+      "aliases": [
+        "BAR Kiraware Yasai"
+      ]
+    },
+    {
+      "name": "Barakamon",
+      "rarity": 15,
+      "aliases": []
+    },
+    {
+      "name": "Barakamon Mijikamon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Barbapapa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Battle Girls - Time Paradox",
+      "rarity": 88,
+      "aliases": [
+        "Sengoku Otome",
+        "Sengoku Otome - Momoiro Paradox"
+      ]
+    },
+    {
+      "name": "Battle Programmer Shirase",
+      "rarity": 88,
+      "aliases": [
+        "BPS: Battle Programmer Shirase"
+      ]
+    },
+    {
+      "name": "Be-Bop High School",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Be-Bop High School Kaizokuban",
+      "rarity": 88,
+      "aliases": [
+        "Be-Bop Kaizokuban"
+      ]
+    },
+    {
+      "name": "BECK",
+      "rarity": 88,
+      "aliases": [
+        "BECK MONGOLIAN CHOP SQUAD",
+        "Bekku"
+      ]
+    },
+    {
+      "name": "Bedaman: Fire Spirits",
+      "rarity": 88,
+      "aliases": [
+        "B-Legend Battle B-Daman Fire Spirits"
+      ]
+    },
+    {
+      "name": "Beginning High School Life After Entering the Workforce After Middle School",
+      "rarity": 88,
+      "aliases": [
+        "Chuusotsu Worker kara Hajimeru Koukou Seikatsu"
+      ]
+    },
+    {
+      "name": "Belly Drum Dance at Shojoji Temple",
+      "rarity": 88,
+      "aliases": [
+        "Shojoji no Tanuki-bayashi",
+        "Shoujouji no Tanuki-bayashi"
+      ]
+    },
+    {
+      "name": "Ben-Tou",
+      "rarity": 88,
+      "aliases": [
+        "Ben-To"
+      ]
+    },
+    {
+      "name": "Beyblade: Metal Fury",
+      "rarity": 88,
+      "aliases": [
+        "Metal Fight Beyblade 4D",
+        "Metaru Faito Beibureedo Foo Dii"
+      ]
+    },
+    {
+      "name": "Beyblade: Metal Fusion",
+      "rarity": 88,
+      "aliases": [
+        "Beyblade(2)",
+        "Metal Fight BeyBlade",
+        "Metaru Faito Beibureedo"
+      ]
+    },
+    {
+      "name": "Beyblade: Metal Masters",
+      "rarity": 88,
+      "aliases": [
+        "Metal Fight Beyblade Baku",
+        "Metaru Faito Beibureedo Baku"
+      ]
+    },
+    {
+      "name": "Beyond the Clouds - The promised place",
+      "rarity": 88,
+      "aliases": [
+        "El lugar que nos prometimos",
+        "Kumo no Mukou, Yakusoku no Basho",
+        "La tour au-delà des nuages",
+        "O Lugar que nos Prometemos",
+        "Oltre le nuvole, il luogo promessoci",
+        "Pilvede taga",
+        "The Place Promised in Our Early Days",
+        "Za mraky země zaslíbená"
+      ]
+    },
+    {
+      "name": "Bihada Ichizoku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Binchou-tan",
+      "rarity": 88,
+      "aliases": [
+        "Bincho-tan"
+      ]
+    },
+    {
+      "name": "Birdy the Mighty Decode",
+      "rarity": 88,
+      "aliases": [
+        "Birdy DECODE",
+        "Tetsuwan Baadii Dekoodo",
+        "Tetsuwan Birdy Decode"
+      ]
+    },
+    {
+      "name": "Birdy the Mighty Decode 02",
+      "rarity": 88,
+      "aliases": [
+        "Birdy DECODE:02",
+        "Birdy the Mighty: Decode (2)",
+        "Tetsuwan Baadii Dekoodo 02",
+        "Tetsuwan Birdy Decode 2",
+        "Tetsuwan Birdy Decode:02"
+      ]
+    },
+    {
+      "name": "Biriken",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bit the Cupid",
+      "rarity": 88,
+      "aliases": [
+        "Cupido pizzica cuori"
+      ]
+    },
+    {
+      "name": "Bite Me! - Chameleon",
+      "rarity": 88,
+      "aliases": [
+        "Chameleon",
+        "Kamereon"
+      ]
+    },
+    {
+      "name": "Black Blood Brothers",
+      "rarity": 88,
+      "aliases": [
+        "Bracia czarnej krwi",
+        "Burakku Buraddo Burazaazu"
+      ]
+    },
+    {
+      "name": "Black Butler",
+      "rarity": 88,
+      "aliases": [
+        "KuroShitsuji"
+      ]
+    },
+    {
+      "name": "Black Butler 2",
+      "rarity": 88,
+      "aliases": [
+        "Black Butler II",
+        "Kuroshitsuji II"
+      ]
+    },
+    {
+      "name": "Black Butler OVA",
+      "rarity": 88,
+      "aliases": [
+        "Kuroshitsuji OAV"
+      ]
+    },
+    {
+      "name": "Black Butler: Book of Circus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Black Butler: Book of Murder",
+      "rarity": 88,
+      "aliases": [
+        "Kuroshitsuji: Satsujin no Sho"
+      ]
+    },
+    {
+      "name": "Black cat Monroe",
+      "rarity": 88,
+      "aliases": [
+        "Kuroneko Monroe"
+      ]
+    },
+    {
+      "name": "Black Heaven",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Black Lagoon",
+      "rarity": 30,
+      "aliases": [
+        "Burakku Raguun"
+      ]
+    },
+    {
+      "name": "Black Lagoon 2nd SeasonBlack Lagoon: The Second Barrage",
+      "rarity": 88,
+      "aliases": [
+        "BLACK LAGOON The Second Barrage",
+        "Black Lagoon 2nd Barrage",
+        "Black Lagoon 2nd Season",
+        "Black Lagoon Second Barrage",
+        "Burakku Raguun Za Sekando Bareeji"
+      ]
+    },
+    {
+      "name": "Black Lagoon omake",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Black Lagoon: Roberta's Blood Trail",
+      "rarity": 88,
+      "aliases": [
+        "Black Lagoon Roberta",
+        "Burakku Raguun Roberutazu Buraddo Toreiru"
+      ]
+    },
+    {
+      "name": "Blade Dance of Elementalers",
+      "rarity": 88,
+      "aliases": [
+        "Blade Dance of the Elementalers",
+        "Seirei Tsukai no Blade Dance",
+        "Seirei Tsukai no Bureidodansu"
+      ]
+    },
+    {
+      "name": "Blazing Transfer Student",
+      "rarity": 88,
+      "aliases": [
+        "Honoo no Tenkousei"
+      ]
+    },
+    {
+      "name": "Blend S",
+      "rarity": 88,
+      "aliases": [
+        "Burendo Esu"
+      ]
+    },
+    {
+      "name": "Blessing of the Campanella (OAV)",
+      "rarity": 88,
+      "aliases": [
+        "Shukufuku no campanella OAV"
+      ]
+    },
+    {
+      "name": "Blood Lad",
+      "rarity": 88,
+      "aliases": [
+        "Buraddo Raddo"
+      ]
+    },
+    {
+      "name": "Bludgeoning Angel Dokuro-Chan",
+      "rarity": 88,
+      "aliases": [
+        "Bokusatsu Tenshi Dokuro-chan",
+        "Dokuro chan"
+      ]
+    },
+    {
+      "name": "Bludgeoning Angel Dokuro-Chan 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bocchi the Rock!",
+      "rarity": 15,
+      "aliases": [
+        "Botchi za Rokku!"
+      ]
+    },
+    {
+      "name": "BOFURI: I Don't Want to Get Hurt, So I'll Max Out My Defense.",
+      "rarity": 88,
+      "aliases": [
+        "BOFURI",
+        "Bofuri: Je suis pas venue ici pour souffrir alors j`ai tout mis en défense.",
+        "Itai no wa Iya nano de Bougyoryoku ni Kyokufuri Shitai to Omoimasu"
+      ]
+    },
+    {
+      "name": "BOFURI: I Don’t Want to Get Hurt, so I’ll Max Out My Defense. 2",
+      "rarity": 88,
+      "aliases": [
+        "Itai no wa Iya nano de Bougyoryoku ni Kyokufuri Shitai to Omoimasu II"
+      ]
+    },
+    {
+      "name": "Boku - Otary-man",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Boku no Kokoro no Yabai Yatsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Boku wa Tomodachi ga Sukunai OAD",
+      "rarity": 88,
+      "aliases": [
+        "Boku wa Tomodachi ga Sukunai: Yaminabe wa Bishoujo ga Zannen na Nioi"
+      ]
+    },
+    {
+      "name": "Bomber Man & Marbleman's Explosive Side Story / Bomberman Bedaman Bakugaiden",
+      "rarity": 88,
+      "aliases": [
+        "Bomberman B-Daman Bakugaiden"
+      ]
+    },
+    {
+      "name": "Bonne Vie",
+      "rarity": 88,
+      "aliases": [
+        "Jinsei Soudan TV Animation: Jinsei",
+        "Jinsei: Life Consulting",
+        "La Bonne Vie"
+      ]
+    },
+    {
+      "name": "Boo Boo Boy",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Boorin",
+      "rarity": 88,
+      "aliases": [
+        "A Super Porca",
+        "Ai to Yuuki no Pig Girl Tonde Buurin",
+        "Ai to Yuuki no Piggu Gaaru Tonde Buurin",
+        "Ein Fall für Super Pig",
+        "Hiệp sĩ lợn",
+        "Super Big",
+        "Super Cerdita",
+        "Super Pig",
+        "Superświnka"
+      ]
+    },
+    {
+      "name": "Bosanimal",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Botchan",
+      "rarity": 88,
+      "aliases": [
+        "Bocchan"
+      ]
+    },
+    {
+      "name": "Bothersome Witch Doremi KABOOM!",
+      "rarity": 88,
+      "aliases": [
+        "Dó-Ré-Mi (2002)",
+        "Magical DoReMi: Dokka~n!",
+        "Magical Dorémi (4e saison)",
+        "Mille magie Doremi",
+        "Ojamajo Doremi Dokkaan",
+        "Ojamajo Doremi Dokka~n!"
+      ]
+    },
+    {
+      "name": "Bothersome Witch Doremi Sharp",
+      "rarity": 88,
+      "aliases": [
+        "DoReMi Sharp",
+        "Dó-Ré-Mi (2000)",
+        "Ma che magie Doremi",
+        "Magical Dorémi (2e saison)",
+        "Ojamajo Doremi Sharp"
+      ]
+    },
+    {
+      "name": "Bottle Fairy",
+      "rarity": 88,
+      "aliases": [
+        "Binzume Yousei"
+      ]
+    },
+    {
+      "name": "Bottom Biting Bug",
+      "rarity": 88,
+      "aliases": [
+        "Oshiri Kajiri Mushi"
+      ]
+    },
+    {
+      "name": "Bottom Biting Bug 2",
+      "rarity": 88,
+      "aliases": [
+        "Oshiri Kajiri Mushi 2"
+      ]
+    },
+    {
+      "name": "Bottom Biting Bug 3",
+      "rarity": 88,
+      "aliases": [
+        "Oshiri Kajiri Mushi 3"
+      ]
+    },
+    {
+      "name": "Bottom Biting Bug 4",
+      "rarity": 88,
+      "aliases": [
+        "Oshiri Kajiri Mushi 4"
+      ]
+    },
+    {
+      "name": "Bottom-tier Character Tomozaki",
+      "rarity": 88,
+      "aliases": [
+        "Jaku Chara Tomozaki-kun",
+        "Jaku-kyara Tomozaki-kun"
+      ]
+    },
+    {
+      "name": "Boys Be...",
+      "rarity": 88,
+      "aliases": [
+        "Boizu Bii"
+      ]
+    },
+    {
+      "name": "Bremen 4: Angels in Hell",
+      "rarity": 88,
+      "aliases": [
+        "Bremen 4",
+        "I 4 di Brema"
+      ]
+    },
+    {
+      "name": "Brown and Friends",
+      "rarity": 88,
+      "aliases": [
+        "Brown e i suoi amici"
+      ]
+    },
+    {
+      "name": "Buddy Daddies",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Bungo Stray Dogs WAN!",
+      "rarity": 88,
+      "aliases": [
+        "Bungou Stray Dogs Wan",
+        "Bungou Sutorei Doggusu Wan!"
+      ]
+    },
+    {
+      "name": "Bunny Drop",
+      "rarity": 88,
+      "aliases": [
+        "Un drôle de père",
+        "Usagi Drop"
+      ]
+    },
+    {
+      "name": "Burn Up! Scramble",
+      "rarity": 88,
+      "aliases": [
+        "Baanappu Sukuranburu"
+      ]
+    },
+    {
+      "name": "Burn-Up W - On the Case & In your Face",
+      "rarity": 88,
+      "aliases": [
+        "Baannappu W",
+        "Burn Up W",
+        "Burn Up Warriors"
+      ]
+    },
+    {
+      "name": "Business Fish",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Businessmen in Africa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Businessmen in Africa / African Office Worker",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Butlers: A Millennium Century Story",
+      "rarity": 88,
+      "aliases": [
+        "Butlers Chitose Momotose Monogatari",
+        "Butlers x Battlers"
+      ]
+    },
+    {
+      "name": "Butt Attack Punisher Girl Gautaman R: The Final Battle Between Love & Tragedy!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Butt Attack Punisher Girl Gotaman",
+      "rarity": 88,
+      "aliases": [
+        "Dengeki Oshioki Musume Gotaman Gotaman Tanjou Hen",
+        "Gota-Man"
+      ]
+    },
+    {
+      "name": "Butt Detective",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Buttobi CPU",
+      "rarity": 88,
+      "aliases": [
+        "Buttobi CPU - Um Computador de Sonho",
+        "I Dream of Mimi"
+      ]
+    },
+    {
+      "name": "Call of the Night",
+      "rarity": 88,
+      "aliases": [
+        "Call of the Night - Il richiamo della notte",
+        "Yofukashi no Uta",
+        "Zew nocy"
+      ]
+    },
+    {
+      "name": "Campfire Cooking in Another World with My Absurd Skills",
+      "rarity": 88,
+      "aliases": [
+        "Campfire Cooking in Another World with My Absurd Skill",
+        "Hero Skill - Achats en ligne",
+        "Tondemo Skill de Isekai Hourou Meshi",
+        "Tondemo Sukiru de Isekai Hourou Meshi"
+      ]
+    },
+    {
+      "name": "Campione!",
+      "rarity": 88,
+      "aliases": [
+        "Kampioone !"
+      ]
+    },
+    {
+      "name": "Candy Boy",
+      "rarity": 88,
+      "aliases": [
+        "Kyandi Boui"
+      ]
+    },
+    {
+      "name": "Canvas 2 - Niji Iro no Sketch",
+      "rarity": 88,
+      "aliases": [
+        "Canvas 2",
+        "Canvas 2 ~Rainbow Colored Sketch~"
+      ]
+    },
+    {
+      "name": "Capsule Girls",
+      "rarity": 88,
+      "aliases": [
+        "Kaijuu Girls: Ultra Kaijuu Gijinka Keikaku"
+      ]
+    },
+    {
+      "name": "Cardcaptor Sakura",
+      "rarity": 55,
+      "aliases": [
+        "Kaadokyaputaa Sakura",
+        "Pesca la tua carta Sakura",
+        "Sakura , Stăpâna Cărţilor Magice",
+        "Sakura Card Captor",
+        "Sakura Card Captors",
+        "Sakura, Cazadora de Cartas",
+        "Sakura, a Caçadora de Cartas",
+        "Sakura, chasseuse de cartes",
+        "Sakura, la caçadora de cartes",
+        "Thủ lĩnh thẻ bài",
+        "Zdobywczyni kart Sakura"
+      ]
+    },
+    {
+      "name": "Carnival Phantasm",
+      "rarity": 88,
+      "aliases": [
+        "Kaanibaru Fantazumu"
+      ]
+    },
+    {
+      "name": "Carnival Phantasm - HibiChika Special",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Carole & Tuesday",
+      "rarity": 88,
+      "aliases": [
+        "CAROLE ÉS TUESDAY",
+        "Carol and Tuesday",
+        "Carole e Tuesday",
+        "Carole und Tuesday",
+        "Carole y Tuesday",
+        "Carole și Tuesday",
+        "Kyaroru & Chuuzudei"
+      ]
+    },
+    {
+      "name": "Carried by the Wind: Tsukikage Ran",
+      "rarity": 88,
+      "aliases": [
+        "Kazemakase Tsukikage Ran",
+        "Ran, The Samurai Girl"
+      ]
+    },
+    {
+      "name": "Castle Town Dandelion",
+      "rarity": 88,
+      "aliases": [
+        "Joukamachi no Dandelion"
+      ]
+    },
+    {
+      "name": "Cat God: Ohanami Ghostbusters",
+      "rarity": 88,
+      "aliases": [
+        "Nekogami Yaoyorozu OVA",
+        "Nekogami Yaoyorozu: Ohanami Ghostbusters",
+        "The Everyday Tales of a Cat God - Cherry Blossom Viewing Ghost Busters"
+      ]
+    },
+    {
+      "name": "Cat Project",
+      "rarity": 88,
+      "aliases": [
+        "Neko Kikaku"
+      ]
+    },
+    {
+      "name": "Catman",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Catman series II",
+      "rarity": 88,
+      "aliases": [
+        "Catman series 2"
+      ]
+    },
+    {
+      "name": "Catman series III",
+      "rarity": 88,
+      "aliases": [
+        "Catman series 3"
+      ]
+    },
+    {
+      "name": "Cats Don't Come When You Call Them",
+      "rarity": 88,
+      "aliases": [
+        "Neko Nanka Yonde mo Konai",
+        "nekoyon."
+      ]
+    },
+    {
+      "name": "Cats Tail's Tales",
+      "rarity": 88,
+      "aliases": [
+        "Dayan to Tama to Tobi Neko to",
+        "Dayan to Tama to Tobi Neko to: Mittsu no Neko no Monogatari"
+      ]
+    },
+    {
+      "name": "CB Character Go Nagai World",
+      "rarity": 88,
+      "aliases": [
+        "CB Chara Nagai Gou World",
+        "CB chara Go Nagai World",
+        "Go Nagai World",
+        "Il pazzo mondo di Go Nagai"
+      ]
+    },
+    {
+      "name": "Cells at Work!",
+      "rarity": 88,
+      "aliases": [
+        "Cells at Work! Lavori in corpo"
+      ]
+    },
+    {
+      "name": "Charady's Daily Joke",
+      "rarity": 88,
+      "aliases": [
+        "Charady no Joke na Mainichi"
+      ]
+    },
+    {
+      "name": "Charanpo Land no Bouken",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Charcoal Feathers Federation",
+      "rarity": 88,
+      "aliases": [
+        "Ailes Grises",
+        "Ali Grigie",
+        "Haibane Renmei",
+        "Haibane Renmei - Ailes Grises",
+        "Haibane renmei: Stowarzyszenie szaropiórych"
+      ]
+    },
+    {
+      "name": "Cheeky Angel",
+      "rarity": 88,
+      "aliases": [
+        "Tenshi na Konamaiki"
+      ]
+    },
+    {
+      "name": "Chi ha Bisogno di Tenchi -  serie OAV 1",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chi's New Address",
+      "rarity": 88,
+      "aliases": [
+        "Chi s New Adress",
+        "Chii`s Sweet Home: Atarashii O`uchi",
+        "Chiizu Suiito Houmu: Atarashii Ouchi"
+      ]
+    },
+    {
+      "name": "Chi's Sweet Adventure",
+      "rarity": 88,
+      "aliases": [
+        "Chi Casa Dolce Casa 3",
+        "Chi mon chaton",
+        "Chi s Sweet Home 3",
+        "Kleine Katze Chi",
+        "Koneko no Chii: Ponponraa Daibouken"
+      ]
+    },
+    {
+      "name": "Chi's Sweet Home",
+      "rarity": 88,
+      "aliases": [
+        "Chi casa dolce casa",
+        "Chi, une vie de chat",
+        "Chii`s Sweet Home",
+        "Chiizu Suiito Houmu"
+      ]
+    },
+    {
+      "name": "Chibi Devi!",
+      "rarity": 88,
+      "aliases": [
+        "Chibi Debi!"
+      ]
+    },
+    {
+      "name": "Chibi Maruko-chan (1995)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chibi Maruko-chan: Italia kara Kita Shounen",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Chibi Maruko chan Italia kara Kita Shounen"
+      ]
+    },
+    {
+      "name": "Chibi Revenger",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chibi Vampire",
+      "rarity": 88,
+      "aliases": [
+        "Karin"
+      ]
+    },
+    {
+      "name": "Chibits - Sumomo & Kotoko Deliver",
+      "rarity": 88,
+      "aliases": [
+        "Chibits"
+      ]
+    },
+    {
+      "name": "Chickip Dancers",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chii's Sweet Home: Chii to Kocchi, Deau. - 1 - OVA",
+      "rarity": 88,
+      "aliases": [
+        "Chi s New Address Special"
+      ]
+    },
+    {
+      "name": "Chiikawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chikasugi Idol Akae-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Child's Toy",
+      "rarity": 88,
+      "aliases": [
+        "Kodomo no Omocha OVA"
+      ]
+    },
+    {
+      "name": "Chillin' in My 30s after Getting Fired from the Demon King's Army",
+      "rarity": 88,
+      "aliases": [
+        "Kaiko Sareta Ankoku Heishi (30-dai) no Slow na Second Life"
+      ]
+    },
+    {
+      "name": "Chimimo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chingo Muchabei",
+      "rarity": 88,
+      "aliases": [
+        "Chingou Muchabee"
+      ]
+    },
+    {
+      "name": "Chio's School Road",
+      "rarity": 88,
+      "aliases": [
+        "Chio chan no Tsuugakuro",
+        "Chio-chan ga Tsuugakuro",
+        "Chio-chan no Tsūgakuro"
+      ]
+    },
+    {
+      "name": "Chirorin Village Story",
+      "rarity": 88,
+      "aliases": [
+        "A Aldeia dos amendoins",
+        "Chirorin Mura Monogatari"
+      ]
+    },
+    {
+      "name": "Chitose Get You!!",
+      "rarity": 88,
+      "aliases": [
+        "Chitose Gecchu!!"
+      ]
+    },
+    {
+      "name": "Chitose Get You!! OVA",
+      "rarity": 88,
+      "aliases": [
+        "Asako Get You!!",
+        "Chitose Get You OAV"
+      ]
+    },
+    {
+      "name": "Chobits",
+      "rarity": 88,
+      "aliases": [
+        "Chobittsu"
+      ]
+    },
+    {
+      "name": "Chobitto-Zukan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chocolate Underground",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chokotan",
+      "rarity": 88,
+      "aliases": [
+        "Chocotan"
+      ]
+    },
+    {
+      "name": "Chokotto Anime Kemono Friends 3",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chokotto Sister",
+      "rarity": 88,
+      "aliases": [
+        "Chocotto Sister",
+        "Chokotto Sisuta"
+      ]
+    },
+    {
+      "name": "Chou gekijouban Keroro Gunso 3: Keroro tai Keroro - Tenkuu daikessen de arimasu!",
+      "rarity": 88,
+      "aliases": [
+        "Chou Gekijouban Keroro Gunsou 3: Keroro Tai Keroro - Tenkuu Daikessen de Arimasu!",
+        "Keroro Gunso Movie 3"
+      ]
+    },
+    {
+      "name": "Chou gekijouban Keroro gunsou 2 - Shinkai no Princess de arimasu!",
+      "rarity": 88,
+      "aliases": [
+        "Keroro Gunso Movie 2"
+      ]
+    },
+    {
+      "name": "Chou Kadou Girl 1/6: Amazing Stranger",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chou Zenmairobo: Patrasche",
+      "rarity": 88,
+      "aliases": [
+        "Chou Zenmairobo"
+      ]
+    },
+    {
+      "name": "Chronicles of the Gods",
+      "rarity": 88,
+      "aliases": [
+        "Kamigami no Ki"
+      ]
+    },
+    {
+      "name": "Chronicles of the Going Home Club",
+      "rarity": 88,
+      "aliases": [
+        "Kitakubu Katsudou Kiroku"
+      ]
+    },
+    {
+      "name": "Chrono Trigger",
+      "rarity": 88,
+      "aliases": [
+        "Jikuu Bouken Nuumamonger"
+      ]
+    },
+    {
+      "name": "Chuu Bra!!",
+      "rarity": 88,
+      "aliases": [
+        "Chu 2",
+        "Chu bra",
+        "Chuu Bura!!"
+      ]
+    },
+    {
+      "name": "Chuukou Ikkan!! Kimetsu Gakuen Monogatari: Valentine Hen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chuunibyou demo Koi ga Shitai!: Depth of Field - Ai to Nikushimi Gekijyo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Cinderella Girls Gekijou 2nd Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Clamp School Detective",
+      "rarity": 88,
+      "aliases": [
+        "Clamp Detectives",
+        "Clamp Gakuen Tanteidan",
+        "Clamp School Detectives",
+        "Detectives CLAMP",
+        "Kuranpu Gakuen Tanteidan",
+        "Szkoła detektywów CLAMP"
+      ]
+    },
+    {
+      "name": "Clannad",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Clannad - Another World, Kyou Chapter",
+      "rarity": 88,
+      "aliases": [
+        "Clannad Kyou Chapter"
+      ]
+    },
+    {
+      "name": "Clannad - Mou hitotsu no sekai, Tomoyo-hen",
+      "rarity": 88,
+      "aliases": [
+        "Clannad - Another World, Tomoyo Chapter",
+        "Clannad Tomoyo Chapter"
+      ]
+    },
+    {
+      "name": "Clannad The Motion Picture",
+      "rarity": 88,
+      "aliases": [
+        "Clannad - Der Film",
+        "Clannad - The Movie",
+        "Gekijouban Clannad"
+      ]
+    },
+    {
+      "name": "Class President is a Maid!",
+      "rarity": 88,
+      "aliases": [
+        "Kaichou wa Maid sama",
+        "Maid Sama!",
+        "Służąca przewodnicząca"
+      ]
+    },
+    {
+      "name": "Classicaloid",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Classicaloid 2",
+      "rarity": 88,
+      "aliases": [
+        "Classicaloid 2017"
+      ]
+    },
+    {
+      "name": "ClassicaLoid 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "Kurashikaroido"
+      ]
+    },
+    {
+      "name": "Classroom Crisis",
+      "rarity": 88,
+      "aliases": [
+        "Kurasurumu Kuraishisu"
+      ]
+    },
+    {
+      "name": "Clean Freak! Aoyama kun",
+      "rarity": 88,
+      "aliases": [
+        "Keppeki Danshi Aoyama kun"
+      ]
+    },
+    {
+      "name": "Clench-Open",
+      "rarity": 88,
+      "aliases": [
+        "Musunde Hiraite"
+      ]
+    },
+    {
+      "name": "Code Geass: Nunnally in Wonderland",
+      "rarity": 55,
+      "aliases": [
+        "Code Geass: Hangyaku no Lelouch - Nunnally in Wonderland"
+      ]
+    },
+    {
+      "name": "Code-E",
+      "rarity": 88,
+      "aliases": [
+        "Koudo-Ii"
+      ]
+    },
+    {
+      "name": "Colorful",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Colorful Pastrale From Bermuda Triangle",
+      "rarity": 88,
+      "aliases": [
+        "Bermuda Triangle",
+        "Bermuda Triangle: Colorful Pastorale",
+        "Bermuda Triangle: Colorful Pastrale",
+        "Colorful Pastrale ~from Bermuda △~"
+      ]
+    },
+    {
+      "name": "Comic Girls",
+      "rarity": 88,
+      "aliases": [
+        "Komikku Gaaruzu"
+      ]
+    },
+    {
+      "name": "Comic Party",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Comic Party Revolution (2005)",
+      "rarity": 88,
+      "aliases": [
+        "Comic Party Revolution (TV)"
+      ]
+    },
+    {
+      "name": "Comic Party Revolution OAV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Comical Psychosomatic Medicine",
+      "rarity": 88,
+      "aliases": [
+        "Anime de Wakaru Shinryou Naika",
+        "Anime de Wakaru Shinryônaika"
+      ]
+    },
+    {
+      "name": "Compiler",
+      "rarity": 88,
+      "aliases": [
+        "Compiler OAV 1"
+      ]
+    },
+    {
+      "name": "Convenience Store Boy Friends",
+      "rarity": 88,
+      "aliases": [
+        "Konbini Kareshi"
+      ]
+    },
+    {
+      "name": "Cookin' Idol Ai! Mai! Main!",
+      "rarity": 88,
+      "aliases": [
+        "Cookin Idol Ai",
+        "Cooking Idol Ai! Mai! Main!",
+        "Kokkin Aidoru Ai! Mai! Main!"
+      ]
+    },
+    {
+      "name": "Cool Couple",
+      "rarity": 88,
+      "aliases": [
+        "Iketeru Futari"
+      ]
+    },
+    {
+      "name": "Cool-headed Hoozuki - Hoozuki's Coolheadedness",
+      "rarity": 88,
+      "aliases": [
+        "Hozuki no Reitetsu"
+      ]
+    },
+    {
+      "name": "Copihan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Corporate Slave Wants to be Healed by a Loli Spirit",
+      "rarity": 88,
+      "aliases": [
+        "Miss Shachiku and the Little Baby Ghost",
+        "Shachiku san wa Youjo Yuurei ni Iyasaretai",
+        "The Company Slave Wants to Be Healed by a Little Ghost Girl"
+      ]
+    },
+    {
+      "name": "Corrector Yui",
+      "rarity": 88,
+      "aliases": [
+        "Korekutaa Yui",
+        "Yui ragazza virtuale"
+      ]
+    },
+    {
+      "name": "Cosmos Pink Shock",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Cosplay Complex",
+      "rarity": 88,
+      "aliases": [
+        "Kosupure Konpurekkusu"
+      ]
+    },
+    {
+      "name": "Crane Game Girls",
+      "rarity": 88,
+      "aliases": [
+        "Bishoujo Yuugi Unit Crane Game",
+        "Juego de \"La Garra\" para niñas"
+      ]
+    },
+    {
+      "name": "Crash!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Crayon Kingdom of Dreams",
+      "rarity": 88,
+      "aliases": [
+        "Le royaume des couleurs",
+        "Luna principessa argentata",
+        "The Crayon Kingdom of Dreams",
+        "Yume no Crayon Oukoku",
+        "Yume no Kureyon Oukoku"
+      ]
+    },
+    {
+      "name": "Crayon Shin-chan Gaiden",
+      "rarity": 88,
+      "aliases": [
+        "Crayon Shin-chan Gaiden: Alien vs. Shinnosuke"
+      ]
+    },
+    {
+      "name": "Crayon Shin-chan Movie 13",
+      "rarity": 88,
+      "aliases": [
+        "Crayon Shin-chan Movie 2005",
+        "Eiga Crayon Shin-chan: Densetsu o Yobu Buriburi 3-punpokkiri Daishingeki"
+      ]
+    },
+    {
+      "name": "Crayon Shin-chan the Movie: Bakumori! Kung-Fu Boys Ramen Rebellion",
+      "rarity": 88,
+      "aliases": [
+        "Crayon Shin-chan: Bakumori! Kung-Fu Boys - Ramen Tairan",
+        "Eiga Crayon Shin-chan Bakumori Kung-Fu Boys - Ramen Tairan"
+      ]
+    },
+    {
+      "name": "Crayon Shin-chan the Movie: Invasion! Alien Shiriri",
+      "rarity": 88,
+      "aliases": [
+        "Crayon Shin-chan Shuurai! Uchuujin Shiriri",
+        "Eiga Crayon Shin chan Shuurai Uchuujin Shiriri"
+      ]
+    },
+    {
+      "name": "Crayon Shin-chan: Bakauma! B-Kyuu Gourmet Survival Battle!!",
+      "rarity": 88,
+      "aliases": [
+        "Crayon Shin-chan Movie 21"
+      ]
+    },
+    {
+      "name": "Crayon Shin-chan: Gachinko! Gyakushuu no Robo To-chan",
+      "rarity": 88,
+      "aliases": [
+        "Crayon Shin-chan Movie 22",
+        "Crayon Shin-chan: Serious Battle! Robot Dad Strikes Back",
+        "Eiga Crayon Shin-chan: Gachinko! Gyakushuu no Robo Tou-chan",
+        "Shin Chan: Papá Robot"
+      ]
+    },
+    {
+      "name": "Crisis at the Pewter Gym",
+      "rarity": 88,
+      "aliases": [
+        "Pokemon - Crisis at the Pewter Gym"
+      ]
+    },
+    {
+      "name": "Cross Game",
+      "rarity": 88,
+      "aliases": [
+        "Kurosu Geemu"
+      ]
+    },
+    {
+      "name": "Crossing Time",
+      "rarity": 88,
+      "aliases": [
+        "Fumikiri Jikan"
+      ]
+    },
+    {
+      "name": "Cube×Cursed×Curious",
+      "rarity": 88,
+      "aliases": [
+        "C Cube",
+        "C3: Cube x Cursed x Curious"
+      ]
+    },
+    {
+      "name": "Cute Executive Officer",
+      "rarity": 88,
+      "aliases": [
+        "Youjo Shachou",
+        "Yōjo Shachō"
+      ]
+    },
+    {
+      "name": "Cute High Earth Defense Club HAPPY KISS!",
+      "rarity": 88,
+      "aliases": [
+        "Binan Koukou Chikyuu Bouei Bu Happy Kiss",
+        "Binan Koukou Chikyuu Boueibu Happi Kissu!",
+        "미남고교 지구방위부 Happy Kiss!"
+      ]
+    },
+    {
+      "name": "Cute High Earth Defense Club Love!",
+      "rarity": 88,
+      "aliases": [
+        "Binan Koukou Chikyuboueibu Love",
+        "Binan Koukou Chikyuu Bouei Bu Love"
+      ]
+    },
+    {
+      "name": "Cute High Earth Defense Club Love! Love!",
+      "rarity": 88,
+      "aliases": [
+        "Binan Koukou Chikyuboueibu Rabu Rabu",
+        "Binan Koukou Chikyuu Bouei Bu Love Love"
+      ]
+    },
+    {
+      "name": "Cute High Earth Defense Club LOVE! LOVE! LOVE!",
+      "rarity": 88,
+      "aliases": [
+        "Binan Koukou Chikyuu Bouei Bu Love Love Love"
+      ]
+    },
+    {
+      "name": "Cyberteam in Akihabara",
+      "rarity": 88,
+      "aliases": [
+        "Akihabara Dennou Gumi"
+      ]
+    },
+    {
+      "name": "Cybot Robotchi",
+      "rarity": 88,
+      "aliases": [
+        "Cybot Robocchi",
+        "Robby the Rascal",
+        "Robottino"
+      ]
+    },
+    {
+      "name": "Cyclops Shoujo Saipuu",
+      "rarity": 88,
+      "aliases": [
+        "Cyclops Girl Cypu"
+      ]
+    },
+    {
+      "name": "D-Fragments",
+      "rarity": 88,
+      "aliases": [
+        "D-Frag",
+        "Diifuragu! / D-Frag!"
+      ]
+    },
+    {
+      "name": "D-Fragments OAD",
+      "rarity": 88,
+      "aliases": [
+        "D-Frag OAD"
+      ]
+    },
+    {
+      "name": "D.C. 2: Da Capo 2",
+      "rarity": 88,
+      "aliases": [
+        "D.C. II - Da Capo II",
+        "Da Kaapo II"
+      ]
+    },
+    {
+      "name": "D.C. I&II P.S.P. Re-Animated",
+      "rarity": 88,
+      "aliases": [
+        "Da Capo - D.C. I&II P.S.P. Re-Animated"
+      ]
+    },
+    {
+      "name": "D.C.if - Da Capo if",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "D.C.II S.S. - Da Capo II Second Season",
+      "rarity": 88,
+      "aliases": [
+        "D.C. II Da Capo II: Second Season",
+        "Da Kaapo II Sekando Shiizun"
+      ]
+    },
+    {
+      "name": "D.C.S.S: Da Capo Second Season",
+      "rarity": 88,
+      "aliases": [
+        "Da Kaapo Sekando Shiizun"
+      ]
+    },
+    {
+      "name": "Da Capo",
+      "rarity": 88,
+      "aliases": [
+        "D.C. ~Da Capo~",
+        "Da Kaapo"
+      ]
+    },
+    {
+      "name": "Da Capo Second Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dagashi Kashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dagashi Kashi 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "Dagashi Kashi 2"
+      ]
+    },
+    {
+      "name": "Dai Mahou Touge",
+      "rarity": 88,
+      "aliases": [
+        "Daimaho Toge",
+        "Magical Witch Punie-chan"
+      ]
+    },
+    {
+      "name": "Daifuku-kun Kin Tele",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dame x Prince Anime Caravan",
+      "rarity": 88,
+      "aliases": [
+        "Dame Pri Anime Caravan",
+        "Dame x Prince"
+      ]
+    },
+    {
+      "name": "Damekko Doubutsu",
+      "rarity": 88,
+      "aliases": [
+        "Useless Animals"
+      ]
+    },
+    {
+      "name": "Danchi Tomoo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Danchigai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dangerous Jiisan Ja",
+      "rarity": 88,
+      "aliases": [
+        "Dangerous Jii-san Ja TV"
+      ]
+    },
+    {
+      "name": "Dangerous Jiisan Ja OAV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dangerous Sisters: Koko & Mika",
+      "rarity": 88,
+      "aliases": [
+        "ABUNAI SISTERS -KOKO & MIKA-",
+        "Abunai Sister"
+      ]
+    },
+    {
+      "name": "Dankichi on a Tropical Island",
+      "rarity": 88,
+      "aliases": [
+        "Boken Dankichi",
+        "Bouken Dankichi: Hyouryuu no Maki"
+      ]
+    },
+    {
+      "name": "Dante's Inferno",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Date a Live",
+      "rarity": 88,
+      "aliases": [
+        "Deeto a Raibu"
+      ]
+    },
+    {
+      "name": "Date A Live II",
+      "rarity": 88,
+      "aliases": [
+        "Date A Live 2",
+        "Deeto a Raibu II"
+      ]
+    },
+    {
+      "name": "Dawn's New Journey",
+      "rarity": 88,
+      "aliases": [
+        "Pokemon - Dawns New Journey"
+      ]
+    },
+    {
+      "name": "Dazzle / Unprecedented Game",
+      "rarity": 88,
+      "aliases": [
+        "Dazzle",
+        "Hatenkou Yugi",
+        "Hatenkou Yuugi"
+      ]
+    },
+    {
+      "name": "DD Fist of the North Star 2: Strawberry Flavor Plus",
+      "rarity": 88,
+      "aliases": [
+        "DD Hokuto no Ken 2: Ichigo Aji+",
+        "Hokuto no Ken Ichigo Aji"
+      ]
+    },
+    {
+      "name": "DD Hokuto no Ken",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "DD Hokuto no Ken 2013",
+      "rarity": 88,
+      "aliases": [
+        "DD Fist of the North Star (2013)"
+      ]
+    },
+    {
+      "name": "DearS",
+      "rarity": 88,
+      "aliases": [
+        "Diaazu"
+      ]
+    },
+    {
+      "name": "Deban Desu yo! Onigirizu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dededen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dekirukana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dekobou's Automobile Journey",
+      "rarity": 88,
+      "aliases": [
+        "Dekobou no Jidousha Ryokou"
+      ]
+    },
+    {
+      "name": "Delinquent Hamsters 2013",
+      "rarity": 88,
+      "aliases": [
+        "Yankee Hamster 2013"
+      ]
+    },
+    {
+      "name": "Demetan Croaker",
+      "rarity": 88,
+      "aliases": [
+        "Abenteuer am Regenbogenteich",
+        "Adventures on Rainbow Pond",
+        "Demetan: de Kikkerjongen",
+        "Démétan la petite grenouille",
+        "Kerokko Demetan",
+        "La Banda Dei Ranocchi",
+        "Rohkea sammakko",
+        "Zielone żabki"
+      ]
+    },
+    {
+      "name": "Demon Fighter Kocho",
+      "rarity": 88,
+      "aliases": [
+        "Yakusai Kochou"
+      ]
+    },
+    {
+      "name": "Demon King Daimao",
+      "rarity": 88,
+      "aliases": [
+        "Ichiban Ushiro no Dai Maou / Ichiban Ushiro no Daimaou",
+        "Ichiban Ushiro no Daimaou"
+      ]
+    },
+    {
+      "name": "Denkigai no Honya-san",
+      "rarity": 88,
+      "aliases": [
+        "Denki-Gai"
+      ]
+    },
+    {
+      "name": "Denshin Mamotte Shugogetten!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Descending Stories OVA",
+      "rarity": 88,
+      "aliases": [
+        "Shouwa Genroku Rakugo Shinjuu",
+        "Shōwa Genroku Rakugo Shinjū (OAV)"
+      ]
+    },
+    {
+      "name": "Detective Conan: The Culprit Hanzawa",
+      "rarity": 55,
+      "aliases": [
+        "Conan, a detektív: Hanzawa, a tettes",
+        "Detectiv Conan: Hanzawa, eternul vinovat",
+        "Detective Conan: Hanzawa el Culpable",
+        "Detective Conan: The Culprit Hanazawa",
+        "Detektiv Conan: Pachatel Hanzawa",
+        "Detektiv Conan: The Culprit Hanzawa",
+        "Detektyw Conan: Łotrzyk Hanzawa",
+        "Detetive Conan: Hanzawa, o Culpado",
+        "Détective Conan : Apprenti criminel",
+        "Meitantei Conan Hannin no Hanzawa san",
+        "Mästerdetektiven Conan: Förövaren Hanzawa",
+        "Salapoliisi Conan: Hämärä tyyppi Hanzawa",
+        "Thám tử lừng danh Conan – Hanzawa chàng hung thủ số nhọ"
+      ]
+    },
+    {
+      "name": "Detective Opera Milky Holmes",
+      "rarity": 88,
+      "aliases": [
+        "Tantei Opera Milky Holmes",
+        "Tantei Opera Mirukii Houmuzu"
+      ]
+    },
+    {
+      "name": "Detective Opera Milky Holmes 2",
+      "rarity": 88,
+      "aliases": [
+        "Tantei Opera Milky Holmes 2",
+        "Tantei Opera Milky Holmes 2nd Curtain",
+        "Tantei Opera Milky Holmes Dai 2 Maku",
+        "Tantei Opera Mirukii Houmuzu Dai 2-maku"
+      ]
+    },
+    {
+      "name": "Detective School Q",
+      "rarity": 50,
+      "aliases": [
+        "Detective Academy Q",
+        "Escuela de detectives",
+        "Tantei Gakuen Q"
+      ]
+    },
+    {
+      "name": "Devidol!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Devils & Realist",
+      "rarity": 88,
+      "aliases": [
+        "Devils and Realist",
+        "Makai Ouji Devils and Realist",
+        "Makai Ôji, Devils and Realist"
+      ]
+    },
+    {
+      "name": "Di Gi Charat",
+      "rarity": 88,
+      "aliases": [
+        "Dejikyaratto"
+      ]
+    },
+    {
+      "name": "Di Gi Charat - Winter Garden",
+      "rarity": 88,
+      "aliases": [
+        "Winter Garden"
+      ]
+    },
+    {
+      "name": "Di Gi Charat Christmas Specials",
+      "rarity": 88,
+      "aliases": [
+        "Di Gi Charat Christmas Special"
+      ]
+    },
+    {
+      "name": "Di Gi Charat Natsuyasumi Special",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Di Gi Charat Ohanami Specials",
+      "rarity": 88,
+      "aliases": [
+        "Di Gi Charat Ohanami Special"
+      ]
+    },
+    {
+      "name": "Di Gi Charat Summer 2000 Specials",
+      "rarity": 88,
+      "aliases": [
+        "Di Gi Charat Summer Special 2000"
+      ]
+    },
+    {
+      "name": "Di Gi Charat Tsuyu Specials",
+      "rarity": 88,
+      "aliases": [
+        "Di Gi Charat Tsuyu Special"
+      ]
+    },
+    {
+      "name": "Dia Horizon",
+      "rarity": 88,
+      "aliases": [
+        "Dia Horizon (Hi)",
+        "Dia Horizon (Kabu)"
+      ]
+    },
+    {
+      "name": "Diary of Our Days at the Breakwater",
+      "rarity": 88,
+      "aliases": [
+        "Houkago Teibou Nisshi",
+        "Hōkago Teibō Nisshi"
+      ]
+    },
+    {
+      "name": "Dibetagurashi: A Duck's Life",
+      "rarity": 88,
+      "aliases": [
+        "Dibetagurashi Ahiru no Seikatsu"
+      ]
+    },
+    {
+      "name": "Didn't I Say to Make My Abilities Average in the Next Life?!",
+      "rarity": 88,
+      "aliases": [
+        "Watashi Nouryoku wa Heikinchi dette Itta yo ne"
+      ]
+    },
+    {
+      "name": "Dinosaur Biyori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dirty Pair Flash",
+      "rarity": 88,
+      "aliases": [
+        "Daati Pea Flash"
+      ]
+    },
+    {
+      "name": "Disgaea",
+      "rarity": 88,
+      "aliases": [
+        "Makai Senki Disgaea",
+        "Makai Senki Disugaia"
+      ]
+    },
+    {
+      "name": "Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?",
+      "rarity": 88,
+      "aliases": [
+        "Do You Like Your Mom",
+        "Tsuujou Kougeki ga Zentai Kougeki de Ni-kai Kougaki no Okaasan wa Suki Desu ka?",
+        "Tsuujou Kougeki ga Zentai Kougeki de Nikai Kougeki no Okaasan wa Suki Desuka?"
+      ]
+    },
+    {
+      "name": "Do Your Best Magical Girl Kurumi",
+      "rarity": 88,
+      "aliases": [
+        "Seizei Gambare Mahou Shoujo Kurumi",
+        "Seizei Gambare! Maho Shujo Kurumi"
+      ]
+    },
+    {
+      "name": "Do Your Best, Douki-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Doctor Slump: Arale's Amazing Man",
+      "rarity": 88,
+      "aliases": [
+        "Doctor Slump Movie",
+        "Dr. Slump: Arale no Bikkuriman"
+      ]
+    },
+    {
+      "name": "Dog & Scissors",
+      "rarity": 88,
+      "aliases": [
+        "Inu to Hasami wa Tsukaiyou",
+        "Inu to Hasami wa Tsukaiyou / InuHasa",
+        "InuHasa"
+      ]
+    },
+    {
+      "name": "Dogtato-Kun",
+      "rarity": 88,
+      "aliases": [
+        "Bramborový pes",
+        "Jagainu-kun",
+        "Krumplikutya"
+      ]
+    },
+    {
+      "name": "Doki Doki School Hours",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dokonjou Gaeru: Dokonjou Yumemakura",
+      "rarity": 88,
+      "aliases": [
+        "Shin Dokonjou Gaeru: Dokonjou Yumemakura"
+      ]
+    },
+    {
+      "name": "Don Chisciotte",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Don Chuck Stories",
+      "rarity": 88,
+      "aliases": [
+        "Chuck, der schlaue Biber",
+        "Don Chuck Monogatari",
+        "Don Chuck castoro",
+        "Le petit Castor"
+      ]
+    },
+    {
+      "name": "Don Dracula",
+      "rarity": 88,
+      "aliases": [
+        "Dom Drácula",
+        "Tezuka Osamu no Don Dracula"
+      ]
+    },
+    {
+      "name": "Don Quijote",
+      "rarity": 88,
+      "aliases": [
+        "Donkikko"
+      ]
+    },
+    {
+      "name": "Don't Act So Spoilt",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Don't Call Us a Junk Game!",
+      "rarity": 88,
+      "aliases": [
+        "Kusogette Iu na"
+      ]
+    },
+    {
+      "name": "Don't Hurt Me, My Healer!",
+      "rarity": 88,
+      "aliases": [
+        "Kono Healer Mendokusai",
+        "Kono Hiiraa, Mendokusai"
+      ]
+    },
+    {
+      "name": "Don't Lose!! Evil Corps!",
+      "rarity": 88,
+      "aliases": [
+        "Makeru na Aku no Gundan"
+      ]
+    },
+    {
+      "name": "Don't Toy with Me, Miss Nagatoro",
+      "rarity": 88,
+      "aliases": [
+        "Arrête de me chauffer, Nagatoro",
+        "Ijiranaide Nagatoro-san"
+      ]
+    },
+    {
+      "name": "Don't Toy with Me, Miss Nagatoro 2nd Attack",
+      "rarity": 88,
+      "aliases": [
+        "Arrête de me chauffer, Nagatoro ! 2ème attaque",
+        "Ijiranaide Nagatoro-san 2",
+        "Ijiranaide, Nagatoro-san 2nd Attack",
+        "Ijiranaide, Nagatoro-san S2"
+      ]
+    },
+    {
+      "name": "Donyatsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Doraemon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Doraemon - Nobita in Dorabian Nights",
+      "rarity": 88,
+      "aliases": [
+        "As mil e unha noites de Doraemon",
+        "Doraemon - Le mille e una notte",
+        "Doraemon Nobita no Dorabian Nights",
+        "Doraemon e as Mil e Uma Noites",
+        "Doraemon y las mil y una aventuras"
+      ]
+    },
+    {
+      "name": "Doraemon - Nobita's Dinosaur",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita No Kyoryu",
+        "Doraemon nel paese preistorico"
+      ]
+    },
+    {
+      "name": "Doraemon - Shin Nobita no Daimakyou - Peko to 5-nin no Tankentai",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon Shin Nobita no Daimakyou",
+        "Doraemon e o Reino dos Cães",
+        "Doraemon il film - Le avventure di Nobita e dei cinque esploratori",
+        "Doraemon y el Reino Perruno",
+        "Eiga Doraemon: Shin Nobita no Daimakyou - Peko to 5-nin no Tankentai"
+      ]
+    },
+    {
+      "name": "Doraemon 2112: The Birth of Doraemon",
+      "rarity": 88,
+      "aliases": [
+        "2112-nen Doraemon Tanjou",
+        "La Nascita di Doraemon",
+        "O Nascimento De Doraemon",
+        "O nacemento de Doraemon"
+      ]
+    },
+    {
+      "name": "Doraemon the great adventure in the Amtartic",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon 37",
+        "Doraemon il film - Nobita e la grande avventura in Antartide",
+        "Doraemon: Great Adventure in the Antarctic Kachi Kochi",
+        "Eiga Doraemon: Nobita no Nankyoku Kachi Kochi Daibouken"
+      ]
+    },
+    {
+      "name": "Doraemon The Magic 2007",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita no shin makai daibouken",
+        "Doraemon y los siete magos",
+        "Doraemon: Nobita no Shin Makai Daibouken - Shichinin no Mahou Tsukai"
+      ]
+    },
+    {
+      "name": "Doraemon the Movie 2008",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita to Midori no kyojin den",
+        "Doraemon e o Reino de Kibo",
+        "Doraemon y el reino de Kibo",
+        "Eiga Doraemon: Nobita to Midori no Kyojin Den"
+      ]
+    },
+    {
+      "name": "Doraemon The Movie 2011",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon e a Revolução dos Robôs",
+        "Doraemon y la revolución de los robots",
+        "Eiga Doraemon Shin Nobita to Tetsujin Heidan - Habatake Tenshi-tachi"
+      ]
+    },
+    {
+      "name": "Doraemon the Movie 2023: Nobita's Sky Utopia",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Doraemon Nobita to Sora no Utopia"
+      ]
+    },
+    {
+      "name": "Doraemon: A Grandmother's Recollections",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon: Obaa-chan no Omoide",
+        "Obaa-chan no Omoide"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita and the Dragon Rider",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita to ryuu no kishi",
+        "Doraemon Nobita to Ryu no Kishi",
+        "Doraemon y los Caballeros Enmascarados"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita and the Island of Miracles - Animal Adventure",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon Nobita to Kiseki no Shima"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita and the Kingdom of Clouds",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Il regno delle nuvole",
+        "Doraemon Nobita to kumo no oukoku",
+        "Doraemon e o Mistério das Nuvens",
+        "Doraemon e o misterio das nubes",
+        "Doraemon y el misterio de las nubes"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita and the Strange Wind Rider",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita to fushigi kaze tsukai",
+        "Doraemon e os Deuses do Vento",
+        "Doraemon y los Dioses del Viento"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita at the Birth of Japan",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita no Nippon tanjou"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita In The Secret Gadgets Museum",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon Nobita no Himitsu Dougu",
+        "Doraemon e Nobita Holmes no Misterioso Museu do Futuro",
+        "Doraemon y Nobita Holmes en el misterioso museo del futuro",
+        "Doraemon: Nobita no Himitsu Dougu Museum",
+        "Eiga Doraemon: Nobita no Himitsu Dougu Museum"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita no Space Heroes",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon il film: Nobita e gli eroi dello spazio",
+        "Eiga Doraemon: Nobita no Space Heroes"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita's Fantastical Three Musketeers",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita to mugen sankenshi"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita's Great Battle of the Mermaid King",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - A Lenda das Sereias",
+        "Doraemon - La leyenda de las sirenas",
+        "Doraemon Nobita no Ningyo Daikaisen",
+        "Eiga Doraemon: Nobita no Ningyo Daikaisen"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita's Little",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita no Little Star Wars"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita's Monstrous Underwater Castle",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Atlântida",
+        "Doraemon - Nobita no kaitei kiganjou",
+        "Doraemon Atlantis: El castillo del mal"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita's South Sea Adventure",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita no nankai daibouken",
+        "Doraemon e os Piratas dos Mares do Sul",
+        "Doraemon e os piratas dos mares do Sur",
+        "Doraemon y los piratas de los mares del sur",
+        "Doraemon: Nobita`s Great Adventure in the South Seas"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita's Space Story",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon Nobita no Uchu Kaitakushi",
+        "Doraemon esplora lo spazio",
+        "Doraemon: Nobita no Uchuu Kaitakushi",
+        "Doraemon: The Space Hero"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita's the Night Before a Wedding",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita no kekkon zenya: The Night Before a Wedding",
+        "Doraemon Nobita no kekkon zenya",
+        "Nobita no Kekkon Zen`ya: The Night Before a Wedding"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita's Tin-Plate Labyrinth",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita to buriki no Labyrinth",
+        "Doraemon e o Segredo do Labirinto",
+        "Doraemon y el secreto del laberinto"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita's Version of Saiyuki",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita no Parallel Saiyuki",
+        "Doraemon e a Viagem à China Antiga",
+        "Doraemon y el viaje a la Antigua China",
+        "Doraemon: Nobita no Parallel Saiyuuki"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita's Wannyan Space-Time Legend",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita no wan nyan jikuuden"
+      ]
+    },
+    {
+      "name": "Doraemon: Nobita´s Dinosaur (2006) -  Doraemon: The Movie 2006",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita no Kyouryuu 2006",
+        "Doraemon - Nobitův dinosaurus",
+        "Doraemon e il dinosauro di Nobita",
+        "Doraemon y el pequeño dinosaurio"
+      ]
+    },
+    {
+      "name": "Doraemon: The New Record of Nobita - Spaceblazer",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Shin Nobita no Uchuu Kaitakushi",
+        "Doraemon The Hero: Pioneros del espacio",
+        "Doraemon, o Herói",
+        "Eiga Doraemon: Shin Nobita no Uchuu Kaitakushi"
+      ]
+    },
+    {
+      "name": "Doraemon: What Am I for Momotaro",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Boku, Momotarou no nanna no sa"
+      ]
+    },
+    {
+      "name": "Dotakon",
+      "rarity": 88,
+      "aliases": [
+        "Mechakko Dotakon",
+        "Willy the Robot Boy"
+      ]
+    },
+    {
+      "name": "Dotto! Koni-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Double Wish",
+      "rarity": 88,
+      "aliases": [
+        "Daburuuisshu",
+        "W Wish",
+        "Wish"
+      ]
+    },
+    {
+      "name": "Double-J",
+      "rarity": 88,
+      "aliases": [
+        "Daburu Jei"
+      ]
+    },
+    {
+      "name": "Doujin Work",
+      "rarity": 88,
+      "aliases": [
+        "Dojin Work",
+        "Doujin Waaku"
+      ]
+    },
+    {
+      "name": "Dr. Rin ni Kiitemite! - Ask Dr. Rin",
+      "rarity": 88,
+      "aliases": [
+        "Dr Rin ni Kiitemite"
+      ]
+    },
+    {
+      "name": "Dr. Slump 2",
+      "rarity": 88,
+      "aliases": [
+        "Doctor Slump",
+        "What a Mess Slump e Arale"
+      ]
+    },
+    {
+      "name": "Dr. Slump and Arale-chan: N-cha!! Excited Heart of Summer Vacation",
+      "rarity": 88,
+      "aliases": [
+        "Dr Slump Una Vacanza Mostruosa",
+        "Dr. Slump e Arale The Movie: Una Vacanza Mostruosa",
+        "Dr. Slump: Arale-chan Ncha!! Wakuwaku Heart no Natsuyasumi"
+      ]
+    },
+    {
+      "name": "Dr. Slump: Arale-chan",
+      "rarity": 88,
+      "aliases": [
+        "Dr Slump e Arale",
+        "Dr. Slump & Arale",
+        "O Doutor Slump e Arale"
+      ]
+    },
+    {
+      "name": "Dr. Slump: Hoyoyo! Space Adventure",
+      "rarity": 88,
+      "aliases": [
+        "Dr Slump Avventura Nello Spazio",
+        "Dr. Slump e Arale the Movie: Avventura nello spazio"
+      ]
+    },
+    {
+      "name": "Dr. Slump: The Great Race Around the World",
+      "rarity": 88,
+      "aliases": [
+        "Dr Slump La grande corsa intorno al mondo",
+        "Dr. Slump e Arale The Movie: La grande corsa intorno al mondo",
+        "Dr. Slump: Arale-chan Hoyoyo Sekai Isshuu Dai Race"
+      ]
+    },
+    {
+      "name": "Dragon Crisis!",
+      "rarity": 88,
+      "aliases": [
+        "Doragon Kuraishisu!"
+      ]
+    },
+    {
+      "name": "Dragon Drive",
+      "rarity": 88,
+      "aliases": [
+        "Doragon Doraibu"
+      ]
+    },
+    {
+      "name": "Dragon Goes House-Hunting",
+      "rarity": 88,
+      "aliases": [
+        "Doragon, Ie wo Kau.",
+        "Dragon Ie o Kau",
+        "Ein Drache auf Wohnungsjagd",
+        "Jeune Dragon recherche appartement ou donjon"
+      ]
+    },
+    {
+      "name": "Dragon Half",
+      "rarity": 88,
+      "aliases": [
+        "Doragon Haafu"
+      ]
+    },
+    {
+      "name": "Dragon Quest - Adventure of Dai",
+      "rarity": 88,
+      "aliases": [
+        "I cavalieri del drago"
+      ]
+    },
+    {
+      "name": "Dragon Quest Great Adventure of Dai! Destroy!! The Reborn 6 Commanders",
+      "rarity": 88,
+      "aliases": [
+        "Dragon Dai Movie 3",
+        "Dragon Quest: Dai no Daibouken - Buchiyabure!! Shinsei 6 Daishougun"
+      ]
+    },
+    {
+      "name": "Dragon Quest Great Adventure of Dai! Disciple of Aban",
+      "rarity": 88,
+      "aliases": [
+        "Dragon Dai Movie 2",
+        "Dragon Quest: Dai no Daibouken - Tachiagare!! Avan no Shito"
+      ]
+    },
+    {
+      "name": "Dragon Warrior",
+      "rarity": 88,
+      "aliases": [
+        "DRAGON QUEST",
+        "Dragon Quest - Legend of the Hero Abel",
+        "Dragon Quest Abel Yuusha"
+      ]
+    },
+    {
+      "name": "Dragonar Academy",
+      "rarity": 88,
+      "aliases": [
+        "Seikoku no Dragonar"
+      ]
+    },
+    {
+      "name": "Drawer Hobs - Young Animator Training Project 4",
+      "rarity": 88,
+      "aliases": [
+        "Tansu Warashi"
+      ]
+    },
+    {
+      "name": "Dream 9: Toriko & One Piece & Dragon Ball Z Super Collaboration Special",
+      "rarity": 55,
+      "aliases": [
+        "Dream 9 - Toriko x One Piece x Dragon Ball Z Chou Collaboration",
+        "Dream 9: Toriko & One Piece & Dragon Ball Z Chou Collaboration"
+      ]
+    },
+    {
+      "name": "Dream Warrior Wingman",
+      "rarity": 88,
+      "aliases": [
+        "Wingman",
+        "Wingman - Il Guerriero dei Sogni",
+        "Yume Senshi Wingman"
+      ]
+    },
+    {
+      "name": "Dress-up Musical Nerima Daikon Brothers",
+      "rarity": 88,
+      "aliases": [
+        "Oroshitate Myuujikaru Nerima Daikon Burazaazu"
+      ]
+    },
+    {
+      "name": "Drift off to Blue Orchid Island",
+      "rarity": 88,
+      "aliases": [
+        "Cast Away...Airan Island",
+        "Nagasarete Airantou"
+      ]
+    },
+    {
+      "name": "Drinking at Home / Drinking Party at Home!",
+      "rarity": 88,
+      "aliases": [
+        "Takunomi"
+      ]
+    },
+    {
+      "name": "Drop",
+      "rarity": 88,
+      "aliases": [
+        "La goutte",
+        "Shizuku",
+        "The Drop"
+      ]
+    },
+    {
+      "name": "Dropkick on My Devil!",
+      "rarity": 55,
+      "aliases": [
+        "Jashin-chan Dropkick",
+        "Un calcio volante al mio demonio!"
+      ]
+    },
+    {
+      "name": "Dropkick on My Devil!! Dash",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Dropkick on My Devil!! X",
+      "rarity": 55,
+      "aliases": [
+        "Jashin chan Dropkick 3",
+        "Jashin-chan Dropkick X"
+      ]
+    },
+    {
+      "name": "Druaga no To - Sword of Uruk",
+      "rarity": 88,
+      "aliases": [
+        "Druaga no Tou: the Sword of Uruk",
+        "The Tower of Druaga: The Sword of Uruk"
+      ]
+    },
+    {
+      "name": "Druaga no To - the Aegis of Uruk",
+      "rarity": 88,
+      "aliases": [
+        "Druaga no Tou: the Aegis of Uruk",
+        "La Tour de Druaga",
+        "The Tower of Druaga - the Aegis of Uruk-"
+      ]
+    },
+    {
+      "name": "Drug Store in Another World - The Slow Life of a Cheat Pharmacist",
+      "rarity": 88,
+      "aliases": [
+        "Cheat Kusushi no Slow Life"
+      ]
+    },
+    {
+      "name": "Duel Masters Versus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Duel Masters Victory",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "EAGLE TALON ~Golden Spell~",
+      "rarity": 88,
+      "aliases": [
+        "Himitsu Kessha Taka no Tsume Golden Spell"
+      ]
+    },
+    {
+      "name": "Earwig and the Witch",
+      "rarity": 88,
+      "aliases": [
+        "Aya to Majo",
+        "Earwig e la strega"
+      ]
+    },
+    {
+      "name": "Ebiten ~Ebisugawa Public High School Astronomical Club~",
+      "rarity": 88,
+      "aliases": [
+        "Ebiten: Ebisugawa Public High School`s Tenmonbu"
+      ]
+    },
+    {
+      "name": "Ebiten: Kouritsu Ebi Sugawa Koukou Tenmonbu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ebiten: Kouritsu Ebi Sugawa Koukou Tenmonbu OAD",
+      "rarity": 88,
+      "aliases": [
+        "Ebiten OAD"
+      ]
+    },
+    {
+      "name": "Ecchan the Ninja",
+      "rarity": 88,
+      "aliases": [
+        "Hela Supergirl",
+        "Hella Superdziewczyna",
+        "Sarutobi Ecchan"
+      ]
+    },
+    {
+      "name": "EDENs BOwY",
+      "rarity": 88,
+      "aliases": [
+        "Wedenzu Boui"
+      ]
+    },
+    {
+      "name": "Egg Car",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eguchi Hisashi No Nantoka Naru Deshou",
+      "rarity": 88,
+      "aliases": [
+        "Eguchi Hisashi no Nantoka Narudesho!"
+      ]
+    },
+    {
+      "name": "Eguchi Hisashi's Kotobuki Goro Show",
+      "rarity": 88,
+      "aliases": [
+        "Eguchi Hisashi No Kotobuki Goro Show",
+        "Eguchi Hisashi no Kotobuki Gorou Show"
+      ]
+    },
+    {
+      "name": "Eiga Crayon Shin-chan Mononoke Ninja Chinfuuden",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eiga Crayon Shin-chan: Bakusui! Yumemi World Dai Totsugeki",
+      "rarity": 88,
+      "aliases": [
+        "Crayon Shin-chan: Bakusui! Yumemi World Dai Totsugeki"
+      ]
+    },
+    {
+      "name": "Eiga Crayon Shin-chan: Nazo Meki! Hana no Tenkasu Gakuen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eiga Doraemon Shin Nobita no Nippon Tanjou",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon Il film: Nobita e la Nascita del Giappone",
+        "Doraemon e o Nascimento do Japão",
+        "Doraemon: Nobita e la nascita del Giappone"
+      ]
+    },
+    {
+      "name": "Eiga Doraemon: Nobita no Little Star Wars 2021",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Nobita e le piccole guerre stellari 2021"
+      ]
+    },
+    {
+      "name": "Eiga Kaiketsu Zorori: Da-da-da-daibouken!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eiga Tamagotchi Himitsu no Otodoke Daisakusen!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eiken",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "El Hazard - The Alternative World",
+      "rarity": 88,
+      "aliases": [
+        "El Hazard - Les mondes alternatifs",
+        "Ijigen no Sekai El Hazard"
+      ]
+    },
+    {
+      "name": "El Hazard: The Magnificent World 2",
+      "rarity": 88,
+      "aliases": [
+        "El Hazard - Le monde magnifique 2",
+        "El Hazard 2: Ritorno a El-Hazard",
+        "El Hazard 2: The Magnificent World",
+        "Ritorno a El Hazard",
+        "Shinpi no Sekai Eru Hazaado 2"
+      ]
+    },
+    {
+      "name": "El Hazard: The Wanderers",
+      "rarity": 88,
+      "aliases": [
+        "Shinpi no Sekai El Hazard"
+      ]
+    },
+    {
+      "name": "El-Hazard: The Magnificent World",
+      "rarity": 88,
+      "aliases": [
+        "Shinpi no Sekai Eru Hazaado"
+      ]
+    },
+    {
+      "name": "Emily Of New Moon",
+      "rarity": 88,
+      "aliases": [
+        "Emily della luna nuova",
+        "Kaze no Shoujo Emily",
+        "Kaze no Shoujo Emirii"
+      ]
+    },
+    {
+      "name": "Emma: A Victorian Romance",
+      "rarity": 88,
+      "aliases": [
+        "Eikoku Koi Monogatari Ema",
+        "Eikoku Koi Monogatari Emma",
+        "Emma - Eine viktorianische Liebe",
+        "Emma - Un romance de época",
+        "Emma - Una storia romantica",
+        "Emma: Romance Victoriano",
+        "Victorian Romance Emma"
+      ]
+    },
+    {
+      "name": "Encouragement of Climb",
+      "rarity": 42,
+      "aliases": [
+        "Yama no Susume",
+        "¡Atrévete a escalar!"
+      ]
+    },
+    {
+      "name": "Encouragement of Climb 2",
+      "rarity": 88,
+      "aliases": [
+        "Encouragement of Climb: Season 2",
+        "Yama no Susume 2",
+        "Yama no Susume: Second Season"
+      ]
+    },
+    {
+      "name": "Encyclopedia of Pitiful Creatures",
+      "rarity": 88,
+      "aliases": [
+        "Zannen na Ikimono Jiten"
+      ]
+    },
+    {
+      "name": "Encyclopedia of Pitiful Creatures the Movie",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Zannen na Ikimono Jiten",
+        "Zannen na Ikimono Jiten the Movie"
+      ]
+    },
+    {
+      "name": "End of Century - Darling",
+      "rarity": 88,
+      "aliases": [
+        "Seikimatsu Darling"
+      ]
+    },
+    {
+      "name": "Endo and Kobayashi's Live Commentary on the Villainess",
+      "rarity": 88,
+      "aliases": [
+        "Endo and Kobayashi Live! The Latest on Tsundere Villainess Lieselotte",
+        "Lieselotte la perfida tsundere e la cronaca in diretta di Endo e Kobayashi",
+        "Tsundere Akuyaku Reijou Liselotte to Jikkyou no Endo-kun to Kaisetsu no Kobayashi-san",
+        "Tsundere Akuyaku Reijou Liselotte to Jikkyou no Endou-kun to Kaisetsu no Kobayashi-san",
+        "Tsundere Akuyaku Reijou Riizerotte to Jikkyou no Endou-kun to Kaisetsu no Kobayashi-san"
+      ]
+    },
+    {
+      "name": "Endro",
+      "rarity": 88,
+      "aliases": [
+        "Endoro~!"
+      ]
+    },
+    {
+      "name": "Engage Kiss",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Engaged to the Unidentified",
+      "rarity": 88,
+      "aliases": [
+        "Mikakunin de Shinkoukei"
+      ]
+    },
+    {
+      "name": "Enoshimans",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ensemble Stars!",
+      "rarity": 88,
+      "aliases": [
+        "Ansanburu Sutaazu!"
+      ]
+    },
+    {
+      "name": "Ensemble Stars!! Road to Show!!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ensemble Stars!! Tsuioku Selection \"Element\"",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ernesto Sparalesto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ero Lover",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ero manga Sensei (2018)",
+      "rarity": 88,
+      "aliases": [
+        "Eromanga Sensei OVA"
+      ]
+    },
+    {
+      "name": "Eromanga Sensei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "ETOTAMA",
+      "rarity": 88,
+      "aliases": [
+        "Chinese Sterrenbeeld",
+        "Etotama - Eto Tamashii"
+      ]
+    },
+    {
+      "name": "Etotama Eto Tamashii 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Even So, Ayumu Draws Closer to the Endgame",
+      "rarity": 88,
+      "aliases": [
+        "Soredemo Ayumu wa Yosetekuru",
+        "When Will Ayumu Make His Move?"
+      ]
+    },
+    {
+      "name": "Everyday Life with Monster Girls",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Everyday Monster Girls",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Expedition to Tanken Goblin Island",
+      "rarity": 88,
+      "aliases": [
+        "L isola del corallo"
+      ]
+    },
+    {
+      "name": "ExtremeSpeed Genesect: Mewtwo Awakens / Pokémon the Movie: Genesect and the Legend Awakened",
+      "rarity": 88,
+      "aliases": [
+        "Gekijouban Pocket Monsters: Best Wishes! - Shinsoku no Genosect: Mewtwo Kakusei",
+        "Genesect Et L`éveil De La Légende",
+        "Pokemon Movie 16",
+        "Pokemon the Movie: Genesect and the Legend Awakened",
+        "Pokémon - Genesect e il risveglio della leggenda",
+        "Pokémon o Filme: Genesect e a Lenda Revelada",
+        "Pokémon: Der Film - Genesect und die wiedererwachte Legende"
+      ]
+    },
+    {
+      "name": "Fairy Musketeers Little Red Riding Hood",
+      "rarity": 88,
+      "aliases": [
+        "Otogi-Juushi Akazukin"
+      ]
+    },
+    {
+      "name": "Fairy Princess Minky Momo",
+      "rarity": 88,
+      "aliases": [
+        "Benvenuta Gigi",
+        "Il magico mondo di Gigì",
+        "Il était une fois... Gigi",
+        "Las Aventuras de Gigi",
+        "Magical Princess Minky Momo",
+        "Mahou no Princess Minky Momo",
+        "Mahou no Purinsesu Minkii Momo",
+        "Minky Momo"
+      ]
+    },
+    {
+      "name": "Fairy Ranmaru ~I Will Help Your Heart~",
+      "rarity": 88,
+      "aliases": [
+        "Fairy Ranmaru",
+        "Fairy Ranmaru: Anata no Kokoro Otasuke Shimasu",
+        "Fairy Ranmaru: We`ll Save Your Heart",
+        "Fearii Ranmaru: Anata no Kokoro Otasuke Shimasu"
+      ]
+    },
+    {
+      "name": "Fairy Tail the Movie: The Priestess of Phoenix",
+      "rarity": 55,
+      "aliases": [
+        "Conto de Fadas: A Sacerdotisa da Fénix",
+        "Fairy Tail Movie 1",
+        "Fairy Tail le film: La prêtresse du Phœnix",
+        "Fairy Tail the Movie: Phoenix Priestess",
+        "Fairy Tail: La sacerdotessa della Fenice",
+        "Gekijouban Fairy Tail: Houou no Miko"
+      ]
+    },
+    {
+      "name": "Familiar of Zero",
+      "rarity": 88,
+      "aliases": [
+        "La Magia de Zero",
+        "The Familiar of Zero",
+        "Zero no Tsukaima"
+      ]
+    },
+    {
+      "name": "Familiar of Zero F",
+      "rarity": 88,
+      "aliases": [
+        "The Familiar of Zero F",
+        "Zero no Tsukaima 4th Series",
+        "Zero no Tsukaima Efu",
+        "Zero no Tsukaima F"
+      ]
+    },
+    {
+      "name": "Familiar of Zero: Knight of the Two Moons",
+      "rarity": 88,
+      "aliases": [
+        "The Familiar of Zero: Knight of the Twin Moons",
+        "The Familiar of Zero: Knight of the Two Moons",
+        "Zero no Tsukaima - Futatsuki no Kishi",
+        "Zero no Tsukaima 2nd Series"
+      ]
+    },
+    {
+      "name": "Familiar of Zero: Princess of Rondo",
+      "rarity": 88,
+      "aliases": [
+        "The Familiar of Zero: \"Rondo\" of Princesses",
+        "Zero no Tsukaima - Princess no Rondo",
+        "Zero no Tsukaima 3rd Series",
+        "Zero no Tsukaima Purinsesse no Rondo",
+        "Zero no Tsukaima: Princesses no Rondo"
+      ]
+    },
+    {
+      "name": "Family Frenzy Diary",
+      "rarity": 88,
+      "aliases": [
+        "Kyouran Kazoku Nikki",
+        "The Diary of a Crazed Family"
+      ]
+    },
+    {
+      "name": "Fancy Lala",
+      "rarity": 88,
+      "aliases": [
+        "Mahou no Stage Fancy Lala",
+        "Mahou no Suteeji Fanshii Rara"
+      ]
+    },
+    {
+      "name": "Fart Goro",
+      "rarity": 88,
+      "aliases": [
+        "Onara Goro",
+        "Onara Gorou"
+      ]
+    },
+    {
+      "name": "Fate/Grand Carnival",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fate/Grand Order x Himuro no Tenchi: 7-nin no Saikyou Ijin Hen",
+      "rarity": 88,
+      "aliases": [
+        "Fate Grand Order x Koorimuro no Tenchi"
+      ]
+    },
+    {
+      "name": "Fate/Kaleid Liner Prisma Illya OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fight Ippatsu! Juuden-Chan!!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fight Ippatsu! Juuden-chan!! OAD",
+      "rarity": 88,
+      "aliases": [
+        "Fight Ippatsu Juuden-chan OAV",
+        "Fight Ippatsu! Juuden-chan!! OVA"
+      ]
+    },
+    {
+      "name": "Fighting Foodons",
+      "rarity": 88,
+      "aliases": [
+        "Kakutou Ryouri Densetsu Bistro Recipe"
+      ]
+    },
+    {
+      "name": "Final Approach",
+      "rarity": 88,
+      "aliases": [
+        "Fainaru Apurouchi"
+      ]
+    },
+    {
+      "name": "Final Fantasy: Legend of the Crystals",
+      "rarity": 88,
+      "aliases": [
+        "Fainaru Fantajii"
+      ]
+    },
+    {
+      "name": "Fire Force Mini",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "First Love Limited",
+      "rarity": 88,
+      "aliases": [
+        "Hatsukoi Limited",
+        "Hatsukoi Rimiteddo."
+      ]
+    },
+    {
+      "name": "First Love Monster",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fisherman Sanpei",
+      "rarity": 88,
+      "aliases": [
+        "Fishing Enthusiast Sanpei",
+        "Paul le pêcheur",
+        "Sampei",
+        "Tsurikichi Sanpei"
+      ]
+    },
+    {
+      "name": "Flame of Recca",
+      "rarity": 88,
+      "aliases": [
+        "Rekka no Honoo",
+        "Rekka no Honou"
+      ]
+    },
+    {
+      "name": "FLCL",
+      "rarity": 88,
+      "aliases": [
+        "FLCL Fooly Cooly",
+        "Furi Kuri"
+      ]
+    },
+    {
+      "name": "Flint, the time detective",
+      "rarity": 88,
+      "aliases": [
+        "Detektyvas Flintas",
+        "Flint Hammerhead",
+        "Flint a spasso nel tempo",
+        "Flint le détective",
+        "Flint, O Detective do Tempo",
+        "Flintove avanture",
+        "Jikuu Tantei Genshi-kun"
+      ]
+    },
+    {
+      "name": "Flip Flappers",
+      "rarity": 88,
+      "aliases": [
+        "Flip Flappers: Fantazja kontra świat",
+        "Furippu Furappaazu"
+      ]
+    },
+    {
+      "name": "Floral Magician Mary Bell",
+      "rarity": 88,
+      "aliases": [
+        "Hana no Mahou Tsukai Marybell",
+        "Mary Bell",
+        "Wróżka z Krainy Kwiatów"
+      ]
+    },
+    {
+      "name": "Flying Witch",
+      "rarity": 30,
+      "aliases": [
+        "Furaingu Uitchi"
+      ]
+    },
+    {
+      "name": "Flying Witch Petit",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Folktales from Japan",
+      "rarity": 88,
+      "aliases": [
+        "Furusato Saisei Nihon no Mukashi Banashi",
+        "Furusato Saisei Nippon no Mukashibanashi",
+        "Historias Tradicionales Japonesas Para la Reconstrucción de los Pueblos",
+        "Hometown Rebuilding: Folktales from Japan",
+        "Nihon no Mukashi Banashi"
+      ]
+    },
+    {
+      "name": "Food Wars! Shokugeki no Soma",
+      "rarity": 88,
+      "aliases": [
+        "Shokugeki no Souma"
+      ]
+    },
+    {
+      "name": "Food Wars! Shokugeki no Soma: 2nd Serving",
+      "rarity": 88,
+      "aliases": [
+        "Food Wars! 2nd Serving",
+        "Food Wars! The Second Plate",
+        "Food Wars, second service",
+        "Shokugeki no Souma Ni no Sara"
+      ]
+    },
+    {
+      "name": "Food Wars! The Fifth plate",
+      "rarity": 88,
+      "aliases": [
+        "Shokugeki no Souma Gou no Sara"
+      ]
+    },
+    {
+      "name": "Food Wars! The Fourth Plate",
+      "rarity": 88,
+      "aliases": [
+        "Shokugeki no Souma Shin no Sara"
+      ]
+    },
+    {
+      "name": "Food Wars! The Third Plate",
+      "rarity": 88,
+      "aliases": [
+        "Shokugeki no Souma San no Sara"
+      ]
+    },
+    {
+      "name": "Fortune Arterial OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fortune Arterial: Red Promise",
+      "rarity": 88,
+      "aliases": [
+        "Fortune Arterial",
+        "Fortune Arterial Akai Yakusoku",
+        "Fouchun Ateriaru Akai Yakusoku"
+      ]
+    },
+    {
+      "name": "Fortune Quest L",
+      "rarity": 88,
+      "aliases": [
+        "Fortune Quest",
+        "Un'Avventura Fantastica"
+      ]
+    },
+    {
+      "name": "Fortune Quest OAV",
+      "rarity": 88,
+      "aliases": [
+        "Fortune Quest - Yo ni mo Shiawase na Boukensha-tachi"
+      ]
+    },
+    {
+      "name": "Fragtime",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Francesca: Girls Be Ambitious",
+      "rarity": 88,
+      "aliases": [
+        "Francesca",
+        "Hungry Zombie Francesca"
+      ]
+    },
+    {
+      "name": "Frankenstein Family",
+      "rarity": 88,
+      "aliases": [
+        "Shiyan Pin Jiating"
+      ]
+    },
+    {
+      "name": "Freedom Is Also Inconvenient in the Lawless Area",
+      "rarity": 88,
+      "aliases": [
+        "Gudetama Muho Chitai de Jiyu mo Fujiyu",
+        "Gudetama Muhо̄ Chitai de Jiyū mo Fujiyū"
+      ]
+    },
+    {
+      "name": "Friday Evening / Abe Reiji: The Extraordinary Daily Life of an Ordinary Salaryman",
+      "rarity": 88,
+      "aliases": [
+        "Abe Reiji",
+        "Kinyoru, Abe Reiji - Heikin-teki Salaryman no Ijō na Nichijō"
+      ]
+    },
+    {
+      "name": "Frog Prince and Caterpillar Henry",
+      "rarity": 88,
+      "aliases": [
+        "Kaeru Oji to Imomushi Henry",
+        "Kaeru Ouji to Imomushi Henry"
+      ]
+    },
+    {
+      "name": "Frog With Guts!",
+      "rarity": 88,
+      "aliases": [
+        "A Rã Valente",
+        "Dokonjou Gaeru",
+        "The Gutsy Frog"
+      ]
+    },
+    {
+      "name": "Fudanshi Summoning: I Got Laid by a Divine Beast on an Alternate World",
+      "rarity": 88,
+      "aliases": [
+        "Fudanshi Shoukan",
+        "Fudanshi Shōkan"
+      ]
+    },
+    {
+      "name": "Fujilog",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Full Metal Panic!",
+      "rarity": 88,
+      "aliases": [
+        "Furumetaru Panikku!"
+      ]
+    },
+    {
+      "name": "Full Metal Panic! The Second Raid",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fumiko no Kokuhaku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Funassyi's Aimless Days",
+      "rarity": 88,
+      "aliases": [
+        "Funasshi no Funafunafuna Hiyori",
+        "Funassyi no Funafunafuna Hiyori"
+      ]
+    },
+    {
+      "name": "Futari Ecchi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Futari wa Milky Holmes",
+      "rarity": 88,
+      "aliases": [
+        "Futari wa Milky Holmes (Sisters)",
+        "Futari wa Mirukii Houmuzu"
+      ]
+    },
+    {
+      "name": "Futsuu no Joshikousei ga [Locodol] Yatte Mita",
+      "rarity": 88,
+      "aliases": [
+        "Futsuu no Joshikousei ga [Rokodoru] Yatte Mita"
+      ]
+    },
+    {
+      "name": "Fuuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "G-on Riders",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "GA: Geijutsuka Art Design Class",
+      "rarity": 88,
+      "aliases": [
+        "JIiEe Geijutsuka Aato Dezain Kurasu"
+      ]
+    },
+    {
+      "name": "Gabriel Dropout",
+      "rarity": 88,
+      "aliases": [
+        "Gavuriru Doroppuauto"
+      ]
+    },
+    {
+      "name": "Gag Manga Biyori 4",
+      "rarity": 88,
+      "aliases": [
+        "Masuda Kousuke Gekijou Gag Manga Biyori 4"
+      ]
+    },
+    {
+      "name": "Gakkatsu!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gakkatsu! 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "Gakkatsu 2"
+      ]
+    },
+    {
+      "name": "Gakuen Babysitters",
+      "rarity": 88,
+      "aliases": [
+        "School Babysitters"
+      ]
+    },
+    {
+      "name": "Gakuen Basara",
+      "rarity": 88,
+      "aliases": [
+        "Gakuen Basara: Samurai High School"
+      ]
+    },
+    {
+      "name": "Gakuen Handsome",
+      "rarity": 88,
+      "aliases": [
+        "School Handsome"
+      ]
+    },
+    {
+      "name": "Gakuen Handsome The Animation",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gakuen Heaven: Boy's Love Scramble",
+      "rarity": 88,
+      "aliases": [
+        "Gakuen Heaven",
+        "Gakuen Hevun Booizu Rabu Sukuranburu"
+      ]
+    },
+    {
+      "name": "Gakuen Utopia Manabi Straight",
+      "rarity": 88,
+      "aliases": [
+        "Gakuen Yuutopia Manabi Sutoreeto!"
+      ]
+    },
+    {
+      "name": "Galaxy Ange-lune",
+      "rarity": 88,
+      "aliases": [
+        "Galaxy Angel Rune",
+        "Gyarakushii Enjeruun"
+      ]
+    },
+    {
+      "name": "Galaxy Angel",
+      "rarity": 88,
+      "aliases": [
+        "Gyarakushii Enjeru"
+      ]
+    },
+    {
+      "name": "Galaxy Angel A",
+      "rarity": 88,
+      "aliases": [
+        "Galaxy Angel 3"
+      ]
+    },
+    {
+      "name": "Galaxy Angel X",
+      "rarity": 88,
+      "aliases": [
+        "Galaxy Angel 4",
+        "Galaxy Angel 4th"
+      ]
+    },
+    {
+      "name": "Galaxy Angel Z",
+      "rarity": 88,
+      "aliases": [
+        "Galaxy Angel 2"
+      ]
+    },
+    {
+      "name": "Gallery Fake",
+      "rarity": 88,
+      "aliases": [
+        "Galeria Falsurilor",
+        "Galerie padělků",
+        "Gyararii Feiku"
+      ]
+    },
+    {
+      "name": "Gamers!",
+      "rarity": 88,
+      "aliases": [
+        "Gemazu!"
+      ]
+    },
+    {
+      "name": "Gan and Gon",
+      "rarity": 88,
+      "aliases": [
+        "Gan to Gon"
+      ]
+    },
+    {
+      "name": "Gan Gan Ganko-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ganbare Doukichan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gather Everyone! Falcom School",
+      "rarity": 88,
+      "aliases": [
+        "Fal-Gaku",
+        "Falcom Gakuen",
+        "Minna Atsumare! Falcom Gakuen"
+      ]
+    },
+    {
+      "name": "Gauche the Cellist",
+      "rarity": 88,
+      "aliases": [
+        "Goshu il violoncellista",
+        "Sero hiki no Goshu"
+      ]
+    },
+    {
+      "name": "gdgd Fairies",
+      "rarity": 88,
+      "aliases": [
+        "Gudaguda Fairies",
+        "gdgd Fairie"
+      ]
+    },
+    {
+      "name": "gdgd Fairies 2",
+      "rarity": 88,
+      "aliases": [
+        "GDGD 요정 S 2기",
+        "Gudaguda Fairies 2"
+      ]
+    },
+    {
+      "name": "gdgd Fairies Movie",
+      "rarity": 88,
+      "aliases": [
+        "Gekijouban Gudaguda Fairiestte Iu Eiga wa Dou kana...?",
+        "Gudaguda Fairies tte Iu Eiga wa Dou kana..."
+      ]
+    },
+    {
+      "name": "gdgd men's party",
+      "rarity": 88,
+      "aliases": [
+        "Guda Men",
+        "gdMen"
+      ]
+    },
+    {
+      "name": "Gdleen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "GeGeGe no Kitaro (2018)",
+      "rarity": 88,
+      "aliases": [
+        "GeGeGe no Kitarou"
+      ]
+    },
+    {
+      "name": "Gegege no Kitarou (1968)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gegege no Kitarou (1985)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gegege no Kitarou (1996)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gegege no Kitarou (2007)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gekijouban Pretty Rhythm",
+      "rarity": 88,
+      "aliases": [
+        "Gekijouban Pretty Rhythm All Star Selection: Prism Show Best Ten",
+        "Pretty Rhythm Film"
+      ]
+    },
+    {
+      "name": "Gekijouban Tantei Opera Milky Holmes: Gyakushuu no Milky Holmes",
+      "rarity": 88,
+      "aliases": [
+        "Tantei Opera Milky Holmes: Gyakushuu no Milky Holmes"
+      ]
+    },
+    {
+      "name": "Genesis",
+      "rarity": 88,
+      "aliases": [
+        "Souseiki"
+      ]
+    },
+    {
+      "name": "Genie Family 2020",
+      "rarity": 88,
+      "aliases": [
+        "Genie Family - Il ritorno del mago pancione",
+        "Hakushon Daimaou 2020"
+      ]
+    },
+    {
+      "name": "Genshiken",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Genshiken 2",
+      "rarity": 88,
+      "aliases": [
+        "Genshiken 2: The Society for the Study of Modern Visual Culture"
+      ]
+    },
+    {
+      "name": "Genshiken Nidaime no Roku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Genshiken OAV - The Society for the Study of Modern Visual Culture OVA",
+      "rarity": 88,
+      "aliases": [
+        "Genshiken 2006",
+        "Genshiken OVA"
+      ]
+    },
+    {
+      "name": "Get Blake!",
+      "rarity": 88,
+      "aliases": [
+        "Blake sotto assedio"
+      ]
+    },
+    {
+      "name": "Get Up! Get Live! #Geragera",
+      "rarity": 88,
+      "aliases": [
+        "Get Up Get Live"
+      ]
+    },
+    {
+      "name": "Getsumen Usagi Heiki Miina",
+      "rarity": 88,
+      "aliases": [
+        "Getsumen To Heiki Miina",
+        "Getsumen To Heiki Mina"
+      ]
+    },
+    {
+      "name": "Ghastly Prince Enma Burning Up",
+      "rarity": 88,
+      "aliases": [
+        "Dororon Enma-kun - Meeramera",
+        "Enma kun 2011"
+      ]
+    },
+    {
+      "name": "Ghiblies",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ghost in the Shell Nyuumon Arise",
+      "rarity": 88,
+      "aliases": [
+        "Koukaku Kidoutai Nyuumon Arise"
+      ]
+    },
+    {
+      "name": "Giatrus, The Dawn of Mankind",
+      "rarity": 88,
+      "aliases": [
+        "First Human Giatrus",
+        "Giatrus il primo Uomo",
+        "Hajime Ningen Gyatoruz"
+      ]
+    },
+    {
+      "name": "Gift Eternal Rainbow",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gifu no Tatekayoko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ginban Kaleidoscope",
+      "rarity": 88,
+      "aliases": [
+        "Ginban Kareidosukoupu"
+      ]
+    },
+    {
+      "name": "Gintama Jump Festa 2014 Special",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Gintama Jump Festa 2015 Special",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Girl from Phantasia",
+      "rarity": 88,
+      "aliases": [
+        "Fantasia",
+        "The Girl from Phantasia"
+      ]
+    },
+    {
+      "name": "Girl Meets Bear",
+      "rarity": 88,
+      "aliases": [
+        "Kuma Miko"
+      ]
+    },
+    {
+      "name": "Girl Musical Theater Comedy Skit All Starlight",
+      "rarity": 88,
+      "aliases": [
+        "Shoujo Conte All Starlight",
+        "Shōjo☆Kageki Konto All Starlight"
+      ]
+    },
+    {
+      "name": "Girl's High School Students",
+      "rarity": 88,
+      "aliases": [
+        "Girl`s High",
+        "Girl`s High School",
+        "High School Girls",
+        "Joshikousei",
+        "Joshikousei Girl's High"
+      ]
+    },
+    {
+      "name": "Girlfriend, Girlfriend",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Girlish Number",
+      "rarity": 88,
+      "aliases": [
+        "Garisshu Nanba",
+        "Quiero ser seiyu"
+      ]
+    },
+    {
+      "name": "Girls Beyond the Wasteland / Girls beyond the youth KOYA Anime Edition",
+      "rarity": 88,
+      "aliases": [
+        "Shoujo tachi wa Kouya o Mezasu Anime Edition"
+      ]
+    },
+    {
+      "name": "Girls Bravo",
+      "rarity": 88,
+      "aliases": [
+        "Gaarusu Burabou"
+      ]
+    },
+    {
+      "name": "Girls Bravo - Season 2",
+      "rarity": 88,
+      "aliases": [
+        "Girls Bravo (2005)",
+        "Girls Bravo: Second Season"
+      ]
+    },
+    {
+      "name": "Give Blessings to This Wonderful World! OAD",
+      "rarity": 88,
+      "aliases": [
+        "Kono Subarashii Sekai ni Shukufuku o! Kono Subarashii Choker ni Shukufuku o!",
+        "KonoSuba OAD",
+        "Konosuba: Choker Game",
+        "Konosuba: God`s Blessing on This Wonderful World! God`s Blessing on This Wonderful Choker!"
+      ]
+    },
+    {
+      "name": "GJ Club Special / Good Job-bu Special",
+      "rarity": 88,
+      "aliases": [
+        "GJ Club OVA"
+      ]
+    },
+    {
+      "name": "GJ-bu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "GJ8 Man",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gloomy the Naugthy Grizzly",
+      "rarity": 88,
+      "aliases": [
+        "Gloomy the Naughty Grizzly",
+        "Itazuraguma no Gloomy"
+      ]
+    },
+    {
+      "name": "Go-Go Tamagotchi!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gochuumon wa Usagi Desu ka??",
+      "rarity": 88,
+      "aliases": [
+        "Gochuumon wa Usagi Desu ka 2015"
+      ]
+    },
+    {
+      "name": "God family",
+      "rarity": 88,
+      "aliases": [
+        "Kamisama Kazoku"
+      ]
+    },
+    {
+      "name": "Gokicha!! Cockroach Girls",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Goku Sayonara Zetsubou Sensei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gokujo: Gokurakuin Joshikouryou Monogatari",
+      "rarity": 88,
+      "aliases": [
+        "Gokujyo: Gokurakuin Joshikouryou Monogatari"
+      ]
+    },
+    {
+      "name": "Gokujou Seitokai",
+      "rarity": 88,
+      "aliases": [
+        "Best Student Council",
+        "Gokujo Seitokai"
+      ]
+    },
+    {
+      "name": "Gokyoudai Monogatari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gold Kingdom and Water Kingdom",
+      "rarity": 88,
+      "aliases": [
+        "Kin no Kuni Mizu no Kuni"
+      ]
+    },
+    {
+      "name": "Golden Boy",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Golden Time",
+      "rarity": 88,
+      "aliases": [
+        "Goruden Taimu"
+      ]
+    },
+    {
+      "name": "Goldfish Warning!",
+      "rarity": 88,
+      "aliases": [
+        "Kingyo Chuuihou"
+      ]
+    },
+    {
+      "name": "Gon 2015",
+      "rarity": 88,
+      "aliases": [
+        "Gon TV 2015"
+      ]
+    },
+    {
+      "name": "Gonna be the Twin-Tail!!",
+      "rarity": 88,
+      "aliases": [
+        "Ore Twintails ni Narimasu",
+        "Ore, Twintail ni Narimasu."
+      ]
+    },
+    {
+      "name": "Good Luck Girl!",
+      "rarity": 88,
+      "aliases": [
+        "Binbougami ga"
+      ]
+    },
+    {
+      "name": "Good Luck! Ninomiya-kun",
+      "rarity": 88,
+      "aliases": [
+        "Good Luck! Nimomiya-kun",
+        "Goshuushou-sama Ninomiya-kun",
+        "Gosyusho Sama Ninomiya Kun"
+      ]
+    },
+    {
+      "name": "Gorillaman",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gosenzosama Banbanzai!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Grand Blues!",
+      "rarity": 88,
+      "aliases": [
+        "Guraburu"
+      ]
+    },
+    {
+      "name": "Grandpa Danger",
+      "rarity": 88,
+      "aliases": [
+        "Zettai Zetsumei Dangerous Jiisan"
+      ]
+    },
+    {
+      "name": "Gravitation",
+      "rarity": 88,
+      "aliases": [
+        "Gurabiteeshon"
+      ]
+    },
+    {
+      "name": "Gravitation TV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Green Green",
+      "rarity": 88,
+      "aliases": [
+        "Guriin Guriin"
+      ]
+    },
+    {
+      "name": "Ground Control to Psychoelectric Girl",
+      "rarity": 88,
+      "aliases": [
+        "Denpa Onna to Seishun Otoko",
+        "Electromagnetic Wave Woman and Adolescent Man"
+      ]
+    },
+    {
+      "name": "Ground Defense Force! Mao-chan",
+      "rarity": 88,
+      "aliases": [
+        "Mao-chan",
+        "Rikujou Bouei-tai Mao-chan"
+      ]
+    },
+    {
+      "name": "Grrl Power!",
+      "rarity": 88,
+      "aliases": [
+        "Makasete Iruka"
+      ]
+    },
+    {
+      "name": "GTO - Great Teacher Onizuka",
+      "rarity": 88,
+      "aliases": [
+        "GTO",
+        "Thầy giáo vĩ đại Onizuka"
+      ]
+    },
+    {
+      "name": "Gu Gu Ganmo",
+      "rarity": 88,
+      "aliases": [
+        "Gu Gu Ganmo TV"
+      ]
+    },
+    {
+      "name": "Guardian Hearts",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gugure! Kokkuri-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Guild of Depravity",
+      "rarity": 88,
+      "aliases": [
+        "Futoku no Girudo",
+        "Futoku no Guild",
+        "Immoral Guild"
+      ]
+    },
+    {
+      "name": "Gun Frontier",
+      "rarity": 88,
+      "aliases": [
+        "Frontera sin ley",
+        "Gan Furontia"
+      ]
+    },
+    {
+      "name": "Gunma-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gunma-chan 2",
+      "rarity": 88,
+      "aliases": [
+        "Gunma-chan Season 2"
+      ]
+    },
+    {
+      "name": "GuraP & Rodeo",
+      "rarity": 88,
+      "aliases": [
+        "GraP & RodeO",
+        "GraP and RodeO"
+      ]
+    },
+    {
+      "name": "Hacka Doll: The Animation",
+      "rarity": 88,
+      "aliases": [
+        "Hacker Doll The Animation",
+        "Hakka Dooru Ji Animeeshon"
+      ]
+    },
+    {
+      "name": "Haganai - I Don't Have Many Friends",
+      "rarity": 88,
+      "aliases": [
+        "Boku wa Tomodachi ga Sukunai",
+        "Boku wa Tomodachi ga Sukunai / Haganai",
+        "Haganai",
+        "I Don't Have Many Friends"
+      ]
+    },
+    {
+      "name": "Haganai Next / Boku wa Tomodachi ga Sukunai 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "Boku wa Tomodachi ga Sukunai 2",
+        "Boku wa Tomodachi ga Sukunai NEXT",
+        "Haganai Next"
+      ]
+    },
+    {
+      "name": "Haifuri",
+      "rarity": 88,
+      "aliases": [
+        "High School Fleet"
+      ]
+    },
+    {
+      "name": "Haitai Nanafa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haiyore! Nyaruko-san F",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haiyoru! Nyaru-ani",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haiyoru! Nyaruani - Remember My Mr. Lovecraft",
+      "rarity": 88,
+      "aliases": [
+        "Haiyoru Nyaruani - Remember My Lovecraft-sensei",
+        "Hayoru! Nyaruani - Rimenbaa Mai Rabu (Kurafuto-sensei)"
+      ]
+    },
+    {
+      "name": "Hajimete no Gal OAV",
+      "rarity": 88,
+      "aliases": [
+        "Hajimete no Gal (OVA)"
+      ]
+    },
+    {
+      "name": "Hakata Mentai Pirikarako chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hakone",
+      "rarity": 88,
+      "aliases": [
+        "Hakone-chan",
+        "Onsen Yosei Hakone-chan",
+        "Onsen Yousei Hakone-chan"
+      ]
+    },
+    {
+      "name": "Hakuouki ~Fairy-tail Book~",
+      "rarity": 88,
+      "aliases": [
+        "Hakuouki Otogisoushi"
+      ]
+    },
+    {
+      "name": "Hamelin no Violin Hiki: The Movie",
+      "rarity": 88,
+      "aliases": [
+        "Il violinista di Hamelin",
+        "Il violinista di Hamelin Film"
+      ]
+    },
+    {
+      "name": "Hamtaro",
+      "rarity": 88,
+      "aliases": [
+        "Tottoko Hamutarou"
+      ]
+    },
+    {
+      "name": "Hanabichan ~The girl who popped out of the game world~",
+      "rarity": 88,
+      "aliases": [
+        "Hanabi-chan Is Often Late",
+        "Hanabi-chan wa Okure-gachi"
+      ]
+    },
+    {
+      "name": "Hanada Shounen-shi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hanamaru Kindergarten",
+      "rarity": 88,
+      "aliases": [
+        "Hanamaru Youchien"
+      ]
+    },
+    {
+      "name": "Hanamonogatari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hanamonogatari: Suruga Devil",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hanappe Bazooka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hanasaku Iroha Home Sweet Home",
+      "rarity": 88,
+      "aliases": [
+        "Hanasaku Iroha Movie 2013",
+        "Hanasaku Iroha the Movie: Home Sweet Home"
+      ]
+    },
+    {
+      "name": "Hanaukyou Maid Tai",
+      "rarity": 88,
+      "aliases": [
+        "Hanaukyo Maid Team",
+        "Hanaukyou Meido Tai",
+        "Monsieur est servi !"
+      ]
+    },
+    {
+      "name": "Hanaukyou Maid Tai: La Verite",
+      "rarity": 88,
+      "aliases": [
+        "Hanaukyo Maid Tai: La Verite",
+        "Hanaukyo Maid Team: La Verite",
+        "Monsieur est servi ! - La vérité"
+      ]
+    },
+    {
+      "name": "Hand Maid May",
+      "rarity": 88,
+      "aliases": [
+        "Hando Meido Mei"
+      ]
+    },
+    {
+      "name": "Handa-kun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Handyman Saitou in Another World",
+      "rarity": 88,
+      "aliases": [
+        "Benriya Saito-san Isekai ni Iku",
+        "Benriya Saitou-san, Isekai ni Iku"
+      ]
+    },
+    {
+      "name": "Happiness Charge PreCure! Ningyou no Kuni no Ballerina",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Happiness Charge Precure! Ningyou no Kuni no Ballerina"
+      ]
+    },
+    {
+      "name": "Happy Come Come",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Happy Cooking Graffiti",
+      "rarity": 88,
+      "aliases": [
+        "Gourmet Girl Graffiti",
+        "Koufuku Graffiti"
+      ]
+    },
+    {
+      "name": "Happy Lesson",
+      "rarity": 88,
+      "aliases": [
+        "Happii Ressun"
+      ]
+    },
+    {
+      "name": "Happy Moomin Family",
+      "rarity": 88,
+      "aliases": [
+        "I Mumindalen",
+        "Les Moomins",
+        "Los Moomin",
+        "Moomin",
+        "Moomin (1990)",
+        "Muminki",
+        "Mumins",
+        "Mumitroldene",
+        "Mummitrollet",
+        "Mumínci",
+        "Muumilaakson tarinoita",
+        "Muumioru lood",
+        "Múmínálfarnir",
+        "Tanoshii Muumin Ikka",
+        "Troliai Mumiai"
+      ]
+    },
+    {
+      "name": "Happy Seven - The TV Manga",
+      "rarity": 88,
+      "aliases": [
+        "Happy 7 ~The TV Manga~",
+        "Happy Seven"
+      ]
+    },
+    {
+      "name": "Harbour Light Story - From Fashion Lala",
+      "rarity": 88,
+      "aliases": [
+        "Fashion Lala: The Story of the Harbour Light",
+        "Harbour Light Monogatari - Fashion Lala yori",
+        "Harbour Light Story",
+        "Harbour Light Story: Fashion Lala yori"
+      ]
+    },
+    {
+      "name": "Hare + Guu Deluxe",
+      "rarity": 88,
+      "aliases": [
+        "Jungle wa Itsumo Hare Nochi Guu Deluxe"
+      ]
+    },
+    {
+      "name": "Hare + Guu Final",
+      "rarity": 88,
+      "aliases": [
+        "Jungle wa Itsumo Hare Nochi Guu Final"
+      ]
+    },
+    {
+      "name": "Hare+Guu",
+      "rarity": 88,
+      "aliases": [
+        "Hare and Guu",
+        "Janguru wa Itsumo Hare nochi Guu",
+        "Jungle wa Itsumo Hare",
+        "Jungle wa Itsumo Hare Nochi Guu"
+      ]
+    },
+    {
+      "name": "Haruka Nogizaka's Secret",
+      "rarity": 88,
+      "aliases": [
+        "Nogizaka Haruka no Himitsu",
+        "Sekret Haruki Nogizaki"
+      ]
+    },
+    {
+      "name": "Haruta & Chika",
+      "rarity": 88,
+      "aliases": [
+        "HaruChika",
+        "Haruchika: Haruta & Chika",
+        "Haruchika: Haruta to Chika wa Seishun Suru"
+      ]
+    },
+    {
+      "name": "Hatanosuke and the Haunted House",
+      "rarity": 88,
+      "aliases": [
+        "Hinomaru Hatanosuke Bakemono",
+        "Hinomaru Hatanosuke: Bakemono Yashiki no Maki"
+      ]
+    },
+    {
+      "name": "Hataraki Man",
+      "rarity": 88,
+      "aliases": [
+        "Tokyo Style"
+      ]
+    },
+    {
+      "name": "Hatena Illusion",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hatsukoi Monster OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haunted Junction",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hayate no Gotoku! (2014)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hayate the Combat Butler",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hayate the Combat Butler 2nd Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hayate the Combat Butler OAV",
+      "rarity": 88,
+      "aliases": [
+        "Hayate no Gotoku!! OVA"
+      ]
+    },
+    {
+      "name": "Hayate the Combat Butler! Cuties",
+      "rarity": 88,
+      "aliases": [
+        "Hayate no Gotoku Cuties"
+      ]
+    },
+    {
+      "name": "Hayate the Combat Butler! Heaven is a Place on Earth",
+      "rarity": 88,
+      "aliases": [
+        "Hayate no Gotoku Heaven is a Place on Earth"
+      ]
+    },
+    {
+      "name": "Hayate the combat Butler: Can't Take my Eyes off You",
+      "rarity": 88,
+      "aliases": [
+        "Hayate no Gotoku 2012",
+        "Hayate no Gotoku: Can't Take my Eyes off You"
+      ]
+    },
+    {
+      "name": "He is my Master",
+      "rarity": 88,
+      "aliases": [
+        "Kore ga Watashi no Goshujin-sama"
+      ]
+    },
+    {
+      "name": "Heart Cocktail",
+      "rarity": 88,
+      "aliases": [
+        "Tabako Ippon no Story: Heart Cocktail"
+      ]
+    },
+    {
+      "name": "Heart-Thumping Tonight",
+      "rarity": 88,
+      "aliases": [
+        "Ransie la Strega",
+        "Tokimeki Tonight",
+        "Tokimeki Tunaito"
+      ]
+    },
+    {
+      "name": "Heaven's Design Team",
+      "rarity": 88,
+      "aliases": [
+        "Tenchi Souzou Design Bu",
+        "Tenchi Souzou Dezain-bu"
+      ]
+    },
+    {
+      "name": "Heaven's Lost Property - Angeloid",
+      "rarity": 88,
+      "aliases": [
+        "Heaven's Lost Property",
+        "Sora no Otoshimono",
+        "Sora no Otoshimono ( SNO )"
+      ]
+    },
+    {
+      "name": "Heaven's Lost Property: Forte  - Angeloid",
+      "rarity": 88,
+      "aliases": [
+        "Heaven's Lost Property: Forte",
+        "Sora no Otoshimono Forte",
+        "Sora no Otoshimono forute"
+      ]
+    },
+    {
+      "name": "Heisei Policemen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hell People!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hell Teacher Nube",
+      "rarity": 88,
+      "aliases": [
+        "Jigoku Sensei Nube"
+      ]
+    },
+    {
+      "name": "Hell Teacher Nube (1996)",
+      "rarity": 88,
+      "aliases": [
+        "Jigoku Sensei Nube (1996)"
+      ]
+    },
+    {
+      "name": "Hell Teacher Nube OAV",
+      "rarity": 88,
+      "aliases": [
+        "Jigoku Sensei Nube OAV",
+        "Jigoku Sensei Nube OAV (1998)"
+      ]
+    },
+    {
+      "name": "Hell Teacher Nube: Summer Holiday of Fear! Legend of the Sea of Suspicion, Jigoku Sensei Nube MOVIE (1997 Summer)",
+      "rarity": 88,
+      "aliases": [
+        "Jigoku Sensei Nube Kyoufu no Natsuyasumi Ayashi no Umi no Densetsu"
+      ]
+    },
+    {
+      "name": "Hello! Spank",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hello! Spank (movie)",
+      "rarity": 88,
+      "aliases": [
+        "Le pene d'amore di Spank",
+        "Ohayou Spank movie"
+      ]
+    },
+    {
+      "name": "Hello, This is Terumi",
+      "rarity": 88,
+      "aliases": [
+        "Moshi moshi, Terumi Desu."
+      ]
+    },
+    {
+      "name": "Hen Semi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hensuki: are You Willing to Fall in Love With a Pervert, as Long as She's a Cutie?",
+      "rarity": 88,
+      "aliases": [
+        "Kawaikereba Hentai demo Suki ni Natte Kuremasu ka"
+      ]
+    },
+    {
+      "name": "Hentatsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hentatsu (2020)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Here Comes the Black Witch!",
+      "rarity": 88,
+      "aliases": [
+        "Kuro Majo-san ga Tooru!!",
+        "Kuromajo-san ga Touru"
+      ]
+    },
+    {
+      "name": "Here is Greenwood",
+      "rarity": 88,
+      "aliases": [
+        "Koko wa Green Wood"
+      ]
+    },
+    {
+      "name": "Hermit Village",
+      "rarity": 88,
+      "aliases": [
+        "Sennin Buraku"
+      ]
+    },
+    {
+      "name": "Hero Company",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hetalia: Axis Powers: Paint it, White!",
+      "rarity": 88,
+      "aliases": [
+        "Ginmaku Hetalia Axis Powers",
+        "Ginmaku Hetalia: Axis Powers - Paint It, White (Shiroku Nure!)",
+        "Ginmaku Hetalia: Axis Powers - Paint it, White"
+      ]
+    },
+    {
+      "name": "Hetalia: The Beautiful World",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hetalia: The World Twinkle",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hetalia: World Series",
+      "rarity": 88,
+      "aliases": [
+        "Hetaria: Warudo Shirizu"
+      ]
+    },
+    {
+      "name": "Hey! Class President",
+      "rarity": 88,
+      "aliases": [
+        "Seito Kaichou ni Chuukoku"
+      ]
+    },
+    {
+      "name": "Hi-sCoool! SeHa Girls",
+      "rarity": 88,
+      "aliases": [
+        "Hai Sukuuru SeHa Garu",
+        "Hi Scoool Seha Girl",
+        "Hi-sCool! Seha Girls"
+      ]
+    },
+    {
+      "name": "Hidamari Sketch",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Hidamari Sketch x 365",
+      "rarity": 88,
+      "aliases": [
+        "Hidamari Sketch ×365",
+        "히다마리 스케치 X 365"
+      ]
+    },
+    {
+      "name": "Hidamari Sketch x Honeycomb",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hidamari Sketch X hoshimittsu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hidamari Sketch x SP",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hidamari Sketch x☆☆☆",
+      "rarity": 88,
+      "aliases": [
+        "Hidamari Sukecchi x Hoshi Mittsu / Hoshimittsu"
+      ]
+    },
+    {
+      "name": "Hidamari Sketch: Sae Hiro Sotsugyou Hen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "HigeHiro: After Being Rejected, I Shaved and Took in a High School Runaway",
+      "rarity": 88,
+      "aliases": [
+        "Hige o Soru Soshite Joshikousei o Hirou",
+        "Hige wo Soru. Soshite Joshikousei wo Hirou.",
+        "Higehiro",
+        "Higehiro: Kucukur Janggut, Siswi SMA Kupungut"
+      ]
+    },
+    {
+      "name": "Higepiyo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "High School DxD",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "High School DxD BorN",
+      "rarity": 88,
+      "aliases": [
+        "Hai Sukuuru Dii Dii Boon"
+      ]
+    },
+    {
+      "name": "High School DxD BorN Special",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "High School DxD Hero",
+      "rarity": 88,
+      "aliases": [
+        "High School DxD 4"
+      ]
+    },
+    {
+      "name": "High School DxD NEW",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "High School DxD OVA",
+      "rarity": 88,
+      "aliases": [
+        "High School DxD OAD"
+      ]
+    },
+    {
+      "name": "High School! Kimengumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "High Score Girl",
+      "rarity": 88,
+      "aliases": [
+        "A gamer lány",
+        "Cô nàng bất bại",
+        "Hai Sukoa Gaaru",
+        "Hi Score Girl"
+      ]
+    },
+    {
+      "name": "High Score Girl II",
+      "rarity": 88,
+      "aliases": [
+        "Hai Sukoa Gaaru Tsuu",
+        "Hi Score Girl (2019)",
+        "Hi Score Girl II"
+      ]
+    },
+    {
+      "name": "HIGHSCORE",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Higurashi no Naku Koro ni Kira",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Himawari!",
+      "rarity": 88,
+      "aliases": [
+        "Himawari! à l`école des ninjas"
+      ]
+    },
+    {
+      "name": "Hime chen! Otogi chikku idol Lilpri",
+      "rarity": 88,
+      "aliases": [
+        "Hime Chen! Otogi Chikku Aidoru Rirupuri",
+        "Hime chen",
+        "Himechan! Otogitic Idol Lil`Pri",
+        "Piccole Principesse Lil'Pri",
+        "Spellbound! Magical Princess Lil`Pri"
+      ]
+    },
+    {
+      "name": "Hime-chan's Ribbon",
+      "rarity": 88,
+      "aliases": [
+        "Hime chan no Ribbon",
+        "Hime-chan no Ribon",
+        "Sihirli Kurdele",
+        "Un Fiocco per Sognare, un Fiocco per Cambiare"
+      ]
+    },
+    {
+      "name": "Hime-sama Goyoujin",
+      "rarity": 88,
+      "aliases": [
+        "Princess Be Careful"
+      ]
+    },
+    {
+      "name": "Himegal Paradise",
+      "rarity": 88,
+      "aliases": [
+        "Hime Gal Paradise: Love and Beauty"
+      ]
+    },
+    {
+      "name": "Himegoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Himitsu Kessha Taka no Tsume Countdown",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Himitsukessha Taka no Tsume GT",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Himote House",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "HIMOTE HOUSE: A share house of super psychic girls",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Himouto! Umaru-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Himouto! Umaru-chan OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Himouto! Umaru-chan R",
+      "rarity": 88,
+      "aliases": [
+        "Himouto Umaru-chan 2017"
+      ]
+    },
+    {
+      "name": "Hinako Note",
+      "rarity": 88,
+      "aliases": [
+        "Hinako Noto"
+      ]
+    },
+    {
+      "name": "Hirano and Kagiura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "His and Her Circumstances",
+      "rarity": 88,
+      "aliases": [
+        "Entre elle et lui",
+        "Jego i Jej Okoliczności",
+        "Kare Kano",
+        "Kare Kano - Mein Geheimnis Dein Geheimnis",
+        "Kareshi Kanojo no Jijou",
+        "Kareshi Kanojo no Jijou / Kare Kano",
+        "Le situazioni di Lui & Lei",
+        "Le situazioni di lui e di lei"
+      ]
+    },
+    {
+      "name": "Hitohira",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hitoribocchi no Marumaruseikatsu",
+      "rarity": 88,
+      "aliases": [
+        "Hitori Bocchi's ○○ Life"
+      ]
+    },
+    {
+      "name": "Hiyokoi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Holo Graffiti",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Holo no Graffiti",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Home Alone Mice",
+      "rarity": 88,
+      "aliases": [
+        "Nezumi no Rusuban"
+      ]
+    },
+    {
+      "name": "Honey & Clover",
+      "rarity": 88,
+      "aliases": [
+        "Hachimitsu to Clover",
+        "Hachimitsu to Kuroubaa / HachiKuro",
+        "Honey and Clover",
+        "Med a Čtyřlístek",
+        "Méz és lóhere"
+      ]
+    },
+    {
+      "name": "Honey & Clover II",
+      "rarity": 88,
+      "aliases": [
+        "Hachimitsu to Clover II",
+        "Honey & Clover 2",
+        "Honey and Clover 2",
+        "Honey and Clover II",
+        "Méz és lóhere (2)"
+      ]
+    },
+    {
+      "name": "Honey x Honey Drops",
+      "rarity": 88,
+      "aliases": [
+        "Mitsu x Mitsu Drops"
+      ]
+    },
+    {
+      "name": "Hoozuki no Reitetsu 2nd Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hoozuki no Reitetsu OAD",
+      "rarity": 88,
+      "aliases": [
+        "Hōzuki no Reitetsu OAD"
+      ]
+    },
+    {
+      "name": "Hoozuki's Coolheadedness 2",
+      "rarity": 88,
+      "aliases": [
+        "Hoozuki no Reitetsu 2",
+        "Hozuki no Reitetsu 2"
+      ]
+    },
+    {
+      "name": "Horimiya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hoshi in the Girls' Garden",
+      "rarity": 88,
+      "aliases": [
+        "Onna no Sono no Hoshi"
+      ]
+    },
+    {
+      "name": "Hourglass of Summer Colours",
+      "rarity": 88,
+      "aliases": [
+        "Natsu-iro no Sunadokei"
+      ]
+    },
+    {
+      "name": "How clumsy you are, Miss Ueno",
+      "rarity": 88,
+      "aliases": [
+        "Ueno san wa Bukiyou"
+      ]
+    },
+    {
+      "name": "How Heavy Are the Dumbbells You Lift?",
+      "rarity": 88,
+      "aliases": [
+        "Danberu Nan Kiro Moteru?",
+        "Dumbbell Nan Kilo Moteru?",
+        "How Much Heavy Dumbbells Can You Lift"
+      ]
+    },
+    {
+      "name": "How Not to Summon a Demon Lord",
+      "rarity": 88,
+      "aliases": [
+        "Isekai Maou Anime"
+      ]
+    },
+    {
+      "name": "How to Keep a Mummy",
+      "rarity": 88,
+      "aliases": [
+        "Miira no Kaikata"
+      ]
+    },
+    {
+      "name": "How to Raise a Boring Girlfriend Fine",
+      "rarity": 88,
+      "aliases": [
+        "Saekano movie",
+        "Saenai Heroine no Sodatekata Fine"
+      ]
+    },
+    {
+      "name": "Hozuki no Reitetsu 2nd Season: Part II",
+      "rarity": 88,
+      "aliases": [
+        "Hoozuki no Reitetsu (2018)",
+        "Hoozuki no Reitetsu 2nd Season: Sono Ni",
+        "Hozuki`s Coolheadedness 2 (2018)"
+      ]
+    },
+    {
+      "name": "Hulaing Babies",
+      "rarity": 88,
+      "aliases": [
+        "Flying Babies"
+      ]
+    },
+    {
+      "name": "Hulaing Babies☆Petit",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Humanity Has Declined Specials",
+      "rarity": 88,
+      "aliases": [
+        "Jinrui wa Suitai Shimashita Specials"
+      ]
+    },
+    {
+      "name": "Humanoid Monster Bem",
+      "rarity": 88,
+      "aliases": [
+        "Oretacha Youkai Ningen"
+      ]
+    },
+    {
+      "name": "Hyakko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hyakko Extra",
+      "rarity": 88,
+      "aliases": [
+        "Hyakko OAV"
+      ]
+    },
+    {
+      "name": "Hyakushou Kizoku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hybrid Deka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hyper Police",
+      "rarity": 88,
+      "aliases": [
+        "Haipaa Porisu"
+      ]
+    },
+    {
+      "name": "Hyper-Doll: Mew & Mica The Easy Fighters",
+      "rarity": 88,
+      "aliases": [
+        "Hyper Doll",
+        "Hyper Dolls: Mew and Mica the Easy Fighters",
+        "Rakusho! Hyperdoll",
+        "Rakushou! Hyper Doll",
+        "Superbohaterki"
+      ]
+    },
+    {
+      "name": "Hypo and Thomas",
+      "rarity": 88,
+      "aliases": [
+        "Hippo e Thomas",
+        "Hyppo and Thomas",
+        "Ippotommaso",
+        "Kabatotto",
+        "Tic Tac Toons"
+      ]
+    },
+    {
+      "name": "I am a cat",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "I Can't Understand What My Husband is Saying",
+      "rarity": 88,
+      "aliases": [
+        "Danna ga Nani o Itte Iruka Wakaranai Ken",
+        "Ik Begrijp Maar Niet Waar Mijn Man Het Over Heeft",
+        "No puedo entender lo que dice mi esposo"
+      ]
+    },
+    {
+      "name": "I Can't Understand What My Husband is Saying: 2nd Thread",
+      "rarity": 88,
+      "aliases": [
+        "Danna ga Nani o Itte Iruka Wakaranai Ken 2 Sureme",
+        "Ik Begrijp Maar Niet Waar Mijn Man Het Over Heeft 2de Deel",
+        "No puedo entender lo que dice mi esposo (Temporada 2)"
+      ]
+    },
+    {
+      "name": "I Couldn’t Become a Hero, So I Reluctantly Decided to Get a Job",
+      "rarity": 88,
+      "aliases": [
+        "Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku o Ketsui Shimashita / Yu-Sibu"
+      ]
+    },
+    {
+      "name": "I Couldn’t Become a Hero, So I Reluctantly Decided to Get a Job. OVA",
+      "rarity": 88,
+      "aliases": [
+        "Yu-Sibu OVA"
+      ]
+    },
+    {
+      "name": "I Don't Have Many Friends: Add-on Disc",
+      "rarity": 88,
+      "aliases": [
+        "Boku wa Tomodachi ga Sukunai Add on Disc",
+        "Boku wa Tomodachi ga Sukunai: Relay Shousetsu wa Ketsumatsu ga Hanpanai",
+        "Haganai: A Round-Robin Story`s Ending is Way Extreme",
+        "Haganai: Die Rundlauf-Geschichte"
+      ]
+    },
+    {
+      "name": "I Don't Like You at All, Big Brother!!",
+      "rarity": 88,
+      "aliases": [
+        "Because I Don`t Like My Big Brother at All!",
+        "Onii-chan no Koto Nanka Zenzen Suki Janain Dakara ne"
+      ]
+    },
+    {
+      "name": "I Give My All",
+      "rarity": 88,
+      "aliases": [
+        "Minna Agechau"
+      ]
+    },
+    {
+      "name": "I My Me",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "I My Me! Strawberry Eggs",
+      "rarity": 88,
+      "aliases": [
+        "Ai Mai Mi! Sutoroberii Eggu",
+        "I My Me Strawberry Egg"
+      ]
+    },
+    {
+      "name": "I'll Make a Habit of It",
+      "rarity": 88,
+      "aliases": [
+        "Chou Kuse ni Narisou"
+      ]
+    },
+    {
+      "name": "I'm From Japan",
+      "rarity": 88,
+      "aliases": [
+        "Jimoto ga Japan"
+      ]
+    },
+    {
+      "name": "I'm Giving the Disgraced Noble Lady I Rescued a Crash Course in Naughtiness",
+      "rarity": 88,
+      "aliases": [
+        "Konyaku Haki Sareta Reijou o Hirotta Ore ga, Ikenai Koto o Oshiekomu: Oishii Mono o Tabesasete Oshare o Sasete, Sekai Ichi Shiawase na Shoujo ni Purodyuusu!"
+      ]
+    },
+    {
+      "name": "I'm Gonna Be an Angel!",
+      "rarity": 88,
+      "aliases": [
+        "Tenshi ni Narumon!"
+      ]
+    },
+    {
+      "name": "I'm Kodama Kawashiri",
+      "rarity": 88,
+      "aliases": [
+        "Atasha Kawajiri Kodama Da Yo",
+        "Atasha Kawashiri Kodama Da yo: Dangerous Lifehacker no Tadareta Seikatsu",
+        "Atasha Kawashiri Kodama Da yo: Denjarasu Raifuhakkaa no Tadareta Seikatsu",
+        "I'm Kodama Kawashiri: The Dissolute Life of a Dangerous Lifehacker"
+      ]
+    },
+    {
+      "name": "I'm Not an Angel!",
+      "rarity": 88,
+      "aliases": [
+        "Tenshi Nanka ja Nai",
+        "Tenshi Nanka ja Nai - Non sono un angelo"
+      ]
+    },
+    {
+      "name": "I'm the Villainess, So I'm Taming the Final Boss",
+      "rarity": 88,
+      "aliases": [
+        "Akuyaku Reijo nano de Last Boss wo Kattemimashita",
+        "Akuyaku Reijou Nanode Last Boss o Katte Mimashita",
+        "Akuyaku Reijou nanode Last Boss wo Kattemimashita",
+        "Si je suis la Vilaine, autant mater le boss final"
+      ]
+    },
+    {
+      "name": "I've Been Killing Slimes for 300 Years and Maxed Out My Level",
+      "rarity": 88,
+      "aliases": [
+        "Ich habe 300 Jahre lang Schleim getötet und aus Versehen das höchste Level erreicht",
+        "La Sorcière invincible tueuse de Slime depuis 300 ans",
+        "Slime Taoshite 300 nen Shiranai Uchi ni Level Max ni Nattemashita",
+        "Suraimu Taoshite Sanbyaku-nen, Shiranai Uchi ni Reberu Makkusu ni Nattemashita",
+        "Tanpa Sadar Levelku Mentok Setelah Membasmi Slime Selama 300 Tahun",
+        "Я 300 лет убивала слизь и прокачалась на максимум",
+        "ล่าสไลม์มา 300 ปีรู้ตัวอีกทีก็เลเวล MAX ซะแล้ว"
+      ]
+    },
+    {
+      "name": "I-Chu: Halfway Through the Idol",
+      "rarity": 88,
+      "aliases": [
+        "Ai Chuu HALFWAY THROUGH THE IDOL",
+        "I Chu"
+      ]
+    },
+    {
+      "name": "Ichi tasu Ni wa Paradise",
+      "rarity": 88,
+      "aliases": [
+        "1+2=Paradise"
+      ]
+    },
+    {
+      "name": "Ichigo 100% OAV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ichigo 100% TV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ichigo Ichie: Kimi no Kotoba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ichigo Mashimaro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ichigo Mashimaro OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "IDOLiSH7",
+      "rarity": 88,
+      "aliases": [
+        "Idolish Seven"
+      ]
+    },
+    {
+      "name": "IDOLiSH7 Second BEAT!",
+      "rarity": 88,
+      "aliases": [
+        "Aidorisshu Sebun: Second BEAT!",
+        "Idolish Seven Second Beat"
+      ]
+    },
+    {
+      "name": "IDOLiSH7 Third BEAT!",
+      "rarity": 88,
+      "aliases": [
+        "Idolish Seven Third Beat"
+      ]
+    },
+    {
+      "name": "IDOLiSH7 Vibrato",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "If Her Flag Breaks",
+      "rarity": 88,
+      "aliases": [
+        "Kanojo ga Flag o Oraretara (Gaworare)"
+      ]
+    },
+    {
+      "name": "If I See You in my Dreams",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "If My Favorite Pop Idol Made It to the Budokan, I Would Die",
+      "rarity": 88,
+      "aliases": [
+        "Je la vois déjà en haut de l`affiche",
+        "Oshi ga Budoukan Itte Kuretara Shinu",
+        "Se la mia idol preferita arrivasse al Budokan, morirei  (Oshibudo)"
+      ]
+    },
+    {
+      "name": "iii icecrin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Iii icecrin 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ikemen Sengoku",
+      "rarity": 88,
+      "aliases": [
+        "Ikemen Sengoku: Bromances Across Time",
+        "Ikemen Sengoku: Toki o Kakeru ga Koi wa Hajimaranai"
+      ]
+    },
+    {
+      "name": "Ikki Tousen",
+      "rarity": 88,
+      "aliases": [
+        "Anjos Guerreiros",
+        "Battle Vixens",
+        "Ikkitousen / Ikki Tousen",
+        "Ikkitōsen"
+      ]
+    },
+    {
+      "name": "Ikkyu-san",
+      "rarity": 88,
+      "aliases": [
+        "Ikkyuu-san",
+        "Il piccolo bonzo"
+      ]
+    },
+    {
+      "name": "Il mitico detective Loki",
+      "rarity": 88,
+      "aliases": [
+        "El misterioso Loki",
+        "Loki, el detectiu misteriós",
+        "Matantei Loki - Ragnarok",
+        "Mythical Detective Loki Ragnarok",
+        "Mythical Sleuth Loki",
+        "The Mythical Detective Loki Ragnarok"
+      ]
+    },
+    {
+      "name": "Imabari Barysan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "In Another World With My Smartphone",
+      "rarity": 88,
+      "aliases": [
+        "Isekai wa Smartphone to Tomo ni."
+      ]
+    },
+    {
+      "name": "In Another World with my Smartphone. 2",
+      "rarity": 88,
+      "aliases": [
+        "Isekai wa Smartphone to Tomo ni. 2"
+      ]
+    },
+    {
+      "name": "In the Heart of Kunoichi Tsubaki",
+      "rarity": 88,
+      "aliases": [
+        "Kunoichi Tsubaki no Mune no Uchi"
+      ]
+    },
+    {
+      "name": "In the Land of Leadale",
+      "rarity": 88,
+      "aliases": [
+        "Leadale no Daichi Nite",
+        "Riadeiru no Daichi nite"
+      ]
+    },
+    {
+      "name": "In the Other World, Ghost Groups Are Everything!",
+      "rarity": 88,
+      "aliases": [
+        "Anoyo no Subete wa Obakegumi"
+      ]
+    },
+    {
+      "name": "In/Spectre",
+      "rarity": 88,
+      "aliases": [
+        "Kyokou Suiri"
+      ]
+    },
+    {
+      "name": "In/Spectre Season 2",
+      "rarity": 88,
+      "aliases": [
+        "Kyokou Suiri Season 2"
+      ]
+    },
+    {
+      "name": "Inari, Konkon, Koi Iroha.",
+      "rarity": 88,
+      "aliases": [
+        "Inari Kon Kon"
+      ]
+    },
+    {
+      "name": "Inari, Konkon, Koi Iroha. OAV",
+      "rarity": 88,
+      "aliases": [
+        "Inari Kon Kon: Cicada Chorus",
+        "Inari Konkon Koi Iroha. OAD",
+        "Inari, Konkon, Koi Iroha. Inari, Konkon, Semi Shigure.",
+        "Inari, Konkon, Koi Iroha. OVA"
+      ]
+    },
+    {
+      "name": "Incredible Zorori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Insomniacs After School",
+      "rarity": 88,
+      "aliases": [
+        "Bezsenność po szkole",
+        "Kimi wa Houkago Insomnia",
+        "Kimi wa Houkago Insomunia"
+      ]
+    },
+    {
+      "name": "Insufficient Direction",
+      "rarity": 88,
+      "aliases": [
+        "Kantoku Fuyuki Todoki"
+      ]
+    },
+    {
+      "name": "Interceptor-Doll HoiHoi-san: Legacy",
+      "rarity": 88,
+      "aliases": [
+        "Ichigeki Sacchuu Hoihoi-san - Legacy"
+      ]
+    },
+    {
+      "name": "Interspecies Reviewers",
+      "rarity": 88,
+      "aliases": [
+        "Críticos de Interespecies",
+        "Ishuzoku Reviewers"
+      ]
+    },
+    {
+      "name": "Interviews with Monster Girls",
+      "rarity": 88,
+      "aliases": [
+        "Demi chan wa Kataritai",
+        "Entrevistas com Garotas Monstro",
+        "Freaky Girls",
+        "Interviews mit Monster-Mädchen",
+        "Rozhovory s půlslečnami"
+      ]
+    },
+    {
+      "name": "Inu x Boku Secret Service",
+      "rarity": 88,
+      "aliases": [
+        "Youko / Inu x Boku SS"
+      ]
+    },
+    {
+      "name": "Inugami-san and Nekoyama-san",
+      "rarity": 88,
+      "aliases": [
+        "Inugami-san to Nekoyama-san"
+      ]
+    },
+    {
+      "name": "Inui-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Inukami The Movie",
+      "rarity": 88,
+      "aliases": [
+        "Inukami! The Movie: Tokumei Reiteki Sousakan Karina Shirou!"
+      ]
+    },
+    {
+      "name": "Inukami!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Invaders of the Rokujyoma!?",
+      "rarity": 88,
+      "aliases": [
+        "Invaders of the Rokujyouma!?",
+        "Rokujouma no Shinryakusha"
+      ]
+    },
+    {
+      "name": "Invasion!? Squid Girl",
+      "rarity": 88,
+      "aliases": [
+        "Ika Musume 2",
+        "Návrat Sépijky!",
+        "Squid Girl 2"
+      ]
+    },
+    {
+      "name": "Irresponsible Captain Tylor",
+      "rarity": 88,
+      "aliases": [
+        "L'irresponsabile capitano Tylor",
+        "Musekinin Kanchou Tairaa",
+        "Musekinin Kanchou Tylor",
+        "The Irresponsible Captain Tylor",
+        "Tylor - The irresponsible captain",
+        "Tylor, El Capitán Irresponsable"
+      ]
+    },
+    {
+      "name": "Is It Wrong to Try to Go to a Hot Spring in Orario ~God of Baths Forever~",
+      "rarity": 88,
+      "aliases": [
+        "DanMachi 3 - OAV",
+        "Danmachi 3 OVA"
+      ]
+    },
+    {
+      "name": "Is It Wrong to Try to Pick Up Girls in a Dungeon? Familia Myth OVA",
+      "rarity": 88,
+      "aliases": [
+        "DanMachi OVA"
+      ]
+    },
+    {
+      "name": "Is the Order a Rabbit?",
+      "rarity": 42,
+      "aliases": []
+    },
+    {
+      "name": "Is the Order a Rabbit? BLOOM",
+      "rarity": 88,
+      "aliases": [
+        "Gochuumon wa Usagi Desuka 3"
+      ]
+    },
+    {
+      "name": "Is the order a rabbit?? Sing for You",
+      "rarity": 88,
+      "aliases": [
+        "Gochuumon wa Usagi Desuka OVA",
+        "Gochuumon wa Usagi Desuka?? Sing for You"
+      ]
+    },
+    {
+      "name": "Is This a Zombie? of the Dead / Hell Chapter",
+      "rarity": 88,
+      "aliases": [
+        "Kore wa Zombie Desu ka? Obu za Deddo / Jigokuhen"
+      ]
+    },
+    {
+      "name": "IS: Infinite Stratos Encore - Koi ni Kogareru Rokujuusou",
+      "rarity": 88,
+      "aliases": [
+        "IS Infinite Stratos Encore",
+        "IS: Infinite Stratos Encore - The Sextet Yearns to Be in Love"
+      ]
+    },
+    {
+      "name": "Isekai Izakaya: Japanese Food From Another World",
+      "rarity": 88,
+      "aliases": [
+        "Isekai Izakaya Nobu",
+        "Isekai Izakaya ~Koto Aitheria no Izakaya Nobu~"
+      ]
+    },
+    {
+      "name": "Isekai no Seikishi Monogatari",
+      "rarity": 88,
+      "aliases": [
+        "Tenchi Muyo! War On Geminar"
+      ]
+    },
+    {
+      "name": "Isekai Quartet 2",
+      "rarity": 88,
+      "aliases": [
+        "Isekai Karutetto 2"
+      ]
+    },
+    {
+      "name": "Isekai Quartet the Movie: Another World",
+      "rarity": 88,
+      "aliases": [
+        "Gekijouban Isekai Quartet: Another World"
+      ]
+    },
+    {
+      "name": "Ishida to Asakura",
+      "rarity": 88,
+      "aliases": [
+        "Ishida & Asakura",
+        "Ishida and Asakura",
+        "Ishida y Asakura"
+      ]
+    },
+    {
+      "name": "Isobe Isobee Monogatari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "It's a Rumic World Intro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "It's my Rabbit and It's Cue!!",
+      "rarity": 88,
+      "aliases": [
+        "Usagi-chan de Cue!!"
+      ]
+    },
+    {
+      "name": "Itazura na Kiss",
+      "rarity": 88,
+      "aliases": [
+        "ItaKiss",
+        "Itazura na Kissu"
+      ]
+    },
+    {
+      "name": "Its a Rumic World - Urusei Yatsura",
+      "rarity": 88,
+      "aliases": [
+        "Its a Rumic World - Lamù: The shougaibutsu suieitaikai",
+        "Its a Rumic World Lamu"
+      ]
+    },
+    {
+      "name": "Jakusansei Million Arthur",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jester the Adventurer",
+      "rarity": 88,
+      "aliases": [
+        "Gokudo",
+        "Gokudou-kun Man'yuuki",
+        "Jester: El Aventurero"
+      ]
+    },
+    {
+      "name": "Jewel BEM Hunter Lime",
+      "rarity": 88,
+      "aliases": [
+        "Houma Hunter Lime"
+      ]
+    },
+    {
+      "name": "Jewel Pet",
+      "rarity": 88,
+      "aliases": [
+        "Jewel Pet - Zvířátka z drahokamu",
+        "Jewel Pets",
+        "Juerupetto"
+      ]
+    },
+    {
+      "name": "Jewelpet Happiness",
+      "rarity": 88,
+      "aliases": [
+        "Jewel Pets Happiness",
+        "Juerupetto Happinesu"
+      ]
+    },
+    {
+      "name": "Jewelpet Sunshine",
+      "rarity": 88,
+      "aliases": [
+        "Jewel Pets Sunshine",
+        "Juerupetto Sanshain"
+      ]
+    },
+    {
+      "name": "Jewelpet Tinkle",
+      "rarity": 88,
+      "aliases": [
+        "Jewel Pets Twinkle",
+        "Jewelpet Twinkle",
+        "Juerupetto Tinkuru ☆"
+      ]
+    },
+    {
+      "name": "Jewelpet: Attack Travel!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jingai's Wife - Non-Human Creature Wife",
+      "rarity": 88,
+      "aliases": [
+        "Jingai san no Yome"
+      ]
+    },
+    {
+      "name": "Jinsei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "JK Meshi!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Joshi Kausei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Joshiraku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Joshiraku (2013)",
+      "rarity": 88,
+      "aliases": [
+        "Joshiraku OAD"
+      ]
+    },
+    {
+      "name": "Juni peperina inventatutto",
+      "rarity": 88,
+      "aliases": [
+        "Haai Step Jun",
+        "Haai Suteppo Jyuun",
+        "Juny peperina inventatutto",
+        "Step June",
+        "Vas-y Julie"
+      ]
+    },
+    {
+      "name": "Junjou Romantica",
+      "rarity": 88,
+      "aliases": [
+        "Junjou Romanchika"
+      ]
+    },
+    {
+      "name": "Junjou Romantica 2",
+      "rarity": 88,
+      "aliases": [
+        "Junjo Romantica 2",
+        "Junjou Romanchika 2"
+      ]
+    },
+    {
+      "name": "Junjou Romantica OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Junkers Come Here",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "K-On 2",
+      "rarity": 88,
+      "aliases": [
+        "K-ON II",
+        "K-On! Season 2"
+      ]
+    },
+    {
+      "name": "K-On!",
+      "rarity": 10,
+      "aliases": []
+    },
+    {
+      "name": "K-On! The Movie",
+      "rarity": 88,
+      "aliases": [
+        "Eiga K-On!",
+        "K-ON Movie",
+        "K-On! Film kinowy"
+      ]
+    },
+    {
+      "name": "Kabukibu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kacchikenee!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kagaku na Yatsura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kage Kara Mamoru!",
+      "rarity": 88,
+      "aliases": [
+        "Guardian Ninja Mamoru",
+        "Mamoru the Shadow"
+      ]
+    },
+    {
+      "name": "Kaginado",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaguya-sama: Love is War - The First Kiss Never Ends",
+      "rarity": 88,
+      "aliases": [
+        "Kaguya sama wa Kokurasetai First Kiss wa Owaranai"
+      ]
+    },
+    {
+      "name": "Kaguya-sama: Love is War 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaguya-sama: Love is War 3",
+      "rarity": 88,
+      "aliases": [
+        "Kaguya-sama wa Kokurasetai Ultra Romantic",
+        "Kaguya-sama: Love Is War - Ultra Romantic"
+      ]
+    },
+    {
+      "name": "Kaguya-Sama: Love is War OAV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaibutsu-kun",
+      "rarity": 88,
+      "aliases": [
+        "Carletto 1968",
+        "Carletto, il Principe dei Mostri (1968)"
+      ]
+    },
+    {
+      "name": "Kaibutsu-kun (1980)",
+      "rarity": 88,
+      "aliases": [
+        "Carletto il Principe dei Mostri"
+      ]
+    },
+    {
+      "name": "Kaibutsu-kun: Demon no Ken",
+      "rarity": 88,
+      "aliases": [
+        "Carletto Movie 2",
+        "Carletto, il Principe dei Mostri - La Spada del Demone"
+      ]
+    },
+    {
+      "name": "KAIJU GIRLS 2",
+      "rarity": 88,
+      "aliases": [
+        "Kaijuu Girls 2"
+      ]
+    },
+    {
+      "name": "Kaijuu Girls",
+      "rarity": 88,
+      "aliases": [
+        "KAIJU GIRLS",
+        "Kaiju Girls Ultra Kaiju Gijinka Keikaku"
+      ]
+    },
+    {
+      "name": "Kaijuu Girls: Ultra Kaijuu Gijinka Keikaku 2nd Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaijuu Step Wandabada",
+      "rarity": 88,
+      "aliases": [
+        "Kaiju Step Wandabada"
+      ]
+    },
+    {
+      "name": "Kaijuu Step Wandabada 2nd Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaiketsu Zorori",
+      "rarity": 88,
+      "aliases": [
+        "Le incredibili avventure di Zorori"
+      ]
+    },
+    {
+      "name": "Kaiketsu Zorori OAV",
+      "rarity": 88,
+      "aliases": [
+        "Kaiketsu Zorori OAV 1989"
+      ]
+    },
+    {
+      "name": "Kaiketsu Zorori: Lalala♪ Star Tanjō",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Kaiketsu Zorori: Lalala Star Tanjou",
+        "Kaiketsu Zorori Lalala Star Tanjou"
+      ]
+    },
+    {
+      "name": "Kaiketsu Zorori: Mahou Tsukai no Deshi",
+      "rarity": 88,
+      "aliases": [
+        "Kaiketsu Zorori: Mahou Tsukai no Deshi / Dai Kaizoku no Takara Sagashi"
+      ]
+    },
+    {
+      "name": "Kaitou Reinya",
+      "rarity": 88,
+      "aliases": [
+        "Phantom Thief Reinya"
+      ]
+    },
+    {
+      "name": "Kaitou tenshi Twin Angel",
+      "rarity": 88,
+      "aliases": [
+        "Kaito Tenshi Twin Angel",
+        "Kaitou Tenshi Tsuin Enjeru"
+      ]
+    },
+    {
+      "name": "Kakko-kawaii sengen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kakusen 2",
+      "rarity": 88,
+      "aliases": [
+        "Nyuru Nyuru!! Kakusen-kun 2-ki"
+      ]
+    },
+    {
+      "name": "Kakushigoto",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Kakushigoto: Himegoto wa Nan Desu ka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kamen no Maid Guy",
+      "rarity": 88,
+      "aliases": [
+        "Kamen no Maid Gai"
+      ]
+    },
+    {
+      "name": "Kami-sama Kiss / Kamisama Kiss",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kamichu!",
+      "rarity": 88,
+      "aliases": [
+        "Kamichu - Az iskolás istennő",
+        "Kamichu - Zeiţa şcolăriţă"
+      ]
+    },
+    {
+      "name": "Kamisama Kiss",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kamisama Kiss 2",
+      "rarity": 88,
+      "aliases": [
+        "Kamisama Hajimemashita 2"
+      ]
+    },
+    {
+      "name": "Kamisama Kiss OVA",
+      "rarity": 88,
+      "aliases": [
+        "Kamisama Hajimemashita OVA"
+      ]
+    },
+    {
+      "name": "Kamisama Minarai: Himitsu no Cocotama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kampfer - Fur die liebe",
+      "rarity": 88,
+      "aliases": [
+        "Kampfer OAV"
+      ]
+    },
+    {
+      "name": "Kanamemo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kannagi: Crazy Shrine Maidens",
+      "rarity": 88,
+      "aliases": [
+        "Kannagi"
+      ]
+    },
+    {
+      "name": "Kanojo ga Flag o Oraretara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanojo ga Flag o Oraretara OAD",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanokon",
+      "rarity": 88,
+      "aliases": [
+        "Kanokon: The Girl Who Cried Fox"
+      ]
+    },
+    {
+      "name": "Kanokon (OAV)",
+      "rarity": 88,
+      "aliases": [
+        "Kanokon - Manatsu no Daishanikusai",
+        "Kanokon OVA",
+        "Kanokon: The Girl Who Cried Fox (2009)"
+      ]
+    },
+    {
+      "name": "Kaoru's Precious Thing",
+      "rarity": 88,
+      "aliases": [
+        "Kaoru no Taisetsu na Mono"
+      ]
+    },
+    {
+      "name": "Kara no kyoukai Cinema Intro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "KareBaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kashimashi - Girl meets Girl",
+      "rarity": 88,
+      "aliases": [
+        "Kashimashi ~Gaaru Miitsu Gaaru~"
+      ]
+    },
+    {
+      "name": "Kasumin 2nd Series",
+      "rarity": 88,
+      "aliases": [
+        "Kasumin 2"
+      ]
+    },
+    {
+      "name": "Kasumin 3rd Series",
+      "rarity": 88,
+      "aliases": [
+        "Kasumin 3"
+      ]
+    },
+    {
+      "name": "Katana Friends ~ Mini Toji",
+      "rarity": 88,
+      "aliases": [
+        "Katana Maidens: Mini Toji",
+        "Mini Toji"
+      ]
+    },
+    {
+      "name": "Katanagatari",
+      "rarity": 88,
+      "aliases": [
+        "Katanagari",
+        "Sword Story"
+      ]
+    },
+    {
+      "name": "Katsuko Yoshida's Plight! SDGs: Irascible! Trouble! Sustainable!",
+      "rarity": 88,
+      "aliases": [
+        "Yoshida Katsuko no Yabai wa",
+        "Yoshida Katsuko no Yabai wa! SDGs: Araburu! Trouble! Sustainable!",
+        "Yoshida Katsuko's Plight! SDGs: Irascible! Trouble! Sustainable!"
+      ]
+    },
+    {
+      "name": "Katte ni Shirokuma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Katteni kaizou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kedama no Gonjirou",
+      "rarity": 88,
+      "aliases": [
+        "Kedama no Gonjiro"
+      ]
+    },
+    {
+      "name": "Keep Your Hands Off Eizouken!",
+      "rarity": 88,
+      "aliases": [
+        "Eizoken ni wa Te o Dasu na",
+        "Eizouken ni wa Te o Dasuna!",
+        "Eizouken ni wa Te wo Dasu na!",
+        "Ước mơ sản xuất anime"
+      ]
+    },
+    {
+      "name": "Kekkeroke",
+      "rarity": 88,
+      "aliases": [
+        "Kekkero Kee"
+      ]
+    },
+    {
+      "name": "Kemeko-DX, The Unknown Girl Friend",
+      "rarity": 88,
+      "aliases": [
+        "Kemeko Deluxe",
+        "Kemeko Derakkusu!"
+      ]
+    },
+    {
+      "name": "Kemono Friends",
+      "rarity": 88,
+      "aliases": [
+        "Kemono furenzu"
+      ]
+    },
+    {
+      "name": "Kemono Friends 2",
+      "rarity": 88,
+      "aliases": [
+        "Kemono Furenzu 2"
+      ]
+    },
+    {
+      "name": "Kemono to Chat",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kennosuke-sama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kero Kero Chime",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Keroro Gunso",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Keroro Gunsou (2014)",
+      "rarity": 88,
+      "aliases": [
+        "KERORO",
+        "Keroro (2014)"
+      ]
+    },
+    {
+      "name": "Keroro Gunsou the Movie",
+      "rarity": 88,
+      "aliases": [
+        "Chou Gekijouban Keroro Gunsou",
+        "Keroro Gunso - the Movie",
+        "Keroro Gunso Movie"
+      ]
+    },
+    {
+      "name": "Ketsuekigata-kun! 3",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ketsuekigata-kun! 4",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kigurumikku V3",
+      "rarity": 88,
+      "aliases": [
+        "Kigurumikku"
+      ]
+    },
+    {
+      "name": "Kiitarou Shounen no Youkai Enikki",
+      "rarity": 88,
+      "aliases": [
+        "Kiitaro's Yokai Picture Diary",
+        "Kiitarô Shônen no Yôkai Enikki"
+      ]
+    },
+    {
+      "name": "Kill Me Baby",
+      "rarity": 88,
+      "aliases": [
+        "Kiru Mii Beibee"
+      ]
+    },
+    {
+      "name": "Kill Me Baby: Butsuzou Kegatte Nise Halloween",
+      "rarity": 88,
+      "aliases": [
+        "Kill me baby OAV",
+        "Kill me baby OVA"
+      ]
+    },
+    {
+      "name": "Kimagure Orange Road",
+      "rarity": 88,
+      "aliases": [
+        "Capricciosa Orange Road - È quasi magia Johnny",
+        "Johnny y sus amigos",
+        "Kimagure Orenji Roudo",
+        "Max et compagnie",
+        "Orange Road - Superfamiljen",
+        "Portakal Yolu",
+        "Superperhe",
+        "È quasi magia Johnny"
+      ]
+    },
+    {
+      "name": "Kimagure Orange Road (OAV)",
+      "rarity": 88,
+      "aliases": [
+        "Kimagure Orange Road: Shiroi Koibito-tachi",
+        "Kimagure Orange Road: White Lovers",
+        "Max et compagnie - OAV"
+      ]
+    },
+    {
+      "name": "Kimagure Orange Road - I Want to Return to That Day",
+      "rarity": 88,
+      "aliases": [
+        "Kimagure Orange Road - M`agradaria tornar a aquell dia",
+        "Kimagure Orange Road - Voglio Ritornare a Quei Giorni",
+        "Kimagure Orange Road Movie",
+        "Kimagure Orange Road: Ano Hi ni Kaeritai",
+        "Kimagure Orange Road: Quiero volver a ese día",
+        "Max & compagnie - Je veux revenir à ce jour"
+      ]
+    },
+    {
+      "name": "Kimagure Orange Road Jump Special",
+      "rarity": 88,
+      "aliases": [
+        "Kimagure Orange Road - Pilot"
+      ]
+    },
+    {
+      "name": "Kimagure Robot",
+      "rarity": 88,
+      "aliases": [
+        "The Capricious Robot"
+      ]
+    },
+    {
+      "name": "Kimi ga Aruji de Shitsuji ga Ore de - They Are My Noble Masters",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kimi ni todoke",
+      "rarity": 88,
+      "aliases": [
+        "Arrivare a te",
+        "From Me to You: Kimi ni Todoke",
+        "From Me to You: ฝากใจไปถึงเธอ",
+        "Gửi đến bạn hiền",
+        "Kimi ni Todoke: From Me to You",
+        "Kimi ni Todoke: Ode mě pro tebe",
+        "Llegando a ti",
+        "Que Chegue a Você: Kimi ni Todoke",
+        "Sawako",
+        "Tőlem neked: Kimi ni Todoke"
+      ]
+    },
+    {
+      "name": "Kimi ni todoke 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "Kimi ni Todoke: From Me to You (2011)",
+        "Kimi ni todoke II TV"
+      ]
+    },
+    {
+      "name": "Kimi ni Todoke 2nd Season - Special",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "KimiKiss Pure Rouge",
+      "rarity": 88,
+      "aliases": [
+        "Kimikisu Pyua Ruuju"
+      ]
+    },
+    {
+      "name": "Kind of Velonica",
+      "rarity": 88,
+      "aliases": [
+        "Nandaka Velonica"
+      ]
+    },
+    {
+      "name": "King of Bandit Jing",
+      "rarity": 88,
+      "aliases": [
+        "Jing - King of Bandits",
+        "Jing - roi des voleurs",
+        "Ou Dorobou Jing"
+      ]
+    },
+    {
+      "name": "Kings of My Love",
+      "rarity": 88,
+      "aliases": [
+        "Ore-sama Kingdom"
+      ]
+    },
+    {
+      "name": "KINMOZA!",
+      "rarity": 88,
+      "aliases": [
+        "Kin'iro Mozaiku",
+        "Kin`iro Mosaic"
+      ]
+    },
+    {
+      "name": "Kintarō Bares it All",
+      "rarity": 88,
+      "aliases": [
+        "Marudase Kintaro",
+        "Marudase Kintarou"
+      ]
+    },
+    {
+      "name": "Kirara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kirarin Revolution",
+      "rarity": 88,
+      "aliases": [
+        "Kilari",
+        "Kirarin Reboryuushon"
+      ]
+    },
+    {
+      "name": "Kiratto Pri Chan Season 2",
+      "rarity": 88,
+      "aliases": [
+        "Kiratto Pri chan 2nd Season"
+      ]
+    },
+    {
+      "name": "Kirby: Right Back At Ya!",
+      "rarity": 88,
+      "aliases": [
+        "Hoshi no Kirby",
+        "Kirby"
+      ]
+    },
+    {
+      "name": "Kirepapa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kiss Him, Not Me",
+      "rarity": 88,
+      "aliases": [
+        "Bésalo a él, no a mí",
+        "Küss ihn, nicht mich!",
+        "Watashi ga Motete Dou Sunda"
+      ]
+    },
+    {
+      "name": "Kiss x Sis",
+      "rarity": 88,
+      "aliases": [
+        "kiss×sis"
+      ]
+    },
+    {
+      "name": "Kiss x Sis (2010)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kita e: Diamond Dust Drops",
+      "rarity": 88,
+      "aliases": [
+        "Diamond Daydreams",
+        "Diamond Dust Drops"
+      ]
+    },
+    {
+      "name": "Kiteretsu Encyclopedia",
+      "rarity": 88,
+      "aliases": [
+        "Kiteretsu",
+        "Kiteretsu Daihyakka",
+        "Kiteretsu, o primo listo de Nobita"
+      ]
+    },
+    {
+      "name": "Kittens of the Island of Stars",
+      "rarity": 88,
+      "aliases": [
+        "Hoshi no Shima no Nyanko"
+      ]
+    },
+    {
+      "name": "Kitty's Studio / Kitten's Studio",
+      "rarity": 88,
+      "aliases": [
+        "Koneko no Studio"
+      ]
+    },
+    {
+      "name": "Kiyo in Kyoto: From the Maiko House",
+      "rarity": 88,
+      "aliases": [
+        "Maiko san Chi no Makanai san"
+      ]
+    },
+    {
+      "name": "Kobato.",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kochinpa!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kodocha",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kodomo no Jikan",
+      "rarity": 88,
+      "aliases": [
+        "A Child's Time",
+        "Kodomo no Jikan (2007)"
+      ]
+    },
+    {
+      "name": "Kodomo no Jikan OAD",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kodomo no Jikan: Ni Gakki",
+      "rarity": 88,
+      "aliases": [
+        "Kodomo no Jikan 2"
+      ]
+    },
+    {
+      "name": "Kodomo no Omocha - Rossana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Koe de Oshigoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Koe de oshigoto! The Animation",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Koharu Biyori",
+      "rarity": 88,
+      "aliases": [
+        "Indian Summer"
+      ]
+    },
+    {
+      "name": "Koi Koi Seven",
+      "rarity": 88,
+      "aliases": [
+        "KoiKoi 7"
+      ]
+    },
+    {
+      "name": "Koi-ken! We've Been Animated!",
+      "rarity": 88,
+      "aliases": [
+        "Koi ken Watashitachi Anime ni Nacchatta",
+        "Koi-ken!"
+      ]
+    },
+    {
+      "name": "Koikimo",
+      "rarity": 88,
+      "aliases": [
+        "Koi to Yobu ni wa Kimochi Warui",
+        "Koikimo: It's Too Sick to Call This Love"
+      ]
+    },
+    {
+      "name": "Koisento",
+      "rarity": 88,
+      "aliases": [
+        "Coicent"
+      ]
+    },
+    {
+      "name": "Koisuru boukun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kokoro Connect",
+      "rarity": 88,
+      "aliases": [
+        "Kokoro Konnekuto"
+      ]
+    },
+    {
+      "name": "Kokoro Library",
+      "rarity": 88,
+      "aliases": [
+        "Kokoro Toshokan"
+      ]
+    },
+    {
+      "name": "Komori-san Can't Decline!",
+      "rarity": 88,
+      "aliases": [
+        "Komori-san wa Kotowarenai"
+      ]
+    },
+    {
+      "name": "Koni-Chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Konna Watashi-tachi ga Nariyuki de Heroine ni Natta Kekka www",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kono Aozora ni Yakusoku wo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "KonoSuba: An Explosion on this Wonderful World!",
+      "rarity": 55,
+      "aliases": [
+        "Kono Subarashii Sekai ni Bakuen o!",
+        "Kono Subarashii Sekai ni Bakuen wo",
+        "Konosuba: ¡Explosión en un mundo maravilloso!"
+      ]
+    },
+    {
+      "name": "KonoSuba: God's Blessing on This Wonderful World! 2",
+      "rarity": 55,
+      "aliases": [
+        "KONOSUBA! 2 As bençãos de Deus neste mundo maravilhoso!",
+        "Kono Subarashii Sekai ni Shukufuku o! 2",
+        "Kono Subarashii Sekai ni Shukufuku wo 2",
+        "KonoSuba 2",
+        "Konosuba! Un mundo maravilloso: Segunda temporada"
+      ]
+    },
+    {
+      "name": "Kotaro Lives Alone",
+      "rarity": 88,
+      "aliases": [
+        "Kotaro Vai Morar Sozinho",
+        "Kotaro en solo",
+        "Kotaro je sám",
+        "Kotaro locuiește singur",
+        "Kotaro sống một mình",
+        "Kotaro vive solo",
+        "Kotaro wa Hitori Gurashi",
+        "Kotaro živi sam",
+        "Kotaro, aki egyedül lakik"
+      ]
+    },
+    {
+      "name": "Kotoura-san",
+      "rarity": 88,
+      "aliases": [
+        "The Troubled Life of Miss Kotoura"
+      ]
+    },
+    {
+      "name": "Koyomimonogatari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kud Wafter",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kujibiki Unbalance",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kujibiki Unbalance (2006)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kum-Kum",
+      "rarity": 88,
+      "aliases": [
+        "Wanpaku Omukashi Kumu Kumu"
+      ]
+    },
+    {
+      "name": "Kuma Kuma Kuma Bear",
+      "rarity": 88,
+      "aliases": [
+        "Kuma Kuma Kuma Bea"
+      ]
+    },
+    {
+      "name": "Kuma Kuma Kuma Bear - Punch!",
+      "rarity": 88,
+      "aliases": [
+        "Kuma Kuma Kuma Bea Panchi!"
+      ]
+    },
+    {
+      "name": "Kuma Miko Girl Meets Bear",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kung Fu Boy Chinmi",
+      "rarity": 88,
+      "aliases": [
+        "Ironfist Chinmi",
+        "Tekken Chinmi",
+        "Tekken Chinmi / Iron Fist Chinmi"
+      ]
+    },
+    {
+      "name": "Kuromi's Pretty Journey",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kuruneko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kuuchuu Buranko",
+      "rarity": 88,
+      "aliases": [
+        "Bienvenido a la oficina de Irabu",
+        "Trapèze",
+        "Welcome to Irabu's Office"
+      ]
+    },
+    {
+      "name": "KY Kei JC Kuukichan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyou Kara Maoh!",
+      "rarity": 88,
+      "aliases": [
+        "Kyo Kara Maoh! - God (?) Save Our King!"
+      ]
+    },
+    {
+      "name": "Kyou Kara Maou! R",
+      "rarity": 88,
+      "aliases": [
+        "Kyou Kara Maou OVA"
+      ]
+    },
+    {
+      "name": "Kyou no 5 no 2 (2009)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyou no Go no Ni (2008)",
+      "rarity": 88,
+      "aliases": [
+        "Kyou no 5 no 2 TV"
+      ]
+    },
+    {
+      "name": "Kyousogiga",
+      "rarity": 88,
+      "aliases": [
+        "Kyousougiga"
+      ]
+    },
+    {
+      "name": "Königliche Familie Lehrer",
+      "rarity": 88,
+      "aliases": [
+        "Oushitsu Kyoushi Haine",
+        "Oushitsu Kyoushi Heine",
+        "The Royal Tutor"
+      ]
+    },
+    {
+      "name": "La Maschera di vetro / Il grande sogno di Maya / Glass Mask",
+      "rarity": 88,
+      "aliases": [
+        "Glass no Kamen Desu ga"
+      ]
+    },
+    {
+      "name": "Ladies VS Butlers!",
+      "rarity": 88,
+      "aliases": [
+        "Ladies Versus Butlers",
+        "Ladies versus Butler",
+        "Redi×Bato!"
+      ]
+    },
+    {
+      "name": "Laid-Back Camp",
+      "rarity": 10,
+      "aliases": [
+        "Yuru Camp",
+        "Yuru Camp – Au grand air"
+      ]
+    },
+    {
+      "name": "Laid-Back Camp 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Laid-Back Camp Season 2",
+      "rarity": 88,
+      "aliases": [
+        "Beztroski kemping Sezon 2",
+        "Yuru Camp Season 2",
+        "Yurukyan△ SEASON2"
+      ]
+    },
+    {
+      "name": "Laidbackers",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lalabel the Magic Girl",
+      "rarity": 88,
+      "aliases": [
+        "Lalabel"
+      ]
+    },
+    {
+      "name": "Lalabel, The Magical Girl",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Shoujo Raraberu"
+      ]
+    },
+    {
+      "name": "Landlady and Me",
+      "rarity": 88,
+      "aliases": [
+        "Ooya-san to Boku",
+        "Ōya-san to Boku"
+      ]
+    },
+    {
+      "name": "Landlord is in Puberty!",
+      "rarity": 88,
+      "aliases": [
+        "Ooya-san wa Shishunki!",
+        "The Landlord is in Puberty"
+      ]
+    },
+    {
+      "name": "Late night! The Genius Bakabon",
+      "rarity": 88,
+      "aliases": [
+        "Shin`ya! Tensai Bakabon"
+      ]
+    },
+    {
+      "name": "Lately, My Little Sister's Been Acting Strange, But. / Recently, my sister is unusual",
+      "rarity": 88,
+      "aliases": [
+        "ImoCho",
+        "Recently, My Sister Is Unusual",
+        "Saikin, Imouto no Yousu ga Chotto Okaishiin Da Ga.",
+        "Saikin, Imouto no Yousu ga Chotto Okashiinda ga."
+      ]
+    },
+    {
+      "name": "Layton-kyouju",
+      "rarity": 88,
+      "aliases": [
+        "Detektei Layton: Katrielles rätselhafte Fälle",
+        "Layton Mystery Tanteisha",
+        "Layton Mystery Tanteisha: Katri no Nazotoki File",
+        "Layton's Mystery Detective Agency: Kat's Mystery-Solving Files",
+        "Reiton Misuterii Tanteisha: Katorii no Nazotoki Fairu"
+      ]
+    },
+    {
+      "name": "League of Nations Air Force Aviation Magic Band Luminous Witches",
+      "rarity": 88,
+      "aliases": [
+        "Luminous Witches",
+        "Renmei Kuugun Koukuu Mahou Ongaku-tai Luminous Witches",
+        "Renmei Kūgun Kōkū Mahō Ongakutai Luminous Witches"
+      ]
+    },
+    {
+      "name": "Leave It to Mamitasu",
+      "rarity": 88,
+      "aliases": [
+        "Omakase Mamitasu"
+      ]
+    },
+    {
+      "name": "Leave it to Piyoko pyo!",
+      "rarity": 88,
+      "aliases": [
+        "Piyoko ni Omakase pyo"
+      ]
+    },
+    {
+      "name": "Legend of Black Heaven",
+      "rarity": 88,
+      "aliases": [
+        "Kacho Ouji",
+        "Kacho-Ohji - Hard Rock save the Space",
+        "Kachou Ouji: Hard Rock Save the Space"
+      ]
+    },
+    {
+      "name": "Legend of the Swordmaster Yaiba",
+      "rarity": 88,
+      "aliases": [
+        "Yaiba - O Pequeno Samurai",
+        "Yaiba - legendarny samuraj"
+      ]
+    },
+    {
+      "name": "Lesbian Alien Naoko-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Let's Go Quintuplets!",
+      "rarity": 88,
+      "aliases": [
+        "Cinque gemelli diversi",
+        "Go Go Itsutsugo Land",
+        "Les Quintuplets",
+        "Quintento de Gémeos"
+      ]
+    },
+    {
+      "name": "Let's Go! Anpanman: Dororin and the Transforming Carnival",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Sore Ike Anpanman Dororin to Bakeru Carnival"
+      ]
+    },
+    {
+      "name": "Let's Go! Tamagotchi",
+      "rarity": 88,
+      "aliases": [
+        "Saa Ikou Tamagotchi"
+      ]
+    },
+    {
+      "name": "Let's Make a Mug Too",
+      "rarity": 88,
+      "aliases": [
+        "Yakunara Mug Cup mo"
+      ]
+    },
+    {
+      "name": "Let's Make a Mug Too: Second Kiln",
+      "rarity": 88,
+      "aliases": [
+        "Let`s Make a Mug Too 2",
+        "Yakunara Mug Cup mo Niban Kama",
+        "Yakunara Mug Cup mo Nibangama"
+      ]
+    },
+    {
+      "name": "Life With An Ordinary Guy Who Reincarnated Into a Total Fantasy Knockout",
+      "rarity": 88,
+      "aliases": [
+        "Fantajii Bishoujo Juniku Ojisan to",
+        "Fantasy Bishoujo Juniku Ojisan to"
+      ]
+    },
+    {
+      "name": "LIFE!",
+      "rarity": 88,
+      "aliases": [
+        "Life Jinsei"
+      ]
+    },
+    {
+      "name": "LINE OFFLINE: Salaryman",
+      "rarity": 88,
+      "aliases": [
+        "Rainofurain: sarariiman"
+      ]
+    },
+    {
+      "name": "LINE TOWN",
+      "rarity": 88,
+      "aliases": [
+        "Raintaun"
+      ]
+    },
+    {
+      "name": "Lingerie Senshi Papillon Rose",
+      "rarity": 88,
+      "aliases": [
+        "Papillon Rose",
+        "Ranjerii Senshi Papiyon Rooze"
+      ]
+    },
+    {
+      "name": "Listen to Me, Girls, I'm Your Father! / Papakiki",
+      "rarity": 88,
+      "aliases": [
+        "Papa no Iukoto o Kikinasai"
+      ]
+    },
+    {
+      "name": "Listen to Me, Girls, I'm Your Father! OAD / Papakiki OVA",
+      "rarity": 88,
+      "aliases": [
+        "Papa no Iukoto o Kikinasai OAD"
+      ]
+    },
+    {
+      "name": "Listen to Me, Girls. I Am Your Father!",
+      "rarity": 88,
+      "aliases": [
+        "Papa no Iukoto wo Kikinasai! / Papakiki"
+      ]
+    },
+    {
+      "name": "Littl' Bits",
+      "rarity": 88,
+      "aliases": [
+        "Belfi en Lillibit",
+        "Belfy and Lillabit",
+        "Belfy e Lillibit",
+        "Die kleinen Zwurze",
+        "Filiputki",
+        "Lutinette et Lutinou",
+        "Mori no Youki na Kobito-tachi: Belfi to Lillibit",
+        "Mori no Youki na Kobito-tachi: Belfy to Lillibit",
+        "The Littl' Bits"
+      ]
+    },
+    {
+      "name": "Little Bebil in Wonderland",
+      "rarity": 88,
+      "aliases": [
+        "Wonder Bebil-kun",
+        "Wonder Bevil"
+      ]
+    },
+    {
+      "name": "Little Busters! Ecstasy",
+      "rarity": 88,
+      "aliases": [
+        "Little Busters EX"
+      ]
+    },
+    {
+      "name": "Little Lulu",
+      "rarity": 88,
+      "aliases": [
+        "La piccola Lulu"
+      ]
+    },
+    {
+      "name": "Little Miss Maruko",
+      "rarity": 88,
+      "aliases": [
+        "Chibi Maruko-chan"
+      ]
+    },
+    {
+      "name": "Little Witch Academia: The Enchanted Parade",
+      "rarity": 88,
+      "aliases": [
+        "Little Witch Academia Enchanted Parade"
+      ]
+    },
+    {
+      "name": "Little Women in Love",
+      "rarity": 88,
+      "aliases": [
+        "Ai no Wakakusa Yama Monogatari"
+      ]
+    },
+    {
+      "name": "Locodol Episode 13",
+      "rarity": 88,
+      "aliases": [
+        "LocoDol (Unaired Special)",
+        "Locodol Special"
+      ]
+    },
+    {
+      "name": "Locodol OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Look, I Can See Your Ears!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Looking for Magical DoReMi",
+      "rarity": 88,
+      "aliases": [
+        "Alla ricerca di Magica Doremì",
+        "Buscando a la Mágica Doremi",
+        "Buscant la màgica Doremi",
+        "Majo Minarai o Sagashite",
+        "Majo Minarai wo Sagashite"
+      ]
+    },
+    {
+      "name": "Lost Universe",
+      "rarity": 88,
+      "aliases": [
+        "Rosuto Yunibaasu",
+        "Universo Perdido"
+      ]
+    },
+    {
+      "name": "Love After World Domination",
+      "rarity": 88,
+      "aliases": [
+        "Koi wa Sekai Seifuku no Ato de"
+      ]
+    },
+    {
+      "name": "Love Angel Legend Wedding Peach DX",
+      "rarity": 88,
+      "aliases": [
+        "Ai Tenshi Densetsu Wedding Peach DX",
+        "Wedding Peach DX"
+      ]
+    },
+    {
+      "name": "Love Flops",
+      "rarity": 88,
+      "aliases": [
+        "Ren`ai Flops",
+        "Renai Furoppusu"
+      ]
+    },
+    {
+      "name": "Love from the Tip of the Tongue",
+      "rarity": 88,
+      "aliases": [
+        "Shitasaki Kara Koi"
+      ]
+    },
+    {
+      "name": "Love Get Chu",
+      "rarity": 88,
+      "aliases": [
+        "Love Get Chu: Miracle Seiyuu Hakusho",
+        "Rabu Gee CHU ~Mirakuru Seiyuu Hakusho~ / Love GetChu"
+      ]
+    },
+    {
+      "name": "Love Hina Christmas Movie",
+      "rarity": 88,
+      "aliases": [
+        "Love Hina Christmas Special"
+      ]
+    },
+    {
+      "name": "Love is Hard for an Otaku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Love is Like a Cocktail",
+      "rarity": 88,
+      "aliases": [
+        "Osake wa Fuufu ni Natte kara"
+      ]
+    },
+    {
+      "name": "Love Kome We Love Rice 2",
+      "rarity": 88,
+      "aliases": [
+        "Love Rice 2"
+      ]
+    },
+    {
+      "name": "Love Lab",
+      "rarity": 88,
+      "aliases": [
+        "Rabu Rabo"
+      ]
+    },
+    {
+      "name": "Love Live! II",
+      "rarity": 88,
+      "aliases": [
+        "Love Live 2"
+      ]
+    },
+    {
+      "name": "Love Live! Nijigasaki Academy's School Idol Appreciation Club",
+      "rarity": 88,
+      "aliases": [
+        "Love Live Nijigasaki Gakuen School Idol Doukoukai",
+        "Love Live! Nijigasaki Gakuen School Idol Dōkōkai"
+      ]
+    },
+    {
+      "name": "Love Live! Nijigasaki High School Idol Club (2nd Season)",
+      "rarity": 88,
+      "aliases": [
+        "Love Live Nijigasaki Gakuen School Idol Doukoukai 2"
+      ]
+    },
+    {
+      "name": "Love Live! Sunshine!! - School Idol Project",
+      "rarity": 88,
+      "aliases": [
+        "Love Live Sunshine"
+      ]
+    },
+    {
+      "name": "Love Live! Sunshine!! 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Love Live! Sunshine!! The School Idol Movie Over the Rainbow",
+      "rarity": 88,
+      "aliases": [
+        "Love Live Sunshine Movie"
+      ]
+    },
+    {
+      "name": "Love Rice",
+      "rarity": 88,
+      "aliases": [
+        "Love Kome We Love Rice",
+        "러브코메: We Love Rice"
+      ]
+    },
+    {
+      "name": "Love Stage!!",
+      "rarity": 88,
+      "aliases": [
+        "Rabu Suteiji!!"
+      ]
+    },
+    {
+      "name": "Love Stage!! OVA",
+      "rarity": 88,
+      "aliases": [
+        "LOVE STAGE!! OAD"
+      ]
+    },
+    {
+      "name": "Love To-LIE-Angle",
+      "rarity": 88,
+      "aliases": [
+        "Tachibana-kan to Lie Angle",
+        "Tachibanakan To Rai Anguru",
+        "타치바나관 To Lie 앵글"
+      ]
+    },
+    {
+      "name": "Love Tyrant / The very lovely tyrant of love ♥",
+      "rarity": 88,
+      "aliases": [
+        "Love Tyrant",
+        "Ren`ai Boukun"
+      ]
+    },
+    {
+      "name": "Love, Chunibyo & Other Delusions!",
+      "rarity": 88,
+      "aliases": [
+        "Chuunibyou demo Koi ga Shitai",
+        "Miłość, gimbaza i kosmiczna faza"
+      ]
+    },
+    {
+      "name": "Love, Chunibyo & Other Delusions! II - Heated Table Series",
+      "rarity": 88,
+      "aliases": [
+        "Chunibyo demo Koi ga Shitai II",
+        "Chuunibyou demo Koi ga Shitai! - Heated Table Series"
+      ]
+    },
+    {
+      "name": "Love, Chunibyo & Other Delusions! Rikka Version",
+      "rarity": 88,
+      "aliases": [
+        "Love, Chunibyo and Other Delusions! Rikka Version",
+        "Takanashi Rikka Kai - Gekijouban Chuunibyou demo Koi ga Shitai",
+        "Takanashi Rikka Kai: Chuunibyou demo Koi ga Shitai! Movie"
+      ]
+    },
+    {
+      "name": "Love, Chunibyo & Other Delusions!: Sparkling... Slapstick Noel",
+      "rarity": 88,
+      "aliases": [
+        "Chuunibyou demo Koi ga Shitai Kirameki no... Slapstick Noel",
+        "Chuunibyou demo Koi ga Shitai!: Kirameki no... Hijiri Bakutan-sai (Slapstick Noel)"
+      ]
+    },
+    {
+      "name": "Love, Chunibyo & Other Delusions: Take on Me",
+      "rarity": 88,
+      "aliases": [
+        "Chuunibyou demo Koi ga Shitai Take on Me",
+        "Eiga Chuunibyou demo Koi ga Shitai! Take on Me",
+        "Love, Chunibyo and Other Delusions! Take On Me",
+        "Miłość, gimbaza i kosmiczna faza! Za mną leć"
+      ]
+    },
+    {
+      "name": "Love, Chunibyo and Other Delusions! Heart Throb",
+      "rarity": 88,
+      "aliases": [
+        "Chuunibyou demo Koi ga Shitai 2",
+        "Chuunibyou demo Koi ga Shitai! Ren",
+        "Love, Chunibyo & Other Delusions ! Throb",
+        "Love, Chunibyo & Other Delusions! -Heart Throb-",
+        "Miłość, gimbaza i kosmiczna faza: Porywy serca"
+      ]
+    },
+    {
+      "name": "Love-Live! School idol project",
+      "rarity": 88,
+      "aliases": [
+        "Love Live TV",
+        "Love Live!"
+      ]
+    },
+    {
+      "name": "Lovely Complex",
+      "rarity": 88,
+      "aliases": [
+        "Bezvadná dvojka",
+        "Love Com",
+        "Rabu★Kon"
+      ]
+    },
+    {
+      "name": "Lovely Idol",
+      "rarity": 88,
+      "aliases": [
+        "Lovedol: Lovely Idol"
+      ]
+    },
+    {
+      "name": "Lovely Muuuuuuuco!",
+      "rarity": 88,
+      "aliases": [
+        "Itoshi no Muco",
+        "Itoshi no Muuco"
+      ]
+    },
+    {
+      "name": "Loving Angel Angelique - Radiant Tomorrow",
+      "rarity": 88,
+      "aliases": [
+        "Angelique 2007",
+        "Koi Suru Tenshi Angelique: Kagayaki no Ashita"
+      ]
+    },
+    {
+      "name": "Lu over the wall",
+      "rarity": 48,
+      "aliases": [
+        "Lou et l`Île aux Sirènes",
+        "Lu e la città delle sirene",
+        "Yoake Tsugeru Lu no Uta"
+      ]
+    },
+    {
+      "name": "Lucky★Star OAV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lupin III - Lupin Family Lineup",
+      "rarity": 88,
+      "aliases": [
+        "Lupin III - Lupin Ikka Seizoroi",
+        "Lupin Ikka Seizoroi"
+      ]
+    },
+    {
+      "name": "Lupin Shansei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lupin VIII",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lycoris Recoil",
+      "rarity": 88,
+      "aliases": [
+        "Rikorisu Rikoiru"
+      ]
+    },
+    {
+      "name": "Mabo as Tokichiro Kinoshita",
+      "rarity": 88,
+      "aliases": [
+        "Maabou no Kinoshita Toukichirou",
+        "Mabo no Kinoshita Tokichiro"
+      ]
+    },
+    {
+      "name": "Maburaho",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Machikado Mazoku",
+      "rarity": 88,
+      "aliases": [
+        "The Demon Girl Next Door"
+      ]
+    },
+    {
+      "name": "Madobe Nanami's Homemade Windows 7 PC Cheerleading Commercial!!",
+      "rarity": 88,
+      "aliases": [
+        "Madobe Nanami no Windows 7 de PC Jisaku Ouen Commercial"
+      ]
+    },
+    {
+      "name": "Maesetsu!: Opening Act",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Magic Circle Guru Guru 2",
+      "rarity": 88,
+      "aliases": [
+        "Doki Doki Densetsu Mahoujin Guru Guru",
+        "Guru Guru 2",
+        "Guru Guru 2 - Il Batticuore della Magia",
+        "Magical Circle Guru Guru 2: The Legend of Doki Doki"
+      ]
+    },
+    {
+      "name": "Magic Kaito",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Magic of Stella",
+      "rarity": 88,
+      "aliases": [
+        "Stella no Maho",
+        "Stella no Mahou"
+      ]
+    },
+    {
+      "name": "Magic Teacher Negima! Spring OVA",
+      "rarity": 88,
+      "aliases": [
+        "Negima!? Haru Special!?",
+        "Negima!? Magister Negi Magi: Spring",
+        "Negima!? Spring"
+      ]
+    },
+    {
+      "name": "Magica Wars",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Shoujo Taisen"
+      ]
+    },
+    {
+      "name": "Magical Angel Creamy Mami",
+      "rarity": 88,
+      "aliases": [
+        "Creamy Mami, the Magic Angel",
+        "Creamy merveilleuse Creamy",
+        "El broche encantado",
+        "L'incantevole Creamy",
+        "Mahou no Tenshi Creamy Mami",
+        "Mahou no Tenshi Kuriimii Mami"
+      ]
+    },
+    {
+      "name": "Magical Angel Creamy Mami - Long Goodbye",
+      "rarity": 88,
+      "aliases": [
+        "Creamy - Long Goodbye",
+        "Creamy Mami: Long Goodbye",
+        "L'incantevole Creamy - Il lungo addio",
+        "Mahou no Tenshi Creamy Mami: Long Goodbye"
+      ]
+    },
+    {
+      "name": "Magical Angel Creamy Mami: Forever Once More",
+      "rarity": 88,
+      "aliases": [
+        "Creamy - Eien no Once",
+        "Il ritorno di Creamy",
+        "L'incantevole Creamy - Il ritorno di Creamy",
+        "Mahou no Tenshi Creamy Mami: Eien no Once More"
+      ]
+    },
+    {
+      "name": "Magical Angel Sweet Mint",
+      "rarity": 88,
+      "aliases": [
+        "Dolceluna",
+        "Mahou no Angel Sweet Mint",
+        "Mahou no Enjeru Suiito Minto"
+      ]
+    },
+    {
+      "name": "Magical Chocolate",
+      "rarity": 88,
+      "aliases": [
+        "Mahou no Chocolate"
+      ]
+    },
+    {
+      "name": "Magical Circle Guruguru",
+      "rarity": 88,
+      "aliases": [
+        "Mahoujin Guru Guru"
+      ]
+    },
+    {
+      "name": "Magical DoReMi",
+      "rarity": 88,
+      "aliases": [
+        "Magica DoReMi"
+      ]
+    },
+    {
+      "name": "Magical Fairy Persia",
+      "rarity": 88,
+      "aliases": [
+        "Evelyn e la Magia di un Sogno d'Amore",
+        "Mahou no Yousei Persia",
+        "Mahou no Yousei Perusha",
+        "Vanessa et la magie des rêves"
+      ]
+    },
+    {
+      "name": "Magical Girl Boy",
+      "rarity": 88,
+      "aliases": [
+        "Magical Girl Ore",
+        "Mahou Shoujo Ore"
+      ]
+    },
+    {
+      "name": "Magical Girl Chikkle",
+      "rarity": 88,
+      "aliases": [
+        "Cosquillas Mágicas",
+        "Drôle de fée",
+        "Lilli un guaio tira l'altro",
+        "Magiczne igraszki",
+        "Majokko Chikkuru",
+        "Majokko Tickle"
+      ]
+    },
+    {
+      "name": "Magical Girl Lalabel: the Sea Calls for a Summer Vacation",
+      "rarity": 88,
+      "aliases": [
+        "Lalabel - the Sea Calls for a Summer Vacation",
+        "Lalabel Movie",
+        "Mahou Shoujo Lalabel: Umi ga Yobu Natsuyasumi"
+      ]
+    },
+    {
+      "name": "Magical Girl Pretty Sammy",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Shoujo Puriti Samii"
+      ]
+    },
+    {
+      "name": "Magical Girl Pretty Sammy TV / Magical Project S",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Shoujo Puriti Samii TV"
+      ]
+    },
+    {
+      "name": "Magical Mako-chan",
+      "rarity": 88,
+      "aliases": [
+        "Maco, the Mermaid",
+        "Mahou no Mako chan",
+        "Makko",
+        "Makko, la Sirena",
+        "Syrenka Mako",
+        "Una Sirenetta fra Noi",
+        "Una sirenetta tra noi"
+      ]
+    },
+    {
+      "name": "Magical Meow Meow Taruto",
+      "rarity": 88,
+      "aliases": [
+        "Majikaru Nyan Nyan Taruto"
+      ]
+    },
+    {
+      "name": "Magical Play",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Yuugi Tobidasu !! Hanamaru Daihouken / Mahou Yuugi Tobidasu!! Hanamaru Daihouken",
+        "Mahou Yuugi: Tobidasu!! Hanamaru Daibouken"
+      ]
+    },
+    {
+      "name": "Magical Project S",
+      "rarity": 88,
+      "aliases": [
+        "Magical Project Pretty Sammy",
+        "Mahou Shoujo Pretty Sammy (1996)",
+        "Pretty Sammy TV"
+      ]
+    },
+    {
+      "name": "Magical Sempai",
+      "rarity": 88,
+      "aliases": [
+        "Tejina Senpai"
+      ]
+    },
+    {
+      "name": "Magical Shopping Arcade Abenobashi",
+      "rarity": 88,
+      "aliases": [
+        "Abenobashi - Il quartiere commerciale di magia",
+        "Abenobashi - Magical Shopping Arcade",
+        "Abenobashi Magical Shopping Street",
+        "Abenobashi Mahou Shotengai",
+        "Abenobashi Mahou Shoutengai"
+      ]
+    },
+    {
+      "name": "Magical Somera-chan",
+      "rarity": 88,
+      "aliases": [
+        "Fushigi na Somera-chan"
+      ]
+    },
+    {
+      "name": "Magical Star Magical Emi",
+      "rarity": 88,
+      "aliases": [
+        "La magia de Emi",
+        "Magica Magica Emi",
+        "Magical Emi, the Magic Star",
+        "Mahou no Star Magical Emi",
+        "Mahou no Sutaa Majikaru Emi",
+        "Star Magician Magical Emi",
+        "Émi Magique"
+      ]
+    },
+    {
+      "name": "Magical Teacher Negima! - Another World",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Sensei Negima - Mou Hitotsu no Sekai"
+      ]
+    },
+    {
+      "name": "Magician's Academy",
+      "rarity": 88,
+      "aliases": [
+        "Macademi Wasshoi",
+        "Makademi Wasshoi!"
+      ]
+    },
+    {
+      "name": "Magikano",
+      "rarity": 88,
+      "aliases": [
+        "Majikano"
+      ]
+    },
+    {
+      "name": "Magimoji Rurumo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mahoraba - Heartful Days",
+      "rarity": 88,
+      "aliases": [
+        "Mahoraba"
+      ]
+    },
+    {
+      "name": "Mahoromatic",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mahoromatic - Summer Special",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mahoromatic - Tadaima Okaeri",
+      "rarity": 88,
+      "aliases": [
+        "Mahoromatic: I`m Home"
+      ]
+    },
+    {
+      "name": "Mahou no Star Magical Emi Semishigure",
+      "rarity": 88,
+      "aliases": [
+        "Magica Emi - Orchestra di cicale",
+        "Magica Emi - Semishigure",
+        "Magica Magica Emi - Orchestra di Cicale"
+      ]
+    },
+    {
+      "name": "Mahou Sensei Negima",
+      "rarity": 88,
+      "aliases": [
+        "Le maître magicien Negima !",
+        "Magister Negi Magi"
+      ]
+    },
+    {
+      "name": "Mahou Sensei Negima! Natsu Ban",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Sensei Negima - Summer OVA",
+        "Negima!? Magister Negi Magi: Summer",
+        "Negima!? Natsu Special!?",
+        "Negima!? Summer"
+      ]
+    },
+    {
+      "name": "Mahou Sensei Negima!: Shiroki Tsubasa Ala Alba",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Sensei Negima OAV - Ala Alba"
+      ]
+    },
+    {
+      "name": "Mahou Shoujo Nante Mouiidesukara",
+      "rarity": 88,
+      "aliases": [
+        "I've Had Enough of Being a Magical Girl."
+      ]
+    },
+    {
+      "name": "Mahou Shoujo Nante Mouiidesukara Second Season",
+      "rarity": 88,
+      "aliases": [
+        "I've Had Enough of Being a Magical Girl. Second Season",
+        "Mahou Shoujo Nante Mouiidesukara 2"
+      ]
+    },
+    {
+      "name": "Mahoujin Guru Guru - The Pickle of Happiness",
+      "rarity": 88,
+      "aliases": [
+        "Guru Guru - Movie"
+      ]
+    },
+    {
+      "name": "Mai-HiME",
+      "rarity": 88,
+      "aliases": [
+        "My-HiME",
+        "ไม-HiME ศึกศาสตราเจ้าหญิงแห่งดวงดาว"
+      ]
+    },
+    {
+      "name": "Maison Ikkoku",
+      "rarity": 88,
+      "aliases": [
+        "Cara Dolce Kyoko",
+        "Cara dolce Kyoko - Maison Ikkoku",
+        "Juliette, je t`aime",
+        "Mezon Ikkoku"
+      ]
+    },
+    {
+      "name": "Maison Ikkoku: Final Chapter",
+      "rarity": 88,
+      "aliases": [
+        "Maison Ikkoku - Capitolo Finale",
+        "Maison Ikkoku Movie",
+        "Maison Ikkoku: Kanketsuhen"
+      ]
+    },
+    {
+      "name": "Maison Ikkoku: Shipwrecked on Ikkoku Island",
+      "rarity": 88,
+      "aliases": [
+        "Maison Ikkoku - Naufragio sull'isola Ikkoku",
+        "Maison Ikkoku OAV",
+        "Maison Ikkoku: Bangaihen Ikkokutou Nanpa Shimatsuki"
+      ]
+    },
+    {
+      "name": "Maison Ikkoku: Through the Passing of the Seasons",
+      "rarity": 88,
+      "aliases": [
+        "Maison Ikkoku Utsuriyuku Kisetsu no Naka de",
+        "Maison Ikkoku: Shiki Utsuriyuku Kisetsu no Naka de"
+      ]
+    },
+    {
+      "name": "Maji de Otaku na English! Ribbon-chan: Eigo de Tatakau Mahou Shoujo",
+      "rarity": 88,
+      "aliases": [
+        "Maji de Otaku na English",
+        "Maji de Otaku na English! Ribbon-chan"
+      ]
+    },
+    {
+      "name": "Majime ni Fumajime Kaiketsu Zorori Nazo no Otakara Daisakusen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Majimoji Rurumo OAV",
+      "rarity": 88,
+      "aliases": [
+        "Majimoji Rurumo OAD",
+        "Majimoji Rurumo OVA"
+      ]
+    },
+    {
+      "name": "Majocco Classical",
+      "rarity": 88,
+      "aliases": [
+        "Magical Sisters Yoyo & Nene",
+        "Majocco Shimai no Yoyo to Nene",
+        "Majokko Shimai no Yoyo to Nene",
+        "Yoyo & Nene - Die magischen Schwestern"
+      ]
+    },
+    {
+      "name": "Majokko Meg Chan",
+      "rarity": 88,
+      "aliases": [
+        "Bia - Czarodziejskie Wyzwanie",
+        "Bia, a Pequena Feiticeira",
+        "Bia, la sfida della magia",
+        "Majokko Megu-chan",
+        "Meg",
+        "Witch Girl Meg"
+      ]
+    },
+    {
+      "name": "Mameko Mamekichi's Daily NEET Life",
+      "rarity": 88,
+      "aliases": [
+        "Mamekichi Mameko NEET no Nichijou",
+        "Mamekichi Mameko NEET no Nichijō"
+      ]
+    },
+    {
+      "name": "Mamoru-kun ni Megami no Shukufuku wo!",
+      "rarity": 88,
+      "aliases": [
+        "Mamoru-kun ni Megami no Shukufuku o!",
+        "To Mamoru-kun, the Blessings of the Goddess!",
+        "Venus to Mamoru"
+      ]
+    },
+    {
+      "name": "Mamotte Shugogetten!",
+      "rarity": 88,
+      "aliases": [
+        "Guardian Angel Getten"
+      ]
+    },
+    {
+      "name": "Manager's Love",
+      "rarity": 88,
+      "aliases": [
+        "Kachou no Koi"
+      ]
+    },
+    {
+      "name": "Mangirl!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "MARGINAL #4 the Animation",
+      "rarity": 88,
+      "aliases": [
+        "MARGINAL#4 KISS에서 창조되는 Big Bang",
+        "Marginal #4 Kiss kara Tsukuru Big Bang",
+        "Marginal 4"
+      ]
+    },
+    {
+      "name": "Marginal Prince",
+      "rarity": 88,
+      "aliases": [
+        "Marginal Prince: Gekkeiju no Ouji-tachi"
+      ]
+    },
+    {
+      "name": "Maria Holic",
+      "rarity": 88,
+      "aliases": [
+        "Maria†Horikku"
+      ]
+    },
+    {
+      "name": "Maria Holic Alive",
+      "rarity": 88,
+      "aliases": [
+        "Maria Horikku Araibu"
+      ]
+    },
+    {
+      "name": "Maria the Virgin Witch",
+      "rarity": 88,
+      "aliases": [
+        "Junketsu no Maria"
+      ]
+    },
+    {
+      "name": "Maria Watches Over Us 3rd Season Omake",
+      "rarity": 88,
+      "aliases": [
+        "Maria-sama ga Miteru 3rd Omake",
+        "Maria-sama ni wa naisho 3rd Season"
+      ]
+    },
+    {
+      "name": "Maria Watches Over Us 4th Season Omake",
+      "rarity": 88,
+      "aliases": [
+        "Maria-sama ga Miteru 4th Omake",
+        "Maria-sama ni wa naisho 4th Season"
+      ]
+    },
+    {
+      "name": "Maria Watches Over Us Omake",
+      "rarity": 88,
+      "aliases": [
+        "Maria-sama ga Miteru Omake",
+        "Maria-sama ni wa naisho"
+      ]
+    },
+    {
+      "name": "Maria Watches Over Us: Spring - Omake",
+      "rarity": 88,
+      "aliases": [
+        "Maria-sama ga Miteru 2nd Omake",
+        "Maria-sama ni wa naisho 2nd Season"
+      ]
+    },
+    {
+      "name": "Marie & Gali",
+      "rarity": 88,
+      "aliases": [
+        "Marie e Gali",
+        "Marii ando Garii"
+      ]
+    },
+    {
+      "name": "Marie & Gali Ver.2.0",
+      "rarity": 88,
+      "aliases": [
+        "Marie e Gali Ver 2"
+      ]
+    },
+    {
+      "name": "Marmalade Boy",
+      "rarity": 88,
+      "aliases": [
+        "Mamareedo Boui"
+      ]
+    },
+    {
+      "name": "Marmalade Boy (1995)",
+      "rarity": 88,
+      "aliases": [
+        "Marmalade Boy - Quello stesso giorno a casa di Yu"
+      ]
+    },
+    {
+      "name": "Marumaru Manul",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Marvelous Melmo",
+      "rarity": 88,
+      "aliases": [
+        "Fushigi na Melmo",
+        "Fushigi na Merumo",
+        "I bon bon magici di Lilly",
+        "I bon bon magici di Lily"
+      ]
+    },
+    {
+      "name": "Masamune-kun no Revenge 2018",
+      "rarity": 88,
+      "aliases": [
+        "Masamune kun no Revenge OAD"
+      ]
+    },
+    {
+      "name": "Masamune-kun's Revenge",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mashle: Magic and Muscles",
+      "rarity": 88,
+      "aliases": [
+        "MASHLE: MAGIA E MÚSCULOS",
+        "Masshuru"
+      ]
+    },
+    {
+      "name": "Master of Epic",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Master of Epic: The Animation Age",
+      "rarity": 88,
+      "aliases": [
+        "Masutaa Obu Epikku: Ji Animeeshon Eiji"
+      ]
+    },
+    {
+      "name": "Master Throne Hecatetan",
+      "rarity": 88,
+      "aliases": [
+        "Itadaki no Hecate-tan"
+      ]
+    },
+    {
+      "name": "Masuda Kousuke Gekijou Gag Manga Biyori 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masuda Kousuke Gekijou Gag Manga Biyori 3",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masuda Kousuke's Theater: A Perfect Day for Gag-Manga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Matsubara-kun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Matthew the Rabbit",
+      "rarity": 88,
+      "aliases": [
+        "Usagi no Mathew",
+        "Usagi no Matthew"
+      ]
+    },
+    {
+      "name": "Mayo chiki!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mayoi Neko Overrun!",
+      "rarity": 88,
+      "aliases": [
+        "Stray Cat Overrun!"
+      ]
+    },
+    {
+      "name": "Me & Roboco",
+      "rarity": 88,
+      "aliases": [
+        "Boku to Roboco",
+        "Boku to Roboko"
+      ]
+    },
+    {
+      "name": "Megami no Café Terrace",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Megane na kanojo",
+      "rarity": 88,
+      "aliases": [
+        "Megane no Kanojo"
+      ]
+    },
+    {
+      "name": "Megane-chan to 7-nin no Majo",
+      "rarity": 88,
+      "aliases": [
+        "Yankee-kun na Yamada-kun to Megane-chan to Majo"
+      ]
+    },
+    {
+      "name": "Meganebu!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Melancholy of Haruhi-chan Suzumiya",
+      "rarity": 88,
+      "aliases": [
+        "Suzumiya Haruhi-chan no Yuuutsu"
+      ]
+    },
+    {
+      "name": "Memories Off #5 Togireta Film - The Animation",
+      "rarity": 88,
+      "aliases": [
+        "Memories Off #5 Togireta Film",
+        "Memories Off 5"
+      ]
+    },
+    {
+      "name": "Memories Off 2nd",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Memories Off 3.5",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Men tori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Meow Meow Japanese History",
+      "rarity": 88,
+      "aliases": [
+        "Neko Neko Nihonshi"
+      ]
+    },
+    {
+      "name": "Mermaid Melody Pichi Pichi Pitch",
+      "rarity": 55,
+      "aliases": [
+        "Maameido Merodii Pichi Pichi Picchi",
+        "Mermaid Melody",
+        "Mermaid Melody - Principesse Sirene",
+        "Pichi Pichi Pitch",
+        "Pichi Pichi Pitch - La Mélodie des Sirènes",
+        "Sirene - Pichi Pichi Pitch"
+      ]
+    },
+    {
+      "name": "Mermaid Melody Pichi Pichi Pitch Pure",
+      "rarity": 88,
+      "aliases": [
+        "Maameido Merodii Pichi Pichi Pitchi Pyua",
+        "Mermaid Melody - Principesse Sirene (seconda serie)",
+        "เจ้าหญิงเงือกน้อย Pure"
+      ]
+    },
+    {
+      "name": "Meshimase Lodoss-tou Senki",
+      "rarity": 88,
+      "aliases": [
+        "Meshimase Lodoss-tou Senki: Sorette Oishii no?"
+      ]
+    },
+    {
+      "name": "Meteor Team Musumet",
+      "rarity": 88,
+      "aliases": [
+        "Meteor Squadron Musumetto",
+        "Musumet",
+        "Musumet: Las justicieras",
+        "Ryusei Sentai Musumet",
+        "Ryuusei Sentai Musumet"
+      ]
+    },
+    {
+      "name": "Mikakunin de Shinkoukei OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mikan Enikki",
+      "rarity": 88,
+      "aliases": [
+        "Mikan - pomarańczowy kot"
+      ]
+    },
+    {
+      "name": "Military!",
+      "rarity": 88,
+      "aliases": [
+        "Miritari!"
+      ]
+    },
+    {
+      "name": "Milpom",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "MILPOM Pilot",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mim Mam Mint",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minami-ke",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minami-ke Betsubara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minami-ke I'm home",
+      "rarity": 88,
+      "aliases": [
+        "Minami-ke Tadaima"
+      ]
+    },
+    {
+      "name": "Minami-ke Natsuyasumi",
+      "rarity": 88,
+      "aliases": [
+        "Minami-ke OVA Natsuyasumi"
+      ]
+    },
+    {
+      "name": "Minami-ke Okaeri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minami-ke Okawari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minami-ke Omatase",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mind Game",
+      "rarity": 88,
+      "aliases": [
+        "Proto žaidimas"
+      ]
+    },
+    {
+      "name": "Mini Van 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "Mini Van 2"
+      ]
+    },
+    {
+      "name": "mini vanguard Large",
+      "rarity": 88,
+      "aliases": [
+        "Mini Van Large"
+      ]
+    },
+    {
+      "name": "Minium Hamatora",
+      "rarity": 88,
+      "aliases": [
+        "Mini Hama",
+        "Mini Hama: Minimum-Hamatora"
+      ]
+    },
+    {
+      "name": "Minky Momo - the Station of your Memories",
+      "rarity": 88,
+      "aliases": [
+        "Minky Momo OAV 3",
+        "Minky Momo in Tabidachi no Eki"
+      ]
+    },
+    {
+      "name": "Minky Momo Song Special",
+      "rarity": 88,
+      "aliases": [
+        "Minky Momo Song Special - Hitomi no Seiza"
+      ]
+    },
+    {
+      "name": "Minna Atsumare! Falcom Gakuen SC",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minori Scramble!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miracle Girl Limit-chan",
+      "rarity": 88,
+      "aliases": [
+        "Cibernella",
+        "Cybernella",
+        "Miracle Shoujo Limit-chan"
+      ]
+    },
+    {
+      "name": "Miracle Girls",
+      "rarity": 88,
+      "aliases": [
+        "Mirakuru★Gaaruzu",
+        "È un po' Magia per Terry e Maggie"
+      ]
+    },
+    {
+      "name": "Mirmo Zibang!",
+      "rarity": 88,
+      "aliases": [
+        "Mirmo",
+        "Selfish Fairy: Mirmo de Pon!",
+        "Wagamama Fairy Mirumo de Pon!"
+      ]
+    },
+    {
+      "name": "Misha",
+      "rarity": 88,
+      "aliases": [
+        "El osito Misha",
+        "Koguma no Misha",
+        "L'orsetto Mysha",
+        "O Ursinho Misha"
+      ]
+    },
+    {
+      "name": "Miss Bernard said.",
+      "rarity": 88,
+      "aliases": [
+        "Bernard Jou Iwaku"
+      ]
+    },
+    {
+      "name": "Miss caretaker of Sunohara-sou",
+      "rarity": 88,
+      "aliases": [
+        "Sunohara-so no Kanrinin-san",
+        "Sunohara-sou no Kanrinin-san"
+      ]
+    },
+    {
+      "name": "Miss Kobayashi's Dragon Maid S",
+      "rarity": 88,
+      "aliases": [
+        "Kobayashi san Chi no Maidragon S",
+        "Kobayashi-san Chi no Maid Dragon S"
+      ]
+    },
+    {
+      "name": "Miss Kobayashi's Dragon Maid S Short Animation Series",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miss Kuroitsu From The Monster Development Department",
+      "rarity": 88,
+      "aliases": [
+        "Kaijin Kaihatsu-bu no Kuroitsu-san"
+      ]
+    },
+    {
+      "name": "Miss Morita is Taciturn",
+      "rarity": 88,
+      "aliases": [
+        "Morita-san is Silent"
+      ]
+    },
+    {
+      "name": "Miss Morita is Taciturn (TV)",
+      "rarity": 88,
+      "aliases": [
+        "Morita-san wa mukuchi (TV)"
+      ]
+    },
+    {
+      "name": "Mission-E",
+      "rarity": 88,
+      "aliases": [
+        "Misshon-Ii"
+      ]
+    },
+    {
+      "name": "Mister Ajikko",
+      "rarity": 88,
+      "aliases": [
+        "El Rey del Sushi",
+        "El gran suixi",
+        "Le petit chef",
+        "O Gran Suxi"
+      ]
+    },
+    {
+      "name": "Mistin",
+      "rarity": 88,
+      "aliases": [
+        "Kasumin"
+      ]
+    },
+    {
+      "name": "Mitchiri Neko",
+      "rarity": 88,
+      "aliases": [
+        "Micchiri Neko"
+      ]
+    },
+    {
+      "name": "Mitsuboshi Colors",
+      "rarity": 45,
+      "aliases": []
+    },
+    {
+      "name": "Mitsudomoe",
+      "rarity": 88,
+      "aliases": [
+        "Three Way Struggle"
+      ]
+    },
+    {
+      "name": "Mitsudomoe zouryouchuu!",
+      "rarity": 88,
+      "aliases": [
+        "Mitsudomoe II"
+      ]
+    },
+    {
+      "name": "Miyuki",
+      "rarity": 88,
+      "aliases": [
+        "Tommy et Magalie",
+        "Vacaciones de verano"
+      ]
+    },
+    {
+      "name": "Miyuki-chan in Wonderland",
+      "rarity": 88,
+      "aliases": [
+        "Fushigi no Kuni no Miyuki-chan",
+        "Miyuki-chan w krainie czarów"
+      ]
+    },
+    {
+      "name": "Mizuiro Jidai",
+      "rarity": 88,
+      "aliases": [
+        "L`âge bleu",
+        "Temi d'amore tra i banchi di scuola"
+      ]
+    },
+    {
+      "name": "MM!",
+      "rarity": 88,
+      "aliases": [
+        "Emu Emu!"
+      ]
+    },
+    {
+      "name": "Mobile Police Patlabor Minimum",
+      "rarity": 88,
+      "aliases": [
+        "Mini Patlabor",
+        "MiniPato"
+      ]
+    },
+    {
+      "name": "Modern Kid",
+      "rarity": 88,
+      "aliases": [
+        "Conpora Kid",
+        "Konpora Kid",
+        "Les enfants d`aujourd`hui"
+      ]
+    },
+    {
+      "name": "Modern Magic Made Simple",
+      "rarity": 88,
+      "aliases": [
+        "Yoku Wakaru Gendai Mahou"
+      ]
+    },
+    {
+      "name": "Moe Can Change!",
+      "rarity": 88,
+      "aliases": [
+        "Ai Mai! Moe Can Change!",
+        "Ai Mai! Moe can chenji!"
+      ]
+    },
+    {
+      "name": "Moekan The Animation",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Moetan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Moldiver",
+      "rarity": 88,
+      "aliases": [
+        "Morudaibaa"
+      ]
+    },
+    {
+      "name": "Momoiro Sisters",
+      "rarity": 88,
+      "aliases": [
+        "Momoiro Shisutaazu"
+      ]
+    },
+    {
+      "name": "Momokuri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Momotaro's Sky Adventure",
+      "rarity": 88,
+      "aliases": [
+        "Sora no Momotaro",
+        "Sora no Momotarou"
+      ]
+    },
+    {
+      "name": "Mon Colle Knights",
+      "rarity": 88,
+      "aliases": [
+        "I cavalieri di Mon",
+        "Les chevaliers de l`outre-monde",
+        "Los Caballeros del Mundo Mon",
+        "Malí rytieri",
+        "Os Cavaleiros de Mon Colle",
+        "Rokumon Tengai Mon Colle Knight",
+        "Rokumon Tengai Mon Core Naito",
+        "Rokumon tengai Monkore Knight"
+      ]
+    },
+    {
+      "name": "Monarch: The Big Bear of Tallac",
+      "rarity": 88,
+      "aliases": [
+        "Bouba, le petit ourson",
+        "Die bere van Tarak",
+        "Jackie und Jill - Die Bärenkinder vom Berg Tarak",
+        "Jacky orso del monte Tallac",
+        "Jacky, l'orso del monte Tallac",
+        "Jacky, o Urso de Tallac",
+        "Mali Mieszkancy Wielkich Gór",
+        "Monarch: The Big Bear de Tallac",
+        "Seton Doubutsuki: Kuma no Ko Jacky"
+      ]
+    },
+    {
+      "name": "Monchichi, the Twins",
+      "rarity": 88,
+      "aliases": [
+        "Futago no Monchicchi",
+        "Mon Cicci",
+        "Mon Cicci - Futago no Monchhichi"
+      ]
+    },
+    {
+      "name": "MonHun nikki girigiri Airu Mura: Airu kiki ippatsu",
+      "rarity": 88,
+      "aliases": [
+        "MonHun Nikki Girigiri Airu Mura"
+      ]
+    },
+    {
+      "name": "Monkey Typhoon",
+      "rarity": 88,
+      "aliases": [
+        "Asobot Senki Gokuu",
+        "Asobot Senki Gokū"
+      ]
+    },
+    {
+      "name": "Mono no Kami-sama Cocotama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Monogatari Series: Second Season",
+      "rarity": 88,
+      "aliases": [
+        "Monogatari Seconde Saison",
+        "Nekomonogatari: Shiro"
+      ]
+    },
+    {
+      "name": "Monster Girl Doctor",
+      "rarity": 88,
+      "aliases": [
+        "Monster Musume no Oisha-san"
+      ]
+    },
+    {
+      "name": "Monster Musume no Iru Nichijou (2016)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Monster Musume WEB Shorts - Almost Daily __! Sort of Live Video",
+      "rarity": 88,
+      "aliases": [
+        "Monster Musume no Iru Nichijou - Hobo Mainichi OO Namappoi Douga"
+      ]
+    },
+    {
+      "name": "More Than a Married Couple, But Not Lovers",
+      "rarity": 88,
+      "aliases": [
+        "Fuufu Ijou Koibito Miman",
+        "Presque mariés, loin d`être amoureux."
+      ]
+    },
+    {
+      "name": "More! Bothersome Witch Doremi",
+      "rarity": 88,
+      "aliases": [
+        "Doredo Doremi",
+        "Dó-Ré-Mi (2001)",
+        "Magical Dorémi (3e saison)",
+        "Motto Ojamajo Doremi"
+      ]
+    },
+    {
+      "name": "More! Seriously Unserious Incredible Zorori",
+      "rarity": 88,
+      "aliases": [
+        "Motto Majime ni Fumajime Kaiketsu Zorori"
+      ]
+    },
+    {
+      "name": "Mori no Ongakudan",
+      "rarity": 88,
+      "aliases": [
+        "Mori no Ongakuda"
+      ]
+    },
+    {
+      "name": "Mother Goose and Grimm",
+      "rarity": 88,
+      "aliases": [
+        "Grimmy"
+      ]
+    },
+    {
+      "name": "Mother of the Goddess' Dormitory",
+      "rarity": 88,
+      "aliases": [
+        "Megami-ryou no Ryoubo-kun",
+        "Megami-ryō no Ryōbo-kun."
+      ]
+    },
+    {
+      "name": "Motto To LOVE-Ru: Trouble",
+      "rarity": 88,
+      "aliases": [
+        "Motto To LOVE Ru",
+        "Motto Toraburu"
+      ]
+    },
+    {
+      "name": "Motto! Majime ni Fumajime Kaiketsu Zorori (2021)",
+      "rarity": 88,
+      "aliases": [
+        "Motto Majime ni Fumajime Kaiketsu Zorori 2"
+      ]
+    },
+    {
+      "name": "Mouse Story: The Adventures of George and Gerald",
+      "rarity": 88,
+      "aliases": [
+        "George to Gerald no Bouken",
+        "Nezumi Monogatari: George to Gerald no Bouken"
+      ]
+    },
+    {
+      "name": "Move to the Future",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Moyashimon Returns",
+      "rarity": 88,
+      "aliases": [
+        "Moyashimon Ritaanzu",
+        "Moyasimon Returns"
+      ]
+    },
+    {
+      "name": "Mr. Osomatsu",
+      "rarity": 88,
+      "aliases": [
+        "Osomatsu-san"
+      ]
+    },
+    {
+      "name": "Mr. Osomatsu 2",
+      "rarity": 88,
+      "aliases": [
+        "Osomatsu-san 2"
+      ]
+    },
+    {
+      "name": "Mr. Osomatsu 3",
+      "rarity": 88,
+      "aliases": [
+        "Osomatsu-san 3"
+      ]
+    },
+    {
+      "name": "Mr. Osomatsu THE MOVIE",
+      "rarity": 88,
+      "aliases": [
+        "Eiga no Osomatsu san"
+      ]
+    },
+    {
+      "name": "Mr. Osomatsu the Movie - Commemorative Original Short Theater",
+      "rarity": 88,
+      "aliases": [
+        "Osomatsu san  Gekijo Kokai Kinen Original Tanpen Gekijo"
+      ]
+    },
+    {
+      "name": "Mr. Osomatsu web",
+      "rarity": 88,
+      "aliases": [
+        "Osomatsu san 2018",
+        "dMatsu-san web"
+      ]
+    },
+    {
+      "name": "Mr. Osomatsu: The Hipipo Tribe and the Glistening Fruit",
+      "rarity": 88,
+      "aliases": [
+        "Osomatsu-san Hipipo-zoku to Kagayaku Kajitsu"
+      ]
+    },
+    {
+      "name": "Mr. Wolf and the Seven Friends",
+      "rarity": 88,
+      "aliases": [
+        "Okami-san and Her Seven Companions",
+        "Ookami-san to Shichinin no Nakama-tachi"
+      ]
+    },
+    {
+      "name": "Ms vampire who lives in my neighborhood",
+      "rarity": 88,
+      "aliases": [
+        "Tonari no Kyuuketsuki san"
+      ]
+    },
+    {
+      "name": "Ms. Koizumi Loves Ramen Noodles",
+      "rarity": 88,
+      "aliases": [
+        "Ramen Daisuki Koizumi-san"
+      ]
+    },
+    {
+      "name": "Mt. Head",
+      "rarity": 88,
+      "aliases": [
+        "Atama Yama",
+        "Pan głowa"
+      ]
+    },
+    {
+      "name": "Mt. Reizan: Stardust's Banquet / Sacred Sword Mountain: Stardust's Banquet",
+      "rarity": 88,
+      "aliases": [
+        "Reikenzan",
+        "Reikenzan: Hoshikuzu-tachi no Utage"
+      ]
+    },
+    {
+      "name": "Mujaki no Rakuen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Murder",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Musasi-no",
+      "rarity": 88,
+      "aliases": [
+        "Musashino"
+      ]
+    },
+    {
+      "name": "Mushroom Family",
+      "rarity": 88,
+      "aliases": [
+        "Nameko-ke no Ichizoku"
+      ]
+    },
+    {
+      "name": "Muteki Kanban Musume",
+      "rarity": 88,
+      "aliases": [
+        "Ramen Fighter Miki"
+      ]
+    },
+    {
+      "name": "Muteking the Dancing Hero",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "My Big Sister Arrived",
+      "rarity": 88,
+      "aliases": [
+        "Onee-chan ga Kita"
+      ]
+    },
+    {
+      "name": "My Bride is a Mermaid",
+      "rarity": 88,
+      "aliases": [
+        "Seto no Hanayome (SNH)"
+      ]
+    },
+    {
+      "name": "My Clueless First Friend",
+      "rarity": 88,
+      "aliases": [
+        "Jijou o Shiranai Tenkousei ga Guigui Kuru.",
+        "Meu Primeiro Amigo é um Tapado",
+        "Mon amie des ténèbres"
+      ]
+    },
+    {
+      "name": "My Daddy Long Legs",
+      "rarity": 88,
+      "aliases": [
+        "Das Geheimnis von Daddy Langbein",
+        "Hosszúlábú apu",
+        "Judy ve Uzunbacak",
+        "O Papá das Pernas Altas",
+        "Papa Gambalunga",
+        "Papa longues jambes",
+        "Papá piernas largas",
+        "Setä Pitkäsääri",
+        "Tajemniczy Opiekun",
+        "Táta Sekáč",
+        "Watashi no Ashinaga Ojisan"
+      ]
+    },
+    {
+      "name": "My Dress-Up Darling",
+      "rarity": 88,
+      "aliases": [
+        "Sono Kisekae Ningyou wa Koi o Suru"
+      ]
+    },
+    {
+      "name": "My First Girlfriend is a Gal",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "My Girlfriend and Childhood Friend Fight Too Much",
+      "rarity": 88,
+      "aliases": [
+        "Ore no Kanojo to Osananajimi ga Shuraba Sugiru",
+        "Oreshura"
+      ]
+    },
+    {
+      "name": "My Girlfriend is Shobitch",
+      "rarity": 88,
+      "aliases": [
+        "Boku no Kanojo ga Majimesugiru Sho-Bicchi na Ken"
+      ]
+    },
+    {
+      "name": "My Girlfriend Is ShoBitch OVA",
+      "rarity": 88,
+      "aliases": [
+        "Boku no Kanojo ga Majimesugiru Sho-bitch na Ken OVA"
+      ]
+    },
+    {
+      "name": "My Life After I Became a Dummy Head Microphone One Morning",
+      "rarity": 88,
+      "aliases": [
+        "Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei",
+        "Aru Asa Dummy Head Mike ni Natte Ita Ore-kun no Jinsei",
+        "He renacido como un micrófono en forma de cabeza",
+        "My Life After I Became a Dummy Head Mic One Morning",
+        "My Life After Waking Up as a Dummy Head Microphone",
+        "Yuri no Aida ni Hasamareru Aru Asa Dummy Head Mike ni Natte Ita Ore-kun no Jinsei"
+      ]
+    },
+    {
+      "name": "My Life as Inukai-san's Dog",
+      "rarity": 88,
+      "aliases": [
+        "Inu ni Nattara Suki na Hito ni Hirowareta",
+        "La mia padroncina Inukai - Una volta diventato un cane, sono stato adottato dalla persona di cui sono innamorato"
+      ]
+    },
+    {
+      "name": "My Little Monster",
+      "rarity": 88,
+      "aliases": [
+        "Tonari no Kaibutsu-kun"
+      ]
+    },
+    {
+      "name": "My Little Sister Can't Be This Cute",
+      "rarity": 88,
+      "aliases": [
+        "Ore no Imoto ga Konna ni Kawaii Wake ga Nai (saison 1)",
+        "Ore no Imouto ga Konnani Kawaii Wake ga Nai (Oreimo)",
+        "Oreimo"
+      ]
+    },
+    {
+      "name": "My Little Sister Can't Be This Cute 2",
+      "rarity": 88,
+      "aliases": [
+        "Ore no Imouto ga Konna ni Kawaii Wake ga Nai 2",
+        "Ore no Imouto ga Konnani Kawaii Wake ga Nai. (saison 2)",
+        "OreImo 2"
+      ]
+    },
+    {
+      "name": "My Love Story With Yamada-kun at Lv999",
+      "rarity": 88,
+      "aliases": [
+        "Minha História de Amor com Yamada-kun Nível 999",
+        "Mon histoire d`amour avec Yamada à Lv999",
+        "Yamada-kun to Lv999 no Koi o Suru",
+        "Моя любовь к Ямаде 999 уровня"
+      ]
+    },
+    {
+      "name": "My Love Story!!",
+      "rarity": 88,
+      "aliases": [
+        "Mijn Verhaal!!",
+        "Mon histoire",
+        "Ore Monogatari"
+      ]
+    },
+    {
+      "name": "My Master Has No Tail",
+      "rarity": 88,
+      "aliases": [
+        "La mia maestra non mostra la coda",
+        "Uchi no Shishou wa Shippo ga Nai"
+      ]
+    },
+    {
+      "name": "My Mental Multiple-Choice Power Is Completely Ruining My School Romantic Comedy",
+      "rarity": 88,
+      "aliases": [
+        "NouKome"
+      ]
+    },
+    {
+      "name": "My Neighbors the Yamadas",
+      "rarity": 88,
+      "aliases": [
+        "A Família Yamada",
+        "A Yamada család",
+        "Familia Yamada",
+        "Familie Yamada - Meine verrückten Nachbarn",
+        "Gia đình nhà Yamada",
+        "Houhokekyo Tonari no Yamada kun",
+        "I miei vicini Yamada",
+        "Mes voisins les Yamada",
+        "Meus Vizinhos os Yamada",
+        "Mina grannar Yamadas",
+        "Mine naboer Yamada",
+        "Mine naboer Yamadaerne",
+        "Minu naabrid Yamadad",
+        "Mis Vecinos los Yamada",
+        "Naapurini Yamadat",
+        "Naši sousedé Jamadovi",
+        "Rodzinka Yamadów",
+        "Yamada Ailesi"
+      ]
+    },
+    {
+      "name": "My Next Life as a Villainess: All Routes Lead to Doom!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "My Next Life as a Villainess: All Routes Lead to Doom! (2021)",
+      "rarity": 88,
+      "aliases": [
+        "My Next Life as a Villainess 2"
+      ]
+    },
+    {
+      "name": "My One-Hit Kill Sister",
+      "rarity": 88,
+      "aliases": [
+        "Isekai One Turn Kill Nee-san: Ane Douhan no Isekai Seikatsu Hajimemashita",
+        "Isekai One Turn Kill Neesan",
+        "Minha Mana Apelona"
+      ]
+    },
+    {
+      "name": "My Roomie is a Dino - Gal & Dino",
+      "rarity": 88,
+      "aliases": [
+        "Gal & Dino",
+        "Gal to Kyouryuu",
+        "Gal to Kyōryū",
+        "Gyaru to Kyouryuu"
+      ]
+    },
+    {
+      "name": "My Roommate is a Cat",
+      "rarity": 88,
+      "aliases": [
+        "Doukyonin wa Hiza Tokidoki Atama no Ue"
+      ]
+    },
+    {
+      "name": "My Senpai Is Annoying",
+      "rarity": 88,
+      "aliases": [
+        "Senpai ga Uzai Kouhai no Hanashi"
+      ]
+    },
+    {
+      "name": "My Sister, My Writer",
+      "rarity": 88,
+      "aliases": [
+        "Ore ga Suki na no wa Imouto Dakedo Imouto ja Nai"
+      ]
+    },
+    {
+      "name": "My Stepmom's Daughter is My Ex",
+      "rarity": 88,
+      "aliases": [
+        "Mamahaha no Tsurego ga Motokano Datta"
+      ]
+    },
+    {
+      "name": "My Sweet Tyrant",
+      "rarity": 88,
+      "aliases": [
+        "Akkun and His Girlfriend",
+        "Akkun to Kanojo"
+      ]
+    },
+    {
+      "name": "My Teacher, Mr. T",
+      "rarity": 88,
+      "aliases": [
+        "T-sensei"
+      ]
+    },
+    {
+      "name": "My Two-Faced Little Sister",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "My Two-Faced Little Sister S2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "My Wife is a Magical Girl",
+      "rarity": 88,
+      "aliases": [
+        "Madam is a Magical Girl / Bewitched Agnes",
+        "Okusama wa Mahou Shoujo"
+      ]
+    },
+    {
+      "name": "My Wife Is the Student Council President OAD",
+      "rarity": 88,
+      "aliases": [
+        "Okusama ga Seitokaichou OAD"
+      ]
+    },
+    {
+      "name": "My Wife is the Student Council President!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "My Wife is the Student Council President! Plus!",
+      "rarity": 88,
+      "aliases": [
+        "Okusama ga Seito Kaichou plus"
+      ]
+    },
+    {
+      "name": "My youth romantic comedy is wrong as I expected (OVA)",
+      "rarity": 88,
+      "aliases": [
+        "My Teen Romantic Comedy: SNAFU - There`s No Choice but to Wish Them Happiness Right Here as They Arrive at Their Destiny",
+        "Yahari Ore no Seishun Lovecome wa Machigatte Iru. Kochira to Shite mo Karera Kanojora no Yukusue ni Sachi Ookaran Koto o Negawazaru o Enai.",
+        "Yahari Ore no Seishun Lovecome wa Machigatte Iru. OVA"
+      ]
+    },
+    {
+      "name": "My Youth Romantic Comedy is Wrong as I Expected.",
+      "rarity": 88,
+      "aliases": [
+        "My Teen Romantic Comedy SNAFU"
+      ]
+    },
+    {
+      "name": "My Youth Romantic Comedy is Wrong as I Expected. Continued",
+      "rarity": 88,
+      "aliases": [
+        "My Teen Romantic Comedy SNAFU TOO!",
+        "Oregairu 2",
+        "Yahari Ore no Seishun Love Comedy wa Machigatteiru. Zoku",
+        "Yahari Ore no Seishun LoveCome wa Machigatte Iru. Zoku"
+      ]
+    },
+    {
+      "name": "My Youth Romantic Comedy Is Wrong, As I Expected  2016",
+      "rarity": 88,
+      "aliases": [
+        "My Teen Romantic Comedy: SNAFU Too! - Undoubtedly, Girls Are Made of Sugar, Spice, and Everything Nice",
+        "Yahari Ore no Seishun LoveCome wa Machigatte Iru. 2016",
+        "Yahari Ore no Seishun Lovecome wa Machigatte Iru. Zoku: Kitto, Onnanoko wa Osatou to Spice to Suteki na Nanika de Dekite Iru."
+      ]
+    },
+    {
+      "name": "Mysterious Girlfriend X",
+      "rarity": 88,
+      "aliases": [
+        "Nazo no Kanojo X"
+      ]
+    },
+    {
+      "name": "Mysterious Joker",
+      "rarity": 88,
+      "aliases": [
+        "Kaito Joker"
+      ]
+    },
+    {
+      "name": "Mysterious Joker 4",
+      "rarity": 88,
+      "aliases": [
+        "Kaito Joker 4"
+      ]
+    },
+    {
+      "name": "Mysterious Magic Fun Fun Pharmacy",
+      "rarity": 88,
+      "aliases": [
+        "Fushigi Mahou Fan Fan Pharmacy",
+        "Fushigi Mahou Fun Fun Pharmacy",
+        "Mysterious Magic Fan Fan Pharmacy"
+      ]
+    },
+    {
+      "name": "Mysterious Thief Saint Tail",
+      "rarity": 88,
+      "aliases": [
+        "A Ladra Meimi",
+        "Kaitou Saint Tail",
+        "Lisa e Seya un solo cuore per lo stesso segreto",
+        "Saint Tail"
+      ]
+    },
+    {
+      "name": "Nadia: Secret of Blue Water - Omake",
+      "rarity": 88,
+      "aliases": [
+        "Nadia Omake"
+      ]
+    },
+    {
+      "name": "Naisen!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "NAKAIMO - My little sister is among them!",
+      "rarity": 88,
+      "aliases": [
+        "Kono Naka ni Hitori Imouto ga Iru",
+        "Nakaimo - My Sister is Among Them!"
+      ]
+    },
+    {
+      "name": "NAKAIMO - My Little Sister Is Among Them! OVA",
+      "rarity": 88,
+      "aliases": [
+        "Kono Naka ni Hitori Imouto ga Iru OVA"
+      ]
+    },
+    {
+      "name": "Namakemono Is Watching",
+      "rarity": 88,
+      "aliases": [
+        "Namakemono ga Miteta"
+      ]
+    },
+    {
+      "name": "Namakura Gatana",
+      "rarity": 88,
+      "aliases": [
+        "Nakamura Gatana",
+        "Namakura Gatana: Hanawa Hekonai Meitou no Maki"
+      ]
+    },
+    {
+      "name": "Nameko: Sekai no Tomodachi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Namiuchigiwa no Muromi-san",
+      "rarity": 88,
+      "aliases": [
+        "Muromi-san"
+      ]
+    },
+    {
+      "name": "Namiuchigiwa no Muromi-san OAD",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nana the Supergirl",
+      "rarity": 88,
+      "aliases": [
+        "Nanako Esu-ou-esu",
+        "Nanako SOS",
+        "Nanà Supergirl",
+        "Supernana"
+      ]
+    },
+    {
+      "name": "Nana to Kaoru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nanaka 6-17",
+      "rarity": 88,
+      "aliases": [
+        "Nanaka: ma quanti anni hai?"
+      ]
+    },
+    {
+      "name": "Nanami-Chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nanana's Buried Treasure",
+      "rarity": 88,
+      "aliases": [
+        "Ryuugajou Nanana no Maizoukin (2014)"
+      ]
+    },
+    {
+      "name": "Nanbaka - The Numbers",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nar Doma",
+      "rarity": 88,
+      "aliases": [
+        "NaruDoma"
+      ]
+    },
+    {
+      "name": "Narue no Sekai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Natsu no Arashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Natsu no Arashi 2",
+      "rarity": 88,
+      "aliases": [
+        "Natsu no Arashi 2nd",
+        "Natsu no Arashi ~Akinaichuu~",
+        "Natsu no Arashi! Akinaichu"
+      ]
+    },
+    {
+      "name": "Natsume's Book of Friends",
+      "rarity": 30,
+      "aliases": [
+        "Le Pacte des Yōkai",
+        "Natsume Yuujinchou",
+        "Natsume Yūjinchō"
+      ]
+    },
+    {
+      "name": "Natsume's Book of Friends 2",
+      "rarity": 88,
+      "aliases": [
+        "Zoku Natsume Yuujinchou",
+        "Zoku Natsume Yūjinchō"
+      ]
+    },
+    {
+      "name": "Natsume's Book of Friends 3",
+      "rarity": 88,
+      "aliases": [
+        "Natsume Yuujinchou San",
+        "Natsume Yūjinchō San"
+      ]
+    },
+    {
+      "name": "Natsume's Book of Friends 4",
+      "rarity": 88,
+      "aliases": [
+        "Natsume Yuujinchou Shi",
+        "Natsume Yūjinchō Shi"
+      ]
+    },
+    {
+      "name": "Natsume's Book of Friends Go",
+      "rarity": 88,
+      "aliases": [
+        "Natsume Yujin-cho Go",
+        "Natsume Yuujinchou Go"
+      ]
+    },
+    {
+      "name": "Natsume's Book of Friends LaLa Special: Nyanko-Sensei and First Errand",
+      "rarity": 88,
+      "aliases": [
+        "Natsume Yuujinchou OAV",
+        "Natsume Yūjinchō: Nyanko-sensei to hajimete no otsukai"
+      ]
+    },
+    {
+      "name": "Natsume's Book of Friends Six",
+      "rarity": 88,
+      "aliases": [
+        "Natsume Yujin-cho Roku",
+        "Natsume Yuujinchou Roku"
+      ]
+    },
+    {
+      "name": "Natsume's Book of Friends the Movie: Ephemeral Bond",
+      "rarity": 88,
+      "aliases": [
+        "Gekijouban Natsume Yuujinchou",
+        "Gekijouban Natsume Yuujinchou: Utsusemi ni Musubu",
+        "Natsume Yujin-Cho the Movie: Ephemeral Bond",
+        "Natsume Yuujinchou: Utsusemi ni Musubu"
+      ]
+    },
+    {
+      "name": "Natsume's Book of Friends: The Waking Rock and the Strange Visitor",
+      "rarity": 88,
+      "aliases": [
+        "Natsume Yuujinchou Ishi Okoshi to Ayashiki Raihousha",
+        "Natsume Yūjinchō: Ishi Okoshi to Ayashiki Raihousha"
+      ]
+    },
+    {
+      "name": "Negibouzu no Asatarou",
+      "rarity": 88,
+      "aliases": [
+        "Asataro el Samurai Cebolla"
+      ]
+    },
+    {
+      "name": "Negima!?",
+      "rarity": 88,
+      "aliases": [
+        "Magister Negi Magi Negima!?",
+        "Magister Negi Magi Neo",
+        "Shin Negima!?"
+      ]
+    },
+    {
+      "name": "Neighborhood Story",
+      "rarity": 88,
+      "aliases": [
+        "Curiosando nei Cortili del Cuore",
+        "Gokinjo Monogatari"
+      ]
+    },
+    {
+      "name": "Neko Neko Fantasia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Neko Neko Nihonshi film",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Neko Neko Nihonshi: Ryouma no Hachamecha Time Travel ze yo!",
+        "Neko Neko Nihonshi: Ryoma no Hachamecha Time Travel ze yo!"
+      ]
+    },
+    {
+      "name": "Neko no Rob",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Neko no Rob 2017",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nekomonogatari (Black): Tsubasa Family",
+      "rarity": 88,
+      "aliases": [
+        "Nekomonogatari (Black)"
+      ]
+    },
+    {
+      "name": "Nekopara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nekopara Koneko no Hi no Yakusoku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nekopara TV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nekota no Koto ga Ki ni Natte Shikatanai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nerima Daikon Brothers",
+      "rarity": 88,
+      "aliases": [
+        "Nerimai Retkes Bratyók"
+      ]
+    },
+    {
+      "name": "Net Ghost Pipopa",
+      "rarity": 88,
+      "aliases": [
+        "Netto Gosuto PiPoPa",
+        "Pipopa - I folletti del Web",
+        "Web Ghost PiPoPa"
+      ]
+    },
+    {
+      "name": "Netrun-mon The Movie",
+      "rarity": 88,
+      "aliases": [
+        "Netrun-mon The Movie 1: Net no Sumi de Blog to Sakebu"
+      ]
+    },
+    {
+      "name": "New Angel",
+      "rarity": 88,
+      "aliases": [
+        "Shin Angel"
+      ]
+    },
+    {
+      "name": "New Don Chuck Stories",
+      "rarity": 88,
+      "aliases": [
+        "Chuck, der schlaue Biber (2. Staffel)",
+        "Don Chuck Story",
+        "Le petit Castor (suite)",
+        "Shin Don Chuck Monogatari"
+      ]
+    },
+    {
+      "name": "New Dr. Slump Special 1",
+      "rarity": 88,
+      "aliases": [
+        "Doctor Slump Special 1"
+      ]
+    },
+    {
+      "name": "New Dr. Slump Special 2",
+      "rarity": 88,
+      "aliases": [
+        "Doctor Slump Special 2"
+      ]
+    },
+    {
+      "name": "New Frog With Guts!",
+      "rarity": 88,
+      "aliases": [
+        "Shin Dokonjou Gaeru",
+        "The Gutsy Frog 2"
+      ]
+    },
+    {
+      "name": "New Game!",
+      "rarity": 30,
+      "aliases": [
+        "Nyuu Geimu"
+      ]
+    },
+    {
+      "name": "New Kimagure Orange Road: Summer's Beginning",
+      "rarity": 88,
+      "aliases": [
+        "Kimagure Orange Road 2 - E poi... l'Inizio di Quella Estate",
+        "Max & compagnie - Cet été là",
+        "Shin Kimagure Orange Road",
+        "Shin Kimagure Orange Road - ... e poi l`inizio di quell`estate...",
+        "Shin Kimagure Orange Road: Soshite, Ano Natsu no Hajimari"
+      ]
+    },
+    {
+      "name": "New Q-Taro the Ghost",
+      "rarity": 88,
+      "aliases": [
+        "Q-Tarou 1971",
+        "Shin Obake no Q-Tarou"
+      ]
+    },
+    {
+      "name": "NieA_7",
+      "rarity": 88,
+      "aliases": [
+        "Nia Anda Sebun",
+        "NieA Under 7"
+      ]
+    },
+    {
+      "name": "Nights with a Cat",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nijiyon Animation",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ninja Box",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ninja Box 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ninja Fireball in Edo",
+      "rarity": 88,
+      "aliases": [
+        "Ninjutsu Hinotama Kozo",
+        "Ninjutsu Hinotama Kozou: Edo no Maki",
+        "Ninjutsu hinotama kozo: Edo no maki"
+      ]
+    },
+    {
+      "name": "Ninja Nonsense: The Legend of Shinobu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nisekoi 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nisekoi: OAD",
+      "rarity": 88,
+      "aliases": [
+        "Nisekoi OAD 2016"
+      ]
+    },
+    {
+      "name": "Nisemonogatari",
+      "rarity": 88,
+      "aliases": [
+        "Nisemonogatari (Histoires d`Imposture)"
+      ]
+    },
+    {
+      "name": "No Doubt In Us",
+      "rarity": 88,
+      "aliases": [
+        "Liang Bu Yi"
+      ]
+    },
+    {
+      "name": "No Game No Life",
+      "rarity": 88,
+      "aliases": [
+        "Nougeemu Nouraifu"
+      ]
+    },
+    {
+      "name": "No Matter How You Think About It It's Your Fault I'm Not Popular!",
+      "rarity": 88,
+      "aliases": [
+        "It's Not My Fault That I'm Not Popular!",
+        "Kétség sincs afelől, hogy miattatok nem vagyok népszerű!",
+        "Watamote",
+        "Watamote: No Matter How I Look at It, It`s You Guys` Fault I`m Not Popular!",
+        "Watashi ga Motenai no wa Dou Kangaetemo Omaera ga Warui! (Watamote)"
+      ]
+    },
+    {
+      "name": "No Matter How You Think About It It's Your Fault I'm Not Popular! OAD",
+      "rarity": 88,
+      "aliases": [
+        "It's Not My Fault I'm Not Popular! OVA",
+        "WataMote OAD",
+        "Watashi ga Motenai no wa Dou Kangaete mo Omaera ga Warui!: Motenai shi, Nazo Meite Miru"
+      ]
+    },
+    {
+      "name": "Nobunaga Teacher's Young Bride",
+      "rarity": 88,
+      "aliases": [
+        "La Novia del Maestro Nobunaga",
+        "Mr. Nobunaga's Young Bride",
+        "Nobunaga-sensei no Osanazuma"
+      ]
+    },
+    {
+      "name": "Nodame Cantabile",
+      "rarity": 88,
+      "aliases": [
+        "Nodame Kantaabire"
+      ]
+    },
+    {
+      "name": "Nodame Cantabile (OAV)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nodame Cantabile - Mine and Kiyora's Reunion",
+      "rarity": 88,
+      "aliases": [
+        "Nodame Cantabile - Mine to Kiyora no saikai"
+      ]
+    },
+    {
+      "name": "Nodame Cantabile Special Lesson",
+      "rarity": 88,
+      "aliases": [
+        "Nodame Cantabile - Nodame and Chiaki Summer Tales"
+      ]
+    },
+    {
+      "name": "Nodame Cantabile: Finale",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nodame Cantabile: Paris Chapter",
+      "rarity": 88,
+      "aliases": [
+        "Nodame Cantabile Paris-Hen"
+      ]
+    },
+    {
+      "name": "Nogizaka Haruka no Himitsu: Finale",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Non Non Biyori",
+      "rarity": 10,
+      "aliases": []
+    },
+    {
+      "name": "Non Non Biyori Nonstop",
+      "rarity": 88,
+      "aliases": [
+        "Non Non Biyori 3",
+        "Non Non Biyori Nonsutoppu"
+      ]
+    },
+    {
+      "name": "Non Non Biyori Nonstop (OVA)",
+      "rarity": 88,
+      "aliases": [
+        "Non Non Biyori Nonstop: Bukatsu o Ganbatta"
+      ]
+    },
+    {
+      "name": "Non Non Biyori OAV",
+      "rarity": 88,
+      "aliases": [
+        "Non Non Biyori OVA"
+      ]
+    },
+    {
+      "name": "Non Non Biyori Repeat",
+      "rarity": 88,
+      "aliases": [
+        "Non Non Biyori 2",
+        "Non Non Biyori Ripiito"
+      ]
+    },
+    {
+      "name": "Non Non Biyori Vacation",
+      "rarity": 88,
+      "aliases": [
+        "Non Non Biyori Movie"
+      ]
+    },
+    {
+      "name": "Nora, Princess, and Stray Cat",
+      "rarity": 88,
+      "aliases": [
+        "Nora to Oujo to Noraneko Haato",
+        "Nora to Oujo to Noraneko Heart"
+      ]
+    },
+    {
+      "name": "Noramimi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Noramimi 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "NoRin - No-Rin",
+      "rarity": 88,
+      "aliases": [
+        "No-Rin",
+        "Nourin"
+      ]
+    },
+    {
+      "name": "Normal High School Girls Tried Being Local Idols",
+      "rarity": 88,
+      "aliases": [
+        "LocoDol"
+      ]
+    },
+    {
+      "name": "NouCome",
+      "rarity": 88,
+      "aliases": [
+        "Ore no Nounai Sentakushi ga, Gakuen Love Comedy wo Zenryoku de Jama Shiteiru"
+      ]
+    },
+    {
+      "name": "NouCome OVA",
+      "rarity": 88,
+      "aliases": [
+        "NouKome OVA"
+      ]
+    },
+    {
+      "name": "Nozo x Kimi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Null & Peta",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nurse Witch Komugi R",
+      "rarity": 88,
+      "aliases": [
+        "Naasu Witchi Komugi-chan R",
+        "Nurse Witch Komugi-chan R"
+      ]
+    },
+    {
+      "name": "Nurse Witch Komugi-chan Magikarte",
+      "rarity": 88,
+      "aliases": [
+        "Naasu Witchi Komugi-chan Majikarute",
+        "Nurse Witch Komugi"
+      ]
+    },
+    {
+      "name": "Nyanko Days",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "NyanKoi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nyanpire the Animation",
+      "rarity": 88,
+      "aliases": [
+        "Nyanpire"
+      ]
+    },
+    {
+      "name": "Nyanpuku Nyaruma",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nyarko-san: Another Crawling Chaos",
+      "rarity": 88,
+      "aliases": [
+        "Haiyore Nyaruko-san",
+        "Nyaruko: Crawling With Love"
+      ]
+    },
+    {
+      "name": "Nyaruko W",
+      "rarity": 88,
+      "aliases": [
+        "Haiyore Nyaruko san W",
+        "Nyaruko: Crawling with Love! (2)"
+      ]
+    },
+    {
+      "name": "Nyoroon Churuya-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nyuru Nyuru!! Kakusen-kun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "O Maidens in Your Savage Season",
+      "rarity": 88,
+      "aliases": [
+        "Araburu Kisetsu no Otome-domo yo."
+      ]
+    },
+    {
+      "name": "Obake no Q-Tarou (1985)",
+      "rarity": 88,
+      "aliases": [
+        "Q-Tarou 1985"
+      ]
+    },
+    {
+      "name": "Ocean Waves",
+      "rarity": 88,
+      "aliases": [
+        "Si sente il mare"
+      ]
+    },
+    {
+      "name": "Ochamegami Monogatari - Colocolo Polon",
+      "rarity": 88,
+      "aliases": [
+        "C'era una volta Pollon",
+        "La petite Olympe et les dieux",
+        "Little Pollon",
+        "Ochamegami Monogatari Korokoro Polon",
+        "Ochamegami Monogatari: Korokoro Pollon",
+        "Pollon"
+      ]
+    },
+    {
+      "name": "Oda Cinnamon Nobunaga",
+      "rarity": 88,
+      "aliases": [
+        "Oda Shinamon Nobunaga"
+      ]
+    },
+    {
+      "name": "Oden-kun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Odoru Mowai kun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Oh My Goddess!",
+      "rarity": 88,
+      "aliases": [
+        "Oh, Mia Dea!"
+      ]
+    },
+    {
+      "name": "Oh, Suddenly Egyptian God",
+      "rarity": 88,
+      "aliases": [
+        "Toutotsu ni Egypt Shin"
+      ]
+    },
+    {
+      "name": "Oh, Suddenly Egyptian God 2",
+      "rarity": 88,
+      "aliases": [
+        "Oh, Suddenly Egyptian God Season 2",
+        "Toutotsu ni Egypt Shin 2"
+      ]
+    },
+    {
+      "name": "Ohiru no Shocker-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ojamajo Doremi # Movie: Pop and the Magical Cursed Rose",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Ojamajo Doremi #",
+        "Magica Doremì - Il cuore delle streghe",
+        "Ojamajo Doremi Sharp Movie"
+      ]
+    },
+    {
+      "name": "Ojamajo Doremi: Owarai Gekijou",
+      "rarity": 88,
+      "aliases": [
+        "Ojamajo Doremi: Owarai Gekijō"
+      ]
+    },
+    {
+      "name": "Ojisan and Marshmallow",
+      "rarity": 88,
+      "aliases": [
+        "Ojisan to Marshmallow"
+      ]
+    },
+    {
+      "name": "Okojo-san's Happy Apartment",
+      "rarity": 88,
+      "aliases": [
+        "Shiawase Sou no Okojo-san"
+      ]
+    },
+    {
+      "name": "Okoshiyasu Chitose chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Okusama wa Joshikousei",
+      "rarity": 88,
+      "aliases": [
+        "My Wife is a High School Girl",
+        "Oku-sama wa Joshi Kousei / Okusama wa Joshikousei",
+        "Okusama wa Joshikousei (2005)"
+      ]
+    },
+    {
+      "name": "Omishi Magical Theater: Risky Safety",
+      "rarity": 88,
+      "aliases": [
+        "Omishi Mahou Gekijou Risky Safety",
+        "Omishi Mahou Gekijou Risukii☆Serafi"
+      ]
+    },
+    {
+      "name": "One Pound Gospel",
+      "rarity": 88,
+      "aliases": [
+        "Ichi Pound no Fukuin"
+      ]
+    },
+    {
+      "name": "One Room 2",
+      "rarity": 88,
+      "aliases": [
+        "One Room: Second Season"
+      ]
+    },
+    {
+      "name": "One: Kagayaku Kisetsu e",
+      "rarity": 88,
+      "aliases": [
+        "One"
+      ]
+    },
+    {
+      "name": "Onegai my Melody",
+      "rarity": 88,
+      "aliases": [
+        "My Melody",
+        "My Melody - Sogni di magia",
+        "Please My Melody"
+      ]
+    },
+    {
+      "name": "Onegai my Melody - Kuru Kuru Shuffle!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Onegai Twins",
+      "rarity": 88,
+      "aliases": [
+        "Onegai Tsuinzu",
+        "Please Twins"
+      ]
+    },
+    {
+      "name": "Oniichan Dakedo Ai Sae Areba Kankeinai yo ne",
+      "rarity": 88,
+      "aliases": [
+        "OniAi"
+      ]
+    },
+    {
+      "name": "Oniku Daisuki! Zeushi-kun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Onimai: I'm Now Your Sister!",
+      "rarity": 88,
+      "aliases": [
+        "ONIMAI: Ab sofort Schwester!",
+        "ONIMAI: Giờ Anh Là Chị Gái Em!",
+        "ONIMAI: Sekarang Aku Kakak Perempuanmu!",
+        "Onii-chan wa Oshimai"
+      ]
+    },
+    {
+      "name": "Onipan!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Onizushi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ontama!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Onyankopon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Oosaka Okan",
+      "rarity": 88,
+      "aliases": [
+        "Boku no Imouto wa \"Osaka Okan\"",
+        "Boku no Imouto wa Oosaka Okan",
+        "My Little Sister is an ＂Osaka Momma＂",
+        "Osaka Okan"
+      ]
+    },
+    {
+      "name": "Operation Han-Gyaku-Se Million Arthur",
+      "rarity": 88,
+      "aliases": [
+        "Million Arthur"
+      ]
+    },
+    {
+      "name": "Ore, Tsushima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Orenchi no Furo Jijo",
+      "rarity": 88,
+      "aliases": [
+        "Orenchi no Furo Jijou"
+      ]
+    },
+    {
+      "name": "Oresuki: Are You the Only One Who Loves Me?",
+      "rarity": 88,
+      "aliases": [
+        "Ore o Suki na no wa Omae dake ka yo",
+        "Ore wo Suki Nano wa Omae dake ka yo"
+      ]
+    },
+    {
+      "name": "Oruchuban Ebichu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Osamake: Romcom Where the Childhood Friend Won't Lose",
+      "rarity": 88,
+      "aliases": [
+        "Osamake",
+        "Osananajimi ga Zettai ni Makenai Love Come",
+        "Osananajimi ga Zettai ni Makenai Rabukome"
+      ]
+    },
+    {
+      "name": "Oshiete Hokusai! The Animation",
+      "rarity": 88,
+      "aliases": [
+        "Oshiete Hokusai"
+      ]
+    },
+    {
+      "name": "Osomatsu-kun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Osomatsu-kun (1988)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Osomatsu-san (2017)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Osomatsu-san 2nd Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Otaku Elf",
+      "rarity": 88,
+      "aliases": [
+        "Edomae Elf",
+        "Edomae Erufu"
+      ]
+    },
+    {
+      "name": "Otaku ni Koi wa Muzukashii OAD",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Otaku no Video",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "othersome Witch Doremi Se-cr-et",
+      "rarity": 88,
+      "aliases": [
+        "Magica magica Doremi",
+        "Ojamajo Doremi Na-i-sho",
+        "Ojamajo Doremi OAV"
+      ]
+    },
+    {
+      "name": "Otome wa Boku ni Koishiteru",
+      "rarity": 88,
+      "aliases": [
+        "Otoboku: Maidens Are Falling for Me"
+      ]
+    },
+    {
+      "name": "Our Maid is Way Too Annoying!",
+      "rarity": 88,
+      "aliases": [
+        "Uchi no Maid ga Uzasugiru",
+        "UzaMaid!"
+      ]
+    },
+    {
+      "name": "Our sound",
+      "rarity": 88,
+      "aliases": [
+        "On Gaku : notre rock !",
+        "On-Gaku: Our Sound",
+        "OnGaku"
+      ]
+    },
+    {
+      "name": "Outbreak Company",
+      "rarity": 88,
+      "aliases": [
+        "Autobureiku Kanpanii: Moeru Shinryakusha"
+      ]
+    },
+    {
+      "name": "Outburst Dreamer Boys - Young Disease Outburst Boy",
+      "rarity": 88,
+      "aliases": [
+        "Chuubyou Gekihatsu Boy",
+        "Outburst Dreamer Boys"
+      ]
+    },
+    {
+      "name": "Owarimonogatari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Owarimonogatari Second Season",
+      "rarity": 88,
+      "aliases": [
+        "Owarimonogatari 2nd Season"
+      ]
+    },
+    {
+      "name": "Ox Tales",
+      "rarity": 88,
+      "aliases": [
+        "Boes",
+        "Bof !",
+        "Djurgården",
+        "Fantazoo",
+        "Gera Gera Booth Monogatari",
+        "O Bocas",
+        "Ollies total verrückte Farm",
+        "Olé Ollie",
+        "Opowieści Byczka",
+        "Ödön,az ökör"
+      ]
+    },
+    {
+      "name": "Ozmafia!!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pan de Peace!",
+      "rarity": 88,
+      "aliases": [
+        "Peace Through Bread!"
+      ]
+    },
+    {
+      "name": "Panda! Go Panda!",
+      "rarity": 88,
+      "aliases": [
+        "Die Abenteuer des kleinen Panda",
+        "Panda Kopanda",
+        "Panda Petit Panda",
+        "Suur panda ja väike panda"
+      ]
+    },
+    {
+      "name": "Panda! Go, Panda!: Rainy Day Circus",
+      "rarity": 88,
+      "aliases": [
+        "Die Abenteuer des kleinen Panda: Der Zirkus im Regen",
+        "Panda Kopanda 2",
+        "Panda Kopanda: Amefuri Circus no Maki",
+        "Panda Petit Panda (2e film)",
+        "Panda! Go, Panda! Il circo sotto la pioggia",
+        "Suur panda ja väike panda: tsirkus vihmas"
+      ]
+    },
+    {
+      "name": "Pandora Hearts",
+      "rarity": 88,
+      "aliases": [
+        "Pandora Haatsu"
+      ]
+    },
+    {
+      "name": "PaniPoni Dash!",
+      "rarity": 88,
+      "aliases": [
+        "Pani Poni Dasshu!"
+      ]
+    },
+    {
+      "name": "Panpaka Pants O New-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Papa to Kiss in the Dark",
+      "rarity": 88,
+      "aliases": [
+        "Kiss in the Dark",
+        "Papa to Kiss - Kiss in the Dark",
+        "Polibek v temnotách"
+      ]
+    },
+    {
+      "name": "Papuwa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Paradise Kiss",
+      "rarity": 88,
+      "aliases": [
+        "Paradaisu Kisu"
+      ]
+    },
+    {
+      "name": "Parallel World Pharmacy",
+      "rarity": 88,
+      "aliases": [
+        "Isekai Yakkyoku"
+      ]
+    },
+    {
+      "name": "PaRappa the Rapper",
+      "rarity": 88,
+      "aliases": [
+        "PJ Berri no Mogumogu Munyamunya",
+        "PJ Berry no Mogumogu Munyamunya"
+      ]
+    },
+    {
+      "name": "Passionate Human Face Dog: Life Is Movie",
+      "rarity": 88,
+      "aliases": [
+        "Nekketsu Jinmen Inu",
+        "Nekketsu Jinmen Inu: Life Is Movie",
+        "Nekketsu Jinmenken: Life Is Movie"
+      ]
+    },
+    {
+      "name": "Pataliro! Stardust Program",
+      "rarity": 88,
+      "aliases": [
+        "Patalliro Stardust Keikaku"
+      ]
+    },
+    {
+      "name": "Patalliro!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Peach Girl",
+      "rarity": 88,
+      "aliases": [
+        "Brzoskwinia",
+        "Peach Girl: Super Pop Love Hurricane",
+        "Piichi Gaaru"
+      ]
+    },
+    {
+      "name": "Peeping Life",
+      "rarity": 88,
+      "aliases": [
+        "Peeping Life - The Perfect Edition"
+      ]
+    },
+    {
+      "name": "Peeping Life TV",
+      "rarity": 88,
+      "aliases": [
+        "Peeping Life TV Season 1??"
+      ]
+    },
+    {
+      "name": "Peeping Life: We Are the Hero",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Penguin Musume Heart",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Perfect Girl Evolution",
+      "rarity": 88,
+      "aliases": [
+        "The Wallflower",
+        "Yamato Nadeshiko Shichi Henge"
+      ]
+    },
+    {
+      "name": "Perorich Toyama",
+      "rarity": 88,
+      "aliases": [
+        "Kaette Kite yoo Toyama kara"
+      ]
+    },
+    {
+      "name": "Peter Grill and the Philosopher's Time",
+      "rarity": 88,
+      "aliases": [
+        "Peter Grill to Kenja no Jikan"
+      ]
+    },
+    {
+      "name": "Peter Grill and the Philosopher's Time: Super Extra",
+      "rarity": 88,
+      "aliases": [
+        "Peter Grill to Kenja no Jikan Super Extra",
+        "피터 그릴과 현자의 시간: Super Extra"
+      ]
+    },
+    {
+      "name": "Peter Rabbit 2 The Runaway",
+      "rarity": 88,
+      "aliases": [
+        "Peter Rabbit 2 - Un birbante in fuga"
+      ]
+    },
+    {
+      "name": "Petit Eva - Evangelion@School",
+      "rarity": 55,
+      "aliases": [
+        "Puchi Eva"
+      ]
+    },
+    {
+      "name": "Petit Play It Cool, Guys",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Petite Princess Yucie",
+      "rarity": 88,
+      "aliases": [
+        "Pequeña Princesa Yucie",
+        "Petite Pri Yuushi",
+        "Puchi Puri Yuushi",
+        "Puchi Puri Yuushii"
+      ]
+    },
+    {
+      "name": "Petopeto-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Phantom of the Idol",
+      "rarity": 88,
+      "aliases": [
+        "Kami Kuzu Idol"
+      ]
+    },
+    {
+      "name": "Photon: The Idiot Adventures",
+      "rarity": 88,
+      "aliases": [
+        "Foton",
+        "Photon"
+      ]
+    },
+    {
+      "name": "Piacevole! My Italian Cooking",
+      "rarity": 88,
+      "aliases": [
+        "Piace Watashi no Italian",
+        "Piacevole",
+        "Piacevole: My Italian Dining"
+      ]
+    },
+    {
+      "name": "Picchipichi Shizuku-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pichu Bros. in Party Panic",
+      "rarity": 88,
+      "aliases": [
+        "Pichu & Pichu - Pokémon in festa",
+        "Pokemon - We are the Pichu Brothers GameCube"
+      ]
+    },
+    {
+      "name": "Pikachu Short 25",
+      "rarity": 88,
+      "aliases": [
+        "Pikachuu to Eevee Friends"
+      ]
+    },
+    {
+      "name": "Pikachu's Big Mysterious Adventure",
+      "rarity": 88,
+      "aliases": [
+        "Pokemon Pikachu no Fushigi na Fushigi na Daibouken"
+      ]
+    },
+    {
+      "name": "Pikachu's Great Sparkling Search!",
+      "rarity": 88,
+      "aliases": [
+        "Pikachu no Kirakira Daisousaku",
+        "Pikachu no Kirakira Daisōsaku!"
+      ]
+    },
+    {
+      "name": "Pikachu's Winter Vacation 2000",
+      "rarity": 88,
+      "aliases": [
+        "Pocket Monsters: Pikachu no Fuyuyasumi (2000)",
+        "Pokemon - Pikachu no Fuyuyasumi (2000)",
+        "Pokémon: Pikachun talvirieha 2"
+      ]
+    },
+    {
+      "name": "Pikachu's Winter Vacation 2001",
+      "rarity": 88,
+      "aliases": [
+        "Pichu to Pikachu no Fuyuyasumi",
+        "Pichu to Pikachu no Fuyuyasumi (2001)",
+        "Pokemon Pikachu no Fuyuyasumi 2001",
+        "Pokémon: Pikachun talvirieha 3"
+      ]
+    },
+    {
+      "name": "Pikotaro's LULLABY LA LA BY",
+      "rarity": 88,
+      "aliases": [
+        "Pikotarou no Lullaby Luullaby"
+      ]
+    },
+    {
+      "name": "Pikotaro's LULLABY LA LA BY (WEB)",
+      "rarity": 88,
+      "aliases": [
+        "Pikotarou no Lullaby Lullaby WEB"
+      ]
+    },
+    {
+      "name": "Ping Pong Club",
+      "rarity": 88,
+      "aliases": [
+        "Ike! Ina-chuu Takkyuubu"
+      ]
+    },
+    {
+      "name": "Pink Fruits Scandal",
+      "rarity": 88,
+      "aliases": [
+        "Cherry no Manma"
+      ]
+    },
+    {
+      "name": "Pita Ten",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Place to Place",
+      "rarity": 88,
+      "aliases": [
+        "Acchi Kocchi"
+      ]
+    },
+    {
+      "name": "Play It Cool, Guys",
+      "rarity": 88,
+      "aliases": [
+        "Cool Doji Danshi",
+        "Kuuru Doji Danshi"
+      ]
+    },
+    {
+      "name": "Playboy Bitch Club",
+      "rarity": 88,
+      "aliases": [
+        "Playboy Slut Club",
+        "Yarichin Bitch Bu"
+      ]
+    },
+    {
+      "name": "Ple Ple Pleiades: Clementine Toubou Hen",
+      "rarity": 88,
+      "aliases": [
+        "Overlord: Ple Ple Pleiadi 2"
+      ]
+    },
+    {
+      "name": "Please Take My Brother Away",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Please Teacher",
+      "rarity": 88,
+      "aliases": [
+        "Onegai Sensei",
+        "Onegai Teacher"
+      ]
+    },
+    {
+      "name": "Please Tell Me! Galko-chan",
+      "rarity": 88,
+      "aliases": [
+        "Oshiete Galko-chan",
+        "Oshiete! Gyaruko-chan"
+      ]
+    },
+    {
+      "name": "Please Tell Me! Galko-chan 2017",
+      "rarity": 88,
+      "aliases": [
+        "Galko-chan OVA",
+        "Please Tell Me! Galko-chan OVA"
+      ]
+    },
+    {
+      "name": "Poccolies LINE",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pochi and Invention: Pikachin-Kit",
+      "rarity": 88,
+      "aliases": [
+        "Pochitto Hatsumei Pikachin Kit"
+      ]
+    },
+    {
+      "name": "Poco's Udon World",
+      "rarity": 88,
+      "aliases": [
+        "Udon no Kuni no Kin-iro Kemari"
+      ]
+    },
+    {
+      "name": "Poka Poka Mori no Rascal",
+      "rarity": 88,
+      "aliases": [
+        "Rascal in the Snag Forest"
+      ]
+    },
+    {
+      "name": "Pokemon Movie 7 Extra",
+      "rarity": 55,
+      "aliases": [
+        "Pikachu's Summer Festival",
+        "Pokemon Pikachu 7"
+      ]
+    },
+    {
+      "name": "Pokemon Movie 8 Extra",
+      "rarity": 55,
+      "aliases": [
+        "Pikachu's Ghost Carnival",
+        "Pokemon Pikachu 8"
+      ]
+    },
+    {
+      "name": "Pokemon: Indigo League",
+      "rarity": 55,
+      "aliases": []
+    },
+    {
+      "name": "Pokémon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pokémon Pikachu no Fuyuyasumi 1999",
+      "rarity": 88,
+      "aliases": [
+        "Pikachu`s Winter Vacation (1999)",
+        "Pocket Monsters: Pikachu no Fuyuyasumi (1999)",
+        "Pokémon: Pikachun talvirieha"
+      ]
+    },
+    {
+      "name": "Polar Bear Cafe",
+      "rarity": 42,
+      "aliases": [
+        "Polar Bear's Cafe",
+        "Shirokuma Cafe"
+      ]
+    },
+    {
+      "name": "Polar Bear in Love",
+      "rarity": 88,
+      "aliases": [
+        "Koi Suru Shirokuma"
+      ]
+    },
+    {
+      "name": "Police in a Pod",
+      "rarity": 88,
+      "aliases": [
+        "Hakozume Kouban Joshi no Gyakushuu",
+        "Hakozume: Kōban Joshi no Gyakushū"
+      ]
+    },
+    {
+      "name": "Pom Poko",
+      "rarity": 88,
+      "aliases": [
+        "Cuộc chiến gấu mèo",
+        "Heisei Tanuki Gassen Ponpoko",
+        "La guerra de los mapaches",
+        "Pom Poko - A tanukik birodalma",
+        "Pom Poko: Meškėnų karas",
+        "Pom Poko: Pesukarude sõda",
+        "PomPoko: A Grande Batalha dos Guaxinins",
+        "Rakunların Savaşı",
+        "Szopy w natarciu"
+      ]
+    },
+    {
+      "name": "Pon Kotsuland Saga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pop Team Epic (2019)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pop Team Epic (2022)",
+      "rarity": 88,
+      "aliases": [
+        "Pop Team Epic Season 2"
+      ]
+    },
+    {
+      "name": "Pop Team Epic 2",
+      "rarity": 88,
+      "aliases": [
+        "Poputepipikku 2"
+      ]
+    },
+    {
+      "name": "Popotan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Potemayo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Poulette's Chair",
+      "rarity": 88,
+      "aliases": [
+        "Paulette no Isu"
+      ]
+    },
+    {
+      "name": "Power of the Heart",
+      "rarity": 88,
+      "aliases": [
+        "Kokoro no Chikara"
+      ]
+    },
+    {
+      "name": "Poyopoyo Kansatsu nikki",
+      "rarity": 88,
+      "aliases": [
+        "Poyopoyo"
+      ]
+    },
+    {
+      "name": "Pretear",
+      "rarity": 88,
+      "aliases": [
+        "Pretear - La Leggenda della Nuova Biancaneve",
+        "Shin Shirayuki-hime Densetsu Puriitia",
+        "Shin Shirayukihime Densetsu Pretear"
+      ]
+    },
+    {
+      "name": "Pretty Boy Detective Club",
+      "rarity": 88,
+      "aliases": [
+        "Bishounen Series",
+        "Bishōnen Series"
+      ]
+    },
+    {
+      "name": "Pretty Rhythm All Star Selection",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pretty Rhythm: Aurora Dream",
+      "rarity": 88,
+      "aliases": [
+        "Pretty Star - Sognando l'Aurora",
+        "Puriti Rizumu: Oorora Dorimu"
+      ]
+    },
+    {
+      "name": "Pretty Rhythm: Dear My Future",
+      "rarity": 88,
+      "aliases": [
+        "Puritii Rizumu: Dia Mai Fuyuuchaa"
+      ]
+    },
+    {
+      "name": "Pri Para - Puri Para",
+      "rarity": 88,
+      "aliases": [
+        "PriPara",
+        "PuriPara"
+      ]
+    },
+    {
+      "name": "Prince Mackaroo",
+      "rarity": 88,
+      "aliases": [
+        "Mack ma che principe sei",
+        "Ojarumaru"
+      ]
+    },
+    {
+      "name": "Princess Jellyfish",
+      "rarity": 88,
+      "aliases": [
+        "Kuragehime",
+        "Princezna Medúza"
+      ]
+    },
+    {
+      "name": "Princess Lover!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Princess Tutu",
+      "rarity": 88,
+      "aliases": [
+        "Purinsesu Chuchu"
+      ]
+    },
+    {
+      "name": "PriPara Idol Time",
+      "rarity": 88,
+      "aliases": [
+        "Aidoru Taimu Puripara",
+        "Idol Time PriPara"
+      ]
+    },
+    {
+      "name": "Prism Magical: Prism Generations!",
+      "rarity": 88,
+      "aliases": [
+        "PRISM Generations",
+        "Prism Mergical: Prism Generations!"
+      ]
+    },
+    {
+      "name": "Prison School OAD",
+      "rarity": 88,
+      "aliases": [
+        "Prison School: Mad Wax"
+      ]
+    },
+    {
+      "name": "Problem children are coming from another world, aren't they?",
+      "rarity": 88,
+      "aliases": [
+        "Mondai-Ji-tachi ga Isekai kara Kuru Sou Desu yo?"
+      ]
+    },
+    {
+      "name": "Professor Dan Petory's Blues",
+      "rarity": 88,
+      "aliases": [
+        "Dan Petory Kyoushu no Yuuutsu"
+      ]
+    },
+    {
+      "name": "Protective Charm Himari",
+      "rarity": 88,
+      "aliases": [
+        "Omamori Himari"
+      ]
+    },
+    {
+      "name": "Psychic Academy",
+      "rarity": 88,
+      "aliases": [
+        "Saikikku Akademii Oura Banshou"
+      ]
+    },
+    {
+      "name": "Puchim@s!! Petit Petit Idolm@ster 2018",
+      "rarity": 88,
+      "aliases": [
+        "Puchim@s!! Petit Petit Idolm@ster",
+        "Puchimas Petit Petit Idolmaster 2018",
+        "Puchimas!! Petit Petit Idolmaster"
+      ]
+    },
+    {
+      "name": "Puchimas! Petit Idolmaster",
+      "rarity": 88,
+      "aliases": [
+        "PUCHIM@S -Puchi Aidorumasutaa-"
+      ]
+    },
+    {
+      "name": "Puchimas!! Petit Idolm@ster",
+      "rarity": 88,
+      "aliases": [
+        "Puchimas Petit Idolmaster 2014"
+      ]
+    },
+    {
+      "name": "Puchimiku D4DJ Petit Mix",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Puella Magi Sonico Magika",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Shoujo Sonico Magika"
+      ]
+    },
+    {
+      "name": "Pugyuru TV",
+      "rarity": 88,
+      "aliases": [
+        "Pugyuru"
+      ]
+    },
+    {
+      "name": "PUI PUI",
+      "rarity": 88,
+      "aliases": [
+        "Pui Pui Molcar",
+        "Pui Pui Morukaa"
+      ]
+    },
+    {
+      "name": "Pui Pui Molcar: Driving School",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Punch Line",
+      "rarity": 88,
+      "aliases": [
+        "Línea Final",
+        "Panchi rain"
+      ]
+    },
+    {
+      "name": "Puni Puni Poemi",
+      "rarity": 88,
+      "aliases": [
+        "Puni Puni Poemy"
+      ]
+    },
+    {
+      "name": "Pupipo!",
+      "rarity": 88,
+      "aliases": [
+        "Pupipoo!"
+      ]
+    },
+    {
+      "name": "Push",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Puso Ni Comi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Puss 'n Boots",
+      "rarity": 88,
+      "aliases": [
+        "Batuotas katinas",
+        "Csizmás Kandúr",
+        "Der gestiefelte Kater",
+        "El Gato con Botas (1969)",
+        "Il Gatto con Gli Stivali",
+        "Kocour v botách",
+        "Kot w Butach (1969)",
+        "Le chat botté",
+        "Nagagutsu o Haita Neko",
+        "Nagagutsu wo Haita Neko",
+        "O Gato das Botas",
+        "The Wonderful World of Puss `N Boots"
+      ]
+    },
+    {
+      "name": "Puss-in-Boots: Travels Around the World in 80 Days",
+      "rarity": 88,
+      "aliases": [
+        "A Volta ao Mundo em 80 Dias do Gato das Botas",
+        "Batuoto katino kelionė aplink Pasaulį",
+        "Csizmás Kandúr: A Világ Körül",
+        "Der gestiefelte Kater reist um die Welt",
+        "Il gatto con gli stivali in giro per il mondo",
+        "Kocour v botách 2: Cesta kolem světa",
+        "La Vuelta al Mundo en 80 Dias por El Gato con Botas",
+        "Nagagutsu o Haita Neko: 80 Nichikan Sekai Isshuu",
+        "Nagagutsu wo Haita Neko 80 Nichikan Sekai Isshuu",
+        "Podróż Kota w Butach"
+      ]
+    },
+    {
+      "name": "Pyun Pyun Maru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Q-Taro the Ghost",
+      "rarity": 88,
+      "aliases": [
+        "Obake no Q-Tarou",
+        "Q-Tarou 1965"
+      ]
+    },
+    {
+      "name": "Quiz Magic Academy - The Original Animation",
+      "rarity": 88,
+      "aliases": [
+        "Quiz Magic Academy"
+      ]
+    },
+    {
+      "name": "Quiz Magic Academy - The Original Animation 2",
+      "rarity": 88,
+      "aliases": [
+        "Quiz Magic Academy II"
+      ]
+    },
+    {
+      "name": "Quiz Tokiko san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "R-15",
+      "rarity": 88,
+      "aliases": [
+        "Aarujuugo"
+      ]
+    },
+    {
+      "name": "R-15 OAD",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rail Wars!",
+      "rarity": 88,
+      "aliases": [
+        "Rail Wars! Nihon Kokuyuu Tetsudou Kouantai"
+      ]
+    },
+    {
+      "name": "Rainbow Days",
+      "rarity": 88,
+      "aliases": [
+        "Nijiiro Days OAD"
+      ]
+    },
+    {
+      "name": "Rainbow-Colored Prism Girl",
+      "rarity": 88,
+      "aliases": [
+        "Niji-iro Prism Girl"
+      ]
+    },
+    {
+      "name": "Rainy Cocoa",
+      "rarity": 88,
+      "aliases": [
+        "Ame-iro Cocoa"
+      ]
+    },
+    {
+      "name": "Rainy Cocoa 3",
+      "rarity": 88,
+      "aliases": [
+        "Ameiro Cocoa 3",
+        "Rainy Cocoa in Hawaii"
+      ]
+    },
+    {
+      "name": "Rainy Cocoa 4",
+      "rarity": 88,
+      "aliases": [
+        "Ame iro Cocoa 4"
+      ]
+    },
+    {
+      "name": "Rainy Cocoa sideG",
+      "rarity": 88,
+      "aliases": [
+        "Ame-iro Cocoa: Side G",
+        "Ameiro Cocoa 5",
+        "비색 코코아: Side G"
+      ]
+    },
+    {
+      "name": "Rainy Cocoa: Season 2",
+      "rarity": 88,
+      "aliases": [
+        "Ame-iro Cocoa Rainy Color e Youkoso",
+        "Ameiro Cocoa Rainy color e Yokoso!",
+        "Rainy Cocoa, Welcome to Rainy Color",
+        "Rainy Cocoa: Rainy Color e Youkoso"
+      ]
+    },
+    {
+      "name": "Rakugo Girls",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rance: The Desert Guardian",
+      "rarity": 88,
+      "aliases": [
+        "Rance"
+      ]
+    },
+    {
+      "name": "Ranking of Kings",
+      "rarity": 88,
+      "aliases": [
+        "Ousama Ranking",
+        "Ousama Rankingu"
+      ]
+    },
+    {
+      "name": "Rave Master",
+      "rarity": 88,
+      "aliases": [
+        "GROOVE ADVENTURE RAVE",
+        "Rave",
+        "Reivu"
+      ]
+    },
+    {
+      "name": "Re-Kan!",
+      "rarity": 88,
+      "aliases": [
+        "Reekan!"
+      ]
+    },
+    {
+      "name": "Re:ZERO -Starting Life in Another World- Memory Snow",
+      "rarity": 88,
+      "aliases": [
+        "Re Zero OVA"
+      ]
+    },
+    {
+      "name": "Real Girl",
+      "rarity": 88,
+      "aliases": [
+        "3D Kanojo Real Girl"
+      ]
+    },
+    {
+      "name": "Really Existed! Spirit Medium Teacher",
+      "rarity": 88,
+      "aliases": [
+        "Honto ni Atta",
+        "Honto ni Atta! Reibai Sensei"
+      ]
+    },
+    {
+      "name": "Rebirth for You",
+      "rarity": 88,
+      "aliases": [
+        "Rebirth"
+      ]
+    },
+    {
+      "name": "Rec",
+      "rarity": 88,
+      "aliases": [
+        "Rekku"
+      ]
+    },
+    {
+      "name": "Recently, My Little Sister is Unusual OVA",
+      "rarity": 88,
+      "aliases": [
+        "ImoCho OVA"
+      ]
+    },
+    {
+      "name": "Recorder and Backpack Do",
+      "rarity": 88,
+      "aliases": [
+        "Recorder and Randsell",
+        "Recorder to Randoseru Do♪",
+        "Recorder to Randsell Do ♪",
+        "Recorder to Ransel Do",
+        "Recorder to Satchel",
+        "Rikoodaa to Randoseru Do"
+      ]
+    },
+    {
+      "name": "Recorder and Backpack Mi",
+      "rarity": 88,
+      "aliases": [
+        "Recorder to Randsell Mi",
+        "Recorder to Ransel Mi"
+      ]
+    },
+    {
+      "name": "Recorder and Backpack Re",
+      "rarity": 88,
+      "aliases": [
+        "Recorder and Randsell (2)",
+        "Recorder to Randsell Re",
+        "Recorder to Ransel Re",
+        "Recorder to Ransell Re",
+        "Rekoodee to Randoseru Re♪"
+      ]
+    },
+    {
+      "name": "Recorder to Randsell OVA",
+      "rarity": 88,
+      "aliases": [
+        "Recorder to Ransel"
+      ]
+    },
+    {
+      "name": "Recyclezu",
+      "rarity": 88,
+      "aliases": [
+        "Recycle Zoo"
+      ]
+    },
+    {
+      "name": "Red Riding Hood Chacha",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Reform Without Wasted Draws - The Legend of Koizumi",
+      "rarity": 88,
+      "aliases": [
+        "Mudazumo Naki Kaikaku - The Legend of Koizumi"
+      ]
+    },
+    {
+      "name": "Reiwa no Di Gi Charat",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "ReLIFE Final Chapter",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Remake Our Life!",
+      "rarity": 88,
+      "aliases": [
+        "Bokutachi no Remake"
+      ]
+    },
+    {
+      "name": "Rent-a-Girlfriend",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rent-a-Girlfriend 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "Kanojo Okarishimasu 2"
+      ]
+    },
+    {
+      "name": "Rental Magica",
+      "rarity": 88,
+      "aliases": [
+        "Rentaru Magika"
+      ]
+    },
+    {
+      "name": "Restaurant to Another World",
+      "rarity": 88,
+      "aliases": [
+        "Isekai Shokudou"
+      ]
+    },
+    {
+      "name": "Restaurant to Another World 2",
+      "rarity": 88,
+      "aliases": [
+        "Isekai Shokudou 2"
+      ]
+    },
+    {
+      "name": "Ribbon-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rich Police Cash",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rikkun in the Middle",
+      "rarity": 88,
+      "aliases": [
+        "Mannaka no Rikkun"
+      ]
+    },
+    {
+      "name": "Rilakkuma and Kaoru",
+      "rarity": 88,
+      "aliases": [
+        "Rilakkuma"
+      ]
+    },
+    {
+      "name": "Rilakkuma's Theme Park Adventure",
+      "rarity": 88,
+      "aliases": [
+        "L’avventura di Rilakkuma al parco dei divertimenti",
+        "Rilakkuma Theme Park Adventure"
+      ]
+    },
+    {
+      "name": "Rin-ne",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rinshi!! Ekoda-chan",
+      "rarity": 88,
+      "aliases": [
+        "Genki!! Ekoda-chan"
+      ]
+    },
+    {
+      "name": "Rio: Rainbow Gate!",
+      "rarity": 88,
+      "aliases": [
+        "Rio: Reinbou Geeto"
+      ]
+    },
+    {
+      "name": "Rise Up! Animal Road",
+      "rarity": 88,
+      "aliases": [
+        "Hataage! Kemono Michi",
+        "Kemono Michi",
+        "Kemono Michi: Rise Up"
+      ]
+    },
+    {
+      "name": "Rizelmine",
+      "rarity": 88,
+      "aliases": [
+        "Rizerumain"
+      ]
+    },
+    {
+      "name": "Roaming the Apocalypse with My Shiba Inu",
+      "rarity": 88,
+      "aliases": [
+        "Sekai no Owari ni Shiba Inu to"
+      ]
+    },
+    {
+      "name": "Rock'n Roll Kids",
+      "rarity": 88,
+      "aliases": [
+        "A Minha Amiga Licia",
+        "Ai Shite Knight",
+        "Aishite Naito",
+        "Bésame Licia",
+        "Embrasse-moi, Lucile",
+        "Kiss Me Licia"
+      ]
+    },
+    {
+      "name": "Rocket Girls",
+      "rarity": 88,
+      "aliases": [
+        "Roketto Gaaru"
+      ]
+    },
+    {
+      "name": "Rokudo's Bad Girls",
+      "rarity": 88,
+      "aliases": [
+        "Rokudou no Onna-tachi"
+      ]
+    },
+    {
+      "name": "Romance is in the Flash of the Sword II",
+      "rarity": 88,
+      "aliases": [
+        "Romance wa Tsurugi no Kagayaki II"
+      ]
+    },
+    {
+      "name": "Romantic Killer",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Romantica Clock",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Room Camp",
+      "rarity": 88,
+      "aliases": [
+        "Heya Camp"
+      ]
+    },
+    {
+      "name": "Room Mate",
+      "rarity": 88,
+      "aliases": [
+        "One Room Side M"
+      ]
+    },
+    {
+      "name": "Rosario + Vampire",
+      "rarity": 88,
+      "aliases": [
+        "Rosario to Vampire",
+        "Rozario to Banpaia"
+      ]
+    },
+    {
+      "name": "Rosario + Vampire Capu2",
+      "rarity": 88,
+      "aliases": [
+        "Rosario to Vampire Capu 2",
+        "Rozario to Banpaia Kapu Chuu"
+      ]
+    },
+    {
+      "name": "Rotten Boys' High School Life / The Highschool Life of a Fudanshi",
+      "rarity": 88,
+      "aliases": [
+        "Fudanshi Koukou Seikatsu",
+        "The Highschool Life of a Fudanshi"
+      ]
+    },
+    {
+      "name": "RPG Real Estate",
+      "rarity": 88,
+      "aliases": [
+        "Aarupiijii Fudousan",
+        "RPG Fudousan"
+      ]
+    },
+    {
+      "name": "Rumiko Takahashi Anthology",
+      "rarity": 88,
+      "aliases": [
+        "O Teatro de Rumiko",
+        "Rumic Theater TV 2003",
+        "Rumic World TV 2003",
+        "Rumiko Takahashi Anthologie",
+        "Takahashi Rumiko Gekijou"
+      ]
+    },
+    {
+      "name": "Rune Soldier",
+      "rarity": 88,
+      "aliases": [
+        "Louie the rune soldier",
+        "Louie: El Guerrero de las Runas",
+        "Mahou Senshi Louie",
+        "Mahou Senshi Riui"
+      ]
+    },
+    {
+      "name": "Ryofuko-chan, Magical Musou Tenshi Tsukisase!!",
+      "rarity": 88,
+      "aliases": [
+        "Ryofuko-chan",
+        "Yawaraka Sangokushi Tsukisase Ryofuko-chan"
+      ]
+    },
+    {
+      "name": "Sabagebu!",
+      "rarity": 88,
+      "aliases": [
+        "Sabagebu! Survival Game Club!",
+        "Survival Game Club!"
+      ]
+    },
+    {
+      "name": "Saber Marionette J to X",
+      "rarity": 88,
+      "aliases": [
+        "Seibaa Marionetto Jei to Ekkusu"
+      ]
+    },
+    {
+      "name": "Sacred Sword Mountain: Qualification for Wisdom",
+      "rarity": 88,
+      "aliases": [
+        "Reikenzan Eichi e no Shikaku"
+      ]
+    },
+    {
+      "name": "Saekano: How to Raise a Boring Girlfriend",
+      "rarity": 88,
+      "aliases": [
+        "Saekano: come addestrare una ragazza noiosa",
+        "Saekano: cómo educar a una novia aburrida"
+      ]
+    },
+    {
+      "name": "Saekano: How to Raise a Boring Girlfriend Flat",
+      "rarity": 88,
+      "aliases": [
+        "Saekano 2",
+        "Saenai Heroine no Sodatekata Flat"
+      ]
+    },
+    {
+      "name": "Saint October",
+      "rarity": 88,
+      "aliases": [
+        "Seinto Okutoubaa"
+      ]
+    },
+    {
+      "name": "Saint Young Men",
+      "rarity": 88,
+      "aliases": [
+        "Saint☆Oniisan"
+      ]
+    },
+    {
+      "name": "Saint Young Men (Movie)",
+      "rarity": 88,
+      "aliases": [
+        "Saint Young Men - The Movie"
+      ]
+    },
+    {
+      "name": "Saint Young Men OVA",
+      "rarity": 88,
+      "aliases": [
+        "Saint Young Men (2012)"
+      ]
+    },
+    {
+      "name": "Saiunkoku Monogatari 2nd Series",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Saki - The Player",
+      "rarity": 88,
+      "aliases": [
+        "Saki"
+      ]
+    },
+    {
+      "name": "Saki: Nationals",
+      "rarity": 88,
+      "aliases": [
+        "Saki - Zenkoku Hen",
+        "Saki, i nazionali"
+      ]
+    },
+    {
+      "name": "Sakura no Juzu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakura Quest",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakura Trick",
+      "rarity": 88,
+      "aliases": [
+        "Sakura Torikku"
+      ]
+    },
+    {
+      "name": "Samurai Champloo",
+      "rarity": 88,
+      "aliases": [
+        "Samurai Chanpuruu"
+      ]
+    },
+    {
+      "name": "Samurai Pizza Cats",
+      "rarity": 88,
+      "aliases": [
+        "Cat Ninden Teyandee",
+        "Los gatos samurái",
+        "Os Samurai Pizza Gatos",
+        "Samourai Pizza Cats",
+        "Samurai per una Pizza",
+        "Samuraje z Pizza Kot",
+        "Szamuráj Pizzacicák"
+      ]
+    },
+    {
+      "name": "Sankarea",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sanrio Boys",
+      "rarity": 88,
+      "aliases": [
+        "Sanrio Danshi"
+      ]
+    },
+    {
+      "name": "Sasaki and Miyano",
+      "rarity": 88,
+      "aliases": [
+        "Sasaki to Miyano",
+        "Sasaki y Miyano"
+      ]
+    },
+    {
+      "name": "Sasaki and Miyano: Graduation Chapter",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Sasaki to Miyano: Sotsugyou Hen",
+        "Sasaki and Miyano 2023",
+        "Sasaki and Miyano: Graduation",
+        "Sasaki e Miyano Il film — Diploma —"
+      ]
+    },
+    {
+      "name": "Sasami-san@Ganbaranai",
+      "rarity": 88,
+      "aliases": [
+        "Sasamisan at Ganbaranai"
+      ]
+    },
+    {
+      "name": "Save me! Lollipop",
+      "rarity": 88,
+      "aliases": [
+        "Mamotte Lollipop",
+        "Mamotte! Roripoppu"
+      ]
+    },
+    {
+      "name": "Saving 80,000 Gold in Another World for My Retirement",
+      "rarity": 88,
+      "aliases": [
+        "J`épargne 80 000 pièces d`or dans un autre monde pour ma retraite",
+        "Rougo ni Sonaete Isekai de 8-Man-Mai no Kinka o Tamemasu",
+        "Rougo ni Sonaete Isekai de 8-manmai no Kinka wo Tamemasu",
+        "Я коплю 80.000 золотых в другом мире на пенсию"
+      ]
+    },
+    {
+      "name": "Say I Love You",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sayonara Zetsubou Sensei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "School City Valanoir",
+      "rarity": 88,
+      "aliases": [
+        "Gakuentoshi Varanoir: Kingdom of Chaos The Universe",
+        "Valanoir"
+      ]
+    },
+    {
+      "name": "School Days - Magical Heart Kokoro-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "School Rumble",
+      "rarity": 88,
+      "aliases": [
+        "Sukuuru Ranburu"
+      ]
+    },
+    {
+      "name": "School Rumble - Extra Class",
+      "rarity": 88,
+      "aliases": [
+        "School Rumble First Term",
+        "School Rumble OAV 1",
+        "School Rumble: Ichi Gakki Hoshuu",
+        "School Rumble: Nachhilfe"
+      ]
+    },
+    {
+      "name": "School Rumble Second Term",
+      "rarity": 88,
+      "aliases": [
+        "School Rumble - Saison 2",
+        "School Rumble 2",
+        "School Rumble Ni Gakki",
+        "School Rumble: 2nd Semester",
+        "School Rumble: The Second Semester",
+        "Sukuuru Ramburu Nigakki"
+      ]
+    },
+    {
+      "name": "School Rumble Third Term",
+      "rarity": 88,
+      "aliases": [
+        "School Rumble San Gakki"
+      ]
+    },
+    {
+      "name": "Science Fell in Love, So I Tried to Prove It",
+      "rarity": 88,
+      "aliases": [
+        "Rikei ga Koi ni Ochita no de Shoumei Shite Mita"
+      ]
+    },
+    {
+      "name": "Science Fell in Love, So I Tried to Prove It [r=1-sinθ]",
+      "rarity": 88,
+      "aliases": [
+        "Rikei ga Koi ni Ochita no de Shoumei Shite Mita. Heart",
+        "Science Fell in Love So I Tried to Prove It 2"
+      ]
+    },
+    {
+      "name": "Scrapped Princess",
+      "rarity": 88,
+      "aliases": [
+        "Sukurappudo Purinsesu"
+      ]
+    },
+    {
+      "name": "Secret Society Eagle Talon",
+      "rarity": 88,
+      "aliases": [
+        "Himitsukessha Taka no Tsume Neo"
+      ]
+    },
+    {
+      "name": "Secret Society Eagle Talon Extreme",
+      "rarity": 88,
+      "aliases": [
+        "Himitsu Kessha Taka no Tsume EX"
+      ]
+    },
+    {
+      "name": "Secret Society Eagle Talon Max",
+      "rarity": 88,
+      "aliases": [
+        "Himitsu Kessha Taka no Tsume Gaiden Mukashi no Yoshida kun",
+        "Himitsukessha Taka no Tsume Max"
+      ]
+    },
+    {
+      "name": "Seiren",
+      "rarity": 88,
+      "aliases": [
+        "Divina Juventud"
+      ]
+    },
+    {
+      "name": "Seitokai no Ichizon Lv.2 OVA / Seitokai no Ichizon (2013)",
+      "rarity": 88,
+      "aliases": [
+        "Seitokai no Shukujitsu",
+        "Seitokai no Shukujitsu OAD"
+      ]
+    },
+    {
+      "name": "Seitokai Yakuindomo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Seitokai Yakuindomo 2",
+      "rarity": 88,
+      "aliases": [
+        "Gekijouban Seitokai Yakuindomo 2",
+        "Seitokai Yakuindomo 2 (Film)"
+      ]
+    },
+    {
+      "name": "Sekai-ichi Hatsukoi Movie",
+      "rarity": 88,
+      "aliases": [
+        "Gekijouban Sekaiichi Hatsukoi: Yokozawa Takafumi no Baai",
+        "Sekaiichi Hatsukoi Movie: Yokozawa Takafumi no Baai"
+      ]
+    },
+    {
+      "name": "Sekaiichi Hatsukoi",
+      "rarity": 88,
+      "aliases": [
+        "Sekai Ichi Hatsukoi: The World`s Greatest First Love",
+        "Sekai-ichi Hatsukoi (TV)"
+      ]
+    },
+    {
+      "name": "Sekaiichi Hatsukoi 2",
+      "rarity": 88,
+      "aliases": [
+        "Sekai Ichi Hatsukoi: The World`s Greatest First Love 2"
+      ]
+    },
+    {
+      "name": "Sekaiichi Hatsukoi OAV",
+      "rarity": 88,
+      "aliases": [
+        "Sekai Ichi Hatsukoi: The World`s Greatest First Love OVAs"
+      ]
+    },
+    {
+      "name": "Sekaiichi Hatsukoi: Valentine-hen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sekirei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sekko Boys",
+      "rarity": 88,
+      "aliases": [
+        "Sekkou Boys"
+      ]
+    },
+    {
+      "name": "Sengoku Paradise Kiwami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Senryū Girl",
+      "rarity": 88,
+      "aliases": [
+        "Senryuu Shoujo",
+        "Senryū Shōjo"
+      ]
+    },
+    {
+      "name": "Sergeant Frog",
+      "rarity": 88,
+      "aliases": [
+        "Keroro Gunsou"
+      ]
+    },
+    {
+      "name": "Sergeant Keroro: The Super Duper Movie 4",
+      "rarity": 88,
+      "aliases": [
+        "Chou Gekijouban Keroro Gunsou: Gekishin Dragon Warriors de Arimasu!",
+        "Chō Gekijōban Keroro Gunsō Gekishin Dragon Warriors de Arimasu!",
+        "Keroro Movie 4"
+      ]
+    },
+    {
+      "name": "Servant x Service",
+      "rarity": 88,
+      "aliases": [
+        "Saa banto x saabisu"
+      ]
+    },
+    {
+      "name": "Servant × Service",
+      "rarity": 88,
+      "aliases": [
+        "Servant per Service"
+      ]
+    },
+    {
+      "name": "Seto no Hanayome",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Seto no Hanayome OAV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Seton Academy: Join the Pack!",
+      "rarity": 88,
+      "aliases": [
+        "Murenase Seton Gakuen",
+        "Murenase! Shiiton Gakuen"
+      ]
+    },
+    {
+      "name": "Seven of Seven",
+      "rarity": 88,
+      "aliases": [
+        "7 of 7",
+        "Shichinin no Nana"
+      ]
+    },
+    {
+      "name": "Shadowverse",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shadowverse Flame",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shame of Teacher Machiko",
+      "rarity": 88,
+      "aliases": [
+        "Maicching Machiko-sensei",
+        "Matchingu Machiko Sensei",
+        "Miss Machiko",
+        "Miss Machiko: The Shame of Teacher Machiko"
+      ]
+    },
+    {
+      "name": "She and Her Cat",
+      "rarity": 88,
+      "aliases": [
+        "Lei e il gatto"
+      ]
+    },
+    {
+      "name": "Shiba Inuko-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shikaru Neko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shikimori's Not Just a Cutie",
+      "rarity": 88,
+      "aliases": [
+        "Kawaii Dake Ja Nai Shikimori san",
+        "Shikimori n’est pas juste mignonne",
+        "Shikimori-san Não é Apenas Uma Gracinha"
+      ]
+    },
+    {
+      "name": "Shimajiro no Wow!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shimajirou to Kujira no Uta",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shin Atashin'chi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shin Koihime Musou - Otome tairan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shin koihime musou OAV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shingeki no Kyojin - Picture Drama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shining Nova: Duel Masters Flash",
+      "rarity": 88,
+      "aliases": [
+        "Duel Masters Flash",
+        "Shin Seiki Duel Masters Flash"
+      ]
+    },
+    {
+      "name": "Shinjuku Shin-chan Patrol",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shirobako",
+      "rarity": 42,
+      "aliases": []
+    },
+    {
+      "name": "Shirobako the movie",
+      "rarity": 88,
+      "aliases": [
+        "Shirobako film"
+      ]
+    },
+    {
+      "name": "Shonen Ashibe",
+      "rarity": 88,
+      "aliases": [
+        "Shounen Ashibe"
+      ]
+    },
+    {
+      "name": "Short Flash Animation Collection Ojamajo Doremi Honobo no Theater",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shounen Ashibe OAV",
+      "rarity": 88,
+      "aliases": [
+        "Shounen Ashibe OVA",
+        "Shōnen Ashibe OAV"
+      ]
+    },
+    {
+      "name": "Shounen Maid",
+      "rarity": 88,
+      "aliases": [
+        "Shounen Meido"
+      ]
+    },
+    {
+      "name": "Shounen Onmyouji",
+      "rarity": 88,
+      "aliases": [
+        "Shonen Onmyouji"
+      ]
+    },
+    {
+      "name": "Show by Rock!! Mashumairesh!!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Show By Rock!! Stars!!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Showa Era Idiot Story Book: Most Refined",
+      "rarity": 88,
+      "aliases": [
+        "Shouwa Ahozoushi Akanuke Ichiban!",
+        "Showa ahozoshi akanuke ichiban"
+      ]
+    },
+    {
+      "name": "Shrine of the Morning Mist",
+      "rarity": 88,
+      "aliases": [
+        "Asagiri no Miko"
+      ]
+    },
+    {
+      "name": "Shuffle!",
+      "rarity": 88,
+      "aliases": [
+        "Shaffuru!"
+      ]
+    },
+    {
+      "name": "Shugo Chara!",
+      "rarity": 88,
+      "aliases": [
+        "Shugo Chara! - La magia del cuore",
+        "Shugo Kyara!"
+      ]
+    },
+    {
+      "name": "Shugo Chara! Doki",
+      "rarity": 88,
+      "aliases": [
+        "Shugo Kyara!! Doki—"
+      ]
+    },
+    {
+      "name": "Shugo Chara! Party!",
+      "rarity": 88,
+      "aliases": [
+        "Shugo Kyara Paatii!"
+      ]
+    },
+    {
+      "name": "Silver Spoon",
+      "rarity": 30,
+      "aliases": [
+        "Gin no Saji"
+      ]
+    },
+    {
+      "name": "Sing a Bit of Harmony",
+      "rarity": 88,
+      "aliases": [
+        "Ai no Utagoe o Kikasete",
+        "Canta con una chispa de armonía"
+      ]
+    },
+    {
+      "name": "Sing, Meloetta: Search for the Rinka Berries!",
+      "rarity": 88,
+      "aliases": [
+        "Utae Meloetta Rinka no Mi o Sagase"
+      ]
+    },
+    {
+      "name": "Sketchbook: Full Color's",
+      "rarity": 88,
+      "aliases": [
+        "Suketchibukku ~ Furu Karaazu ~"
+      ]
+    },
+    {
+      "name": "Skilled Teaser Takagi-san",
+      "rarity": 88,
+      "aliases": [
+        "Nicht schon wieder, Takagi-san"
+      ]
+    },
+    {
+      "name": "Skip and Loafer",
+      "rarity": 30,
+      "aliases": [
+        "Skip to Loafer",
+        "Sukippu to Roafaa"
+      ]
+    },
+    {
+      "name": "Skip Beat!",
+      "rarity": 88,
+      "aliases": [
+        "Sukippu Biito!"
+      ]
+    },
+    {
+      "name": "Skull-face Bookseller Honda-san",
+      "rarity": 88,
+      "aliases": [
+        "Gaikotsu Shoten`in Honda-san"
+      ]
+    },
+    {
+      "name": "Slap Up Party - Arad Senki",
+      "rarity": 88,
+      "aliases": [
+        "Arado Senki -Surappu Appu Paatii-",
+        "Slap Up Party"
+      ]
+    },
+    {
+      "name": "Sleepy Princess in the Demon Castle",
+      "rarity": 88,
+      "aliases": [
+        "Maou-jou de Oyasumi"
+      ]
+    },
+    {
+      "name": "Slow Start",
+      "rarity": 88,
+      "aliases": [
+        "Surou Sutaato"
+      ]
+    },
+    {
+      "name": "Smash Hit!",
+      "rarity": 88,
+      "aliases": [
+        "Hit o Nerae!"
+      ]
+    },
+    {
+      "name": "So I'm a Spider, So What?",
+      "rarity": 88,
+      "aliases": [
+        "Kumo Desu ga Nanika"
+      ]
+    },
+    {
+      "name": "So, I Can't Play H!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "So, I Can't Play H! OVA",
+      "rarity": 88,
+      "aliases": [
+        "Dakara Boku wa H ga Dekinai OVA"
+      ]
+    },
+    {
+      "name": "Someday's Dreamer",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Tsukai ni Taisetsu na Koto",
+        "Someday's Dreamers"
+      ]
+    },
+    {
+      "name": "Sora no Manimani",
+      "rarity": 88,
+      "aliases": [
+        "At The Mercy of The Sky"
+      ]
+    },
+    {
+      "name": "Sorcerer Hunters",
+      "rarity": 88,
+      "aliases": [
+        "Bakuretsu Hantaa",
+        "Bakuretsu Hunter",
+        "Bakuretsu Hunter - I cacciastregoni",
+        "Sorcerer Hunters TV"
+      ]
+    },
+    {
+      "name": "Sorcerous Stabber Orphen",
+      "rarity": 88,
+      "aliases": [
+        "Lo Stregone Orphen 2020",
+        "Majutsushi Orphen Hagure Tabi",
+        "Orphen 2020",
+        "Sorcerous Stabber Orphen (2020)"
+      ]
+    },
+    {
+      "name": "Sorcerous Stabber Orphen Chaos in Urbanrama",
+      "rarity": 88,
+      "aliases": [
+        "Majutsushi Orphen Hagure Tabi 3",
+        "Majutsushi Orphen Hagure Tabi: Urbanrama Hen"
+      ]
+    },
+    {
+      "name": "Sorcerous Stabber Orphen Doom of Dragon's Sanctuary",
+      "rarity": 88,
+      "aliases": [
+        "Majutsushi Orphen Hagure Tabi 4",
+        "Majutsushi Orphen Hagure Tabi: Seiiki Hen"
+      ]
+    },
+    {
+      "name": "Sorcerous Stabber Orphen: Battle of Kimluck",
+      "rarity": 88,
+      "aliases": [
+        "Lo Stregone Orphen: La Battaglia di Kimluck",
+        "Majutsushi Orphen Hagure Tabi 2",
+        "Majutsushi Orphen Hagure Tabi: Kimluck Hen"
+      ]
+    },
+    {
+      "name": "Sore ga Seiyuu!",
+      "rarity": 88,
+      "aliases": [
+        "Seiyu`s Life!"
+      ]
+    },
+    {
+      "name": "Sore Ike! Anpanman",
+      "rarity": 88,
+      "aliases": [
+        "Go! Anpanman"
+      ]
+    },
+    {
+      "name": "Sore Ike! Anpanman: Fuwa Fuwa Fuwari to Kumo no Kuni",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sore Ike! Anpanman: Mija to Mahou no Lamp",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sore Yuke! Gedou Otometai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sound of the Sky",
+      "rarity": 88,
+      "aliases": [
+        "La mélodie du ciel",
+        "SORANOWOTO",
+        "Sora no Oto",
+        "Sora no Woto / So Ra No Wo To"
+      ]
+    },
+    {
+      "name": "Space Academy",
+      "rarity": 88,
+      "aliases": [
+        "Uchuu Nanchara Kotetsu-kun",
+        "Uchū Nanchara Kotetsu-kun"
+      ]
+    },
+    {
+      "name": "Space Bros / Space Brothers",
+      "rarity": 88,
+      "aliases": [
+        "Space Brothers",
+        "Uchu Kyodai",
+        "Uchuu Kyoudai",
+        "Uchū Kyōdai - Fratelli nello spazio"
+      ]
+    },
+    {
+      "name": "Space Brothers - Number Zero",
+      "rarity": 88,
+      "aliases": [
+        "Uchuu Kyoudai Number Zero"
+      ]
+    },
+    {
+      "name": "Space Brothers: Apo's Dream",
+      "rarity": 88,
+      "aliases": [
+        "Uchu Kyodai OAV Apo Dream",
+        "Uchu Kyodai: Apo's Dream"
+      ]
+    },
+    {
+      "name": "Space Dandy",
+      "rarity": 88,
+      "aliases": [
+        "Supeisu Dandi"
+      ]
+    },
+    {
+      "name": "Space Patrol Luluco",
+      "rarity": 88,
+      "aliases": [
+        "Uchuu Patrol Luluco"
+      ]
+    },
+    {
+      "name": "Sparrow's Hotel",
+      "rarity": 88,
+      "aliases": [
+        "Suparouzu Hoteru"
+      ]
+    },
+    {
+      "name": "Special A-class",
+      "rarity": 88,
+      "aliases": [
+        "S.A ~Special A~",
+        "Special A",
+        "Supesharu Ee"
+      ]
+    },
+    {
+      "name": "Special Duty Combat Unit Shinesman",
+      "rarity": 88,
+      "aliases": [
+        "Tokumu Sentai Shinesman"
+      ]
+    },
+    {
+      "name": "Special Measures Unit: Stella Girls' Academy High School's C3 Club",
+      "rarity": 88,
+      "aliases": [
+        "Stella Jogakuin Koutou-ka C3-bu",
+        "Stella Women`s Academy, High School Division Class C3"
+      ]
+    },
+    {
+      "name": "Spelunker Is a Teacher",
+      "rarity": 88,
+      "aliases": [
+        "Spelunker Sensei"
+      ]
+    },
+    {
+      "name": "Spiral",
+      "rarity": 88,
+      "aliases": [
+        "Spiral ~Suiri no Kizuna~",
+        "Spiral: The Bonds of Reasoning",
+        "Spirála"
+      ]
+    },
+    {
+      "name": "Spirit of Wonder: Miss China's Ring",
+      "rarity": 88,
+      "aliases": [
+        "Spirit of Wonder : L`anneau de Miss China",
+        "Spirit of Wonder Miss China Ring",
+        "The Spirit of Wonder: China-san no Yuuutsu"
+      ]
+    },
+    {
+      "name": "Spirit of Wonder: Scientific Boys Club",
+      "rarity": 88,
+      "aliases": [
+        "Spirit of Wonder",
+        "Spirit of Wonder - Le club des scientifiques",
+        "Spirit of Wonder: Shounen Kagaku Club"
+      ]
+    },
+    {
+      "name": "Squid Girl",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Squid Girl OVA",
+      "rarity": 88,
+      "aliases": [
+        "Shinryaku Ika Musume OVA"
+      ]
+    },
+    {
+      "name": "SSB",
+      "rarity": 88,
+      "aliases": [
+        "Super Seishun Brothers",
+        "Super Seisyun Brothers",
+        "Suupaa Seishun Burazaazu"
+      ]
+    },
+    {
+      "name": "Stand By Me Doraemon 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Stand By Me Doraemon 3D",
+      "rarity": 88,
+      "aliases": [
+        "Doraemon - Il film 3D",
+        "Stand By Me Doraemon"
+      ]
+    },
+    {
+      "name": "Starmyu (High School Star Musical)",
+      "rarity": 88,
+      "aliases": [
+        "High School Star Musical",
+        "Starmyu"
+      ]
+    },
+    {
+      "name": "Starmyu OAV",
+      "rarity": 88,
+      "aliases": [
+        "Starmyu 2016",
+        "Starmyu OVA"
+      ]
+    },
+    {
+      "name": "Starmyu OVA 2018",
+      "rarity": 88,
+      "aliases": [
+        "Starmyu 2018",
+        "Starmyu in Halloween"
+      ]
+    },
+    {
+      "name": "Starmyu Season 2",
+      "rarity": 88,
+      "aliases": [
+        "Starmyu 2",
+        "Starmyu 2017"
+      ]
+    },
+    {
+      "name": "Starmyu Season 3",
+      "rarity": 88,
+      "aliases": [
+        "Starmyu 2019",
+        "Starmyu 3"
+      ]
+    },
+    {
+      "name": "Stars Collection!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Steel Angel Kurumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Steel Angel Kurumi 2",
+      "rarity": 88,
+      "aliases": [
+        "Koutetsu Tenshi Kurumi 2 shiki"
+      ]
+    },
+    {
+      "name": "Steel Angel Kurumi Encore",
+      "rarity": 88,
+      "aliases": [
+        "Koutetsu Tenshi Kurumi Encore"
+      ]
+    },
+    {
+      "name": "Steel Angel Kurumi Zero",
+      "rarity": 88,
+      "aliases": [
+        "Koutetsu Tenshi Kurumi Zero"
+      ]
+    },
+    {
+      "name": "Steins;Gate: Soumei Eichi no Cognitive Computing",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Still world is Beautiful",
+      "rarity": 88,
+      "aliases": [
+        "Soredemo Sekai wa Utsukushii",
+        "The World Is Still Beautiful"
+      ]
+    },
+    {
+      "name": "Stitch!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Stitch! Itazura Alien no daibouken",
+      "rarity": 88,
+      "aliases": [
+        "Stitch Itazura",
+        "Stitch! - Temporada 2",
+        "Stitch! The Mischievous Alien`s Great Adventure"
+      ]
+    },
+    {
+      "name": "Stitch! Zutto saikou no tomodachi",
+      "rarity": 88,
+      "aliases": [
+        "Stitch Saikou no tomodachi"
+      ]
+    },
+    {
+      "name": "Story in Which I was Kidnapped by a Young Lady's School to be a \"Sample of the Common People\"",
+      "rarity": 88,
+      "aliases": [
+        "Ore ga Ojou-sama Gakkou ni \"Shomin Sample\" Toshite Gets-sareta Ken",
+        "Ore ga Ojousama Gakkou ni",
+        "Ore ga Ojousama Gakkou ni Shomin Sample Toshite Gets",
+        "Shomin Sample",
+        "Syomin Sample"
+      ]
+    },
+    {
+      "name": "Strange +",
+      "rarity": 88,
+      "aliases": [
+        "Strange plus",
+        "Sutorenji Purasu"
+      ]
+    },
+    {
+      "name": "Strange Love",
+      "rarity": 88,
+      "aliases": [
+        "HEN - Strange Love",
+        "Hen"
+      ]
+    },
+    {
+      "name": "Strawberry 100%",
+      "rarity": 88,
+      "aliases": [
+        "Ichigo Hyaku Pasento"
+      ]
+    },
+    {
+      "name": "Strawberry Marshmallow",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Strawberry Marshmallow Encore",
+      "rarity": 88,
+      "aliases": [
+        "Ichigo Marshmallow Encore",
+        "Ichigo Mashimaro Encore"
+      ]
+    },
+    {
+      "name": "Strawberry Panic",
+      "rarity": 88,
+      "aliases": [
+        "Sutoroberii Panikku!"
+      ]
+    },
+    {
+      "name": "Strike Witches",
+      "rarity": 88,
+      "aliases": [
+        "Sutoraiku Witchiizu"
+      ]
+    },
+    {
+      "name": "Strike Witches: 501 Butai Hasshin Shimasu!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Strike Witches: 501st Joint Fighter Wing Take Off!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Student Council's Discretion",
+      "rarity": 88,
+      "aliases": [
+        "Seitokai no Ichizon",
+        "Seitokai no Ichizon: Hekiyou Gakuen Seitokai Gijiroku"
+      ]
+    },
+    {
+      "name": "Student Council's Discretion Level 2",
+      "rarity": 88,
+      "aliases": [
+        "Seitokai no Ichizon 2012"
+      ]
+    },
+    {
+      "name": "Student Council's Discretion Lv. 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Suddenly Princess",
+      "rarity": 88,
+      "aliases": [
+        "Detatoko Princess"
+      ]
+    },
+    {
+      "name": "Sugar Bunnies Fleur",
+      "rarity": 88,
+      "aliases": [
+        "Shugaabaniizu Fruuru",
+        "Sugar Bunnies Fleure"
+      ]
+    },
+    {
+      "name": "Sugar Soldier",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sugar Sugar Rune",
+      "rarity": 88,
+      "aliases": [
+        "Chocola & Vanilla",
+        "Shuga Shuga Ruun",
+        "Sugar Sugar",
+        "Słodkie, słodkie czary"
+      ]
+    },
+    {
+      "name": "Sugar: A Little Snow Fairy",
+      "rarity": 88,
+      "aliases": [
+        "A Little Snow Fairy Sugar",
+        "Chicchana Yuki Tsukai Sugar",
+        "Chitchana Yukitsukai Shugaa"
+      ]
+    },
+    {
+      "name": "Suki desu Suzuki-kun!!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sumiko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Summer Wars",
+      "rarity": 88,
+      "aliases": [
+        "Letní válka",
+        "Nyári háborúk",
+        "Razboaiele Verii",
+        "Suvesõjad"
+      ]
+    },
+    {
+      "name": "Summoned to Another World for a Second Time",
+      "rarity": 88,
+      "aliases": [
+        "Invocado Para Outro Mundo... De Novo?!",
+        "Isekai Shoukan wa Nidome Desu",
+        "Je me fais isekai pour la deuxième fois... Ça commence à faire beaucoup.",
+        "Summoned to Another World... Again?"
+      ]
+    },
+    {
+      "name": "Sumomomo Momomo: Chijou Saikyou no Yome",
+      "rarity": 88,
+      "aliases": [
+        "Sumomomo Momomo",
+        "Sumomomo Momomo: The Strongest Bride on Earth"
+      ]
+    },
+    {
+      "name": "Suna and Manu in the Peculiar Desert",
+      "rarity": 88,
+      "aliases": [
+        "Okashi na Sabaku no Suna to Manu"
+      ]
+    },
+    {
+      "name": "Sunny Ryoko",
+      "rarity": 88,
+      "aliases": [
+        "Alegre Juventud",
+        "Hiatari Ryoukou",
+        "Koulussa",
+        "Questa allegra gioventù",
+        "Uma Casa ao Sol",
+        "Une vie nouvelle"
+      ]
+    },
+    {
+      "name": "Sunny Ryoko! Kasumi You Were There in a Dream",
+      "rarity": 88,
+      "aliases": [
+        "Hiatari Ryoko Movie",
+        "Hiatari Ryoukou! Kasumi Yume no Naka ni Kimi ga Ita",
+        "Questa Allegra Gioventù - Un`Estate lunga un Sogno"
+      ]
+    },
+    {
+      "name": "Super Doll Licca Chan",
+      "rarity": 88,
+      "aliases": [
+        "Super Doll Rika-chan",
+        "Suupaa Douru Rika-chan"
+      ]
+    },
+    {
+      "name": "Super Gals - Super Gals! Kotobuki Ran",
+      "rarity": 88,
+      "aliases": [
+        "Super GALS!",
+        "Super GALS! Kotobuki Ran",
+        "Super Gals! Tre Ragazze alla Moda",
+        "Superklinke",
+        "Superpunce",
+        "Suupaa Gyaruzu! Kotobuki Ran"
+      ]
+    },
+    {
+      "name": "SUPER HXEROS OVA",
+      "rarity": 88,
+      "aliases": [
+        "Dokyuu Hentai HxEros OVA",
+        "Dokyū Hentai HxEros OVA"
+      ]
+    },
+    {
+      "name": "Super Kuma-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Super Mario - Isshun-boshi",
+      "rarity": 88,
+      "aliases": [
+        "Super Mario Bros Amada Anime Series 2"
+      ]
+    },
+    {
+      "name": "Super Mario - Momotaro",
+      "rarity": 88,
+      "aliases": [
+        "Super Mario Bros Amada Anime Series 1"
+      ]
+    },
+    {
+      "name": "Super Mario - Snow White",
+      "rarity": 88,
+      "aliases": [
+        "Super Mario Bros Amada Anime Series 3"
+      ]
+    },
+    {
+      "name": "Super Radical Gag Family",
+      "rarity": 88,
+      "aliases": [
+        "Urayasu Tekkin Kazoku"
+      ]
+    },
+    {
+      "name": "Super Short Comics",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Super Sonico The Animation",
+      "rarity": 88,
+      "aliases": [
+        "Soni-Ani: Super Sonico the Animation",
+        "SoniAni",
+        "Supa Sonika"
+      ]
+    },
+    {
+      "name": "Sushi and Beyond",
+      "rarity": 88,
+      "aliases": [
+        "Eikoku Ikka, Nihon o Taberu"
+      ]
+    },
+    {
+      "name": "Sushi Police",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sushi Sumo",
+      "rarity": 88,
+      "aliases": [
+        "Dosu Koisu Shizumou",
+        "Dosukoi Sushi-Zumo"
+      ]
+    },
+    {
+      "name": "Suzakinishi The Animation",
+      "rarity": 88,
+      "aliases": [
+        "Suzakinishi Ji Animeeshon"
+      ]
+    },
+    {
+      "name": "Suzy's Zoo: Daisuki! Witzy",
+      "rarity": 88,
+      "aliases": [
+        "Suzys Zoo"
+      ]
+    },
+    {
+      "name": "Sweetness and Lightning",
+      "rarity": 88,
+      "aliases": [
+        "Amaama to Inazuma",
+        "Sweetness & Lightning"
+      ]
+    },
+    {
+      "name": "Swim, Monkey, Swim!",
+      "rarity": 88,
+      "aliases": [
+        "Oyoge ya Oyoge"
+      ]
+    },
+    {
+      "name": "Tabechattatte Ii no ni na!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tactical Roar",
+      "rarity": 88,
+      "aliases": [
+        "Takutikaru Roa"
+      ]
+    },
+    {
+      "name": "Tada Never Falls in Love",
+      "rarity": 88,
+      "aliases": [
+        "Tada-kun wa Koi o Shinai",
+        "Tada-kun wa Koi wo Shinai"
+      ]
+    },
+    {
+      "name": "Taeko's Everyday Life",
+      "rarity": 88,
+      "aliases": [
+        "Taeko no Nichijou",
+        "Taeko no Nichijō"
+      ]
+    },
+    {
+      "name": "Taeko's Everyday Life (2020)",
+      "rarity": 88,
+      "aliases": [
+        "Taeko no Nichijou 2",
+        "Taeko no Nichijō (2020)"
+      ]
+    },
+    {
+      "name": "Taisho Maiden Fairytale",
+      "rarity": 88,
+      "aliases": [
+        "Taisho Otome Fairy Tale",
+        "Taishou Otome Fairy Tale",
+        "Taishou Otome Otogibanashi",
+        "Taishō Otome Otogibanashi"
+      ]
+    },
+    {
+      "name": "Takamiya Nasuno Desu!",
+      "rarity": 88,
+      "aliases": [
+        "Takamiya Nasuno Desu! Teekyu Spinoff",
+        "Takamiya Nasuno Desu! Teekyuu Spin-off"
+      ]
+    },
+    {
+      "name": "Take the X Train",
+      "rarity": 88,
+      "aliases": [
+        "X Densha de Ikou"
+      ]
+    },
+    {
+      "name": "Tales of Agriculture",
+      "rarity": 88,
+      "aliases": [
+        "Moyashimon",
+        "Moyasimon: Tales of Agriculture"
+      ]
+    },
+    {
+      "name": "Tales of the Rays Theater",
+      "rarity": 88,
+      "aliases": [
+        "Tales of the Rays"
+      ]
+    },
+    {
+      "name": "Tama Pawns",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tama Shichi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tamagon the Counselor",
+      "rarity": 88,
+      "aliases": [
+        "Die verrückte Welt von Tic und Tac",
+        "Kaiketsu Tamagon",
+        "Tamagon risolvetutto"
+      ]
+    },
+    {
+      "name": "Tamagotchi!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tamagotchi! Tamatomo Daishu GO!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tamagotchi! Yume Kira Dream",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tamako Love Story",
+      "rarity": 88,
+      "aliases": [
+        "Miłosna opowieść Tamako"
+      ]
+    },
+    {
+      "name": "Tamako Market",
+      "rarity": 30,
+      "aliases": [
+        "Tamako Maaketto"
+      ]
+    },
+    {
+      "name": "Tamako Market: Oh Choco Choi-chan",
+      "rarity": 88,
+      "aliases": [
+        "Tamako Market Specials"
+      ]
+    },
+    {
+      "name": "Tamala 2010",
+      "rarity": 88,
+      "aliases": [
+        "Tamala 2010: A Punk Cat in Space"
+      ]
+    },
+    {
+      "name": "Tamayura",
+      "rarity": 95,
+      "aliases": []
+    },
+    {
+      "name": "Tamayura: graduation photos",
+      "rarity": 88,
+      "aliases": [
+        "Tamayura Sotsugyou Shashin"
+      ]
+    },
+    {
+      "name": "Tamayura: Hitotose",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tamayura: More Aggressive",
+      "rarity": 88,
+      "aliases": [
+        "Tamayura: Mo Aguretsushibu"
+      ]
+    },
+    {
+      "name": "Tanken Driland",
+      "rarity": 88,
+      "aliases": [
+        "Tanken Dorirando"
+      ]
+    },
+    {
+      "name": "Tanken Driland: 1000-nen no Mahou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tantei Kageki Milky Holmes TD",
+      "rarity": 88,
+      "aliases": [
+        "Tantei Kageki Mirukii Houmuzu TD",
+        "Tantei Opera Milky Holmes TD"
+      ]
+    },
+    {
+      "name": "Tantei Opera Milky Holmes - Summer Special",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tantei Opera Milky Holmes: Alternative",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tanuki-san Ooatari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Taro the Space Alien",
+      "rarity": 88,
+      "aliases": [
+        "Taro Alien",
+        "Uchuujin Tanaka Tarou",
+        "Uchūjin Tanaka Tarō"
+      ]
+    },
+    {
+      "name": "Taro's Early Training Days",
+      "rarity": 88,
+      "aliases": [
+        "Hinomaru Taro",
+        "Hinomaru Tarou: Musha Shugyou no Maki"
+      ]
+    },
+    {
+      "name": "Tatami Time Machine Blues",
+      "rarity": 88,
+      "aliases": [
+        "Yojouhan Time Machine Blues"
+      ]
+    },
+    {
+      "name": "Tawawa on Monday",
+      "rarity": 88,
+      "aliases": [
+        "Getsuyoubi no Tawawa"
+      ]
+    },
+    {
+      "name": "Tawawa on Monday 2",
+      "rarity": 88,
+      "aliases": [
+        "Getsuyoubi no Tawawa 2"
+      ]
+    },
+    {
+      "name": "Tayutama: Kiss on my Deity",
+      "rarity": 88,
+      "aliases": [
+        "Tayutama",
+        "Tayutama -kisu on mai diatii-"
+      ]
+    },
+    {
+      "name": "Teasing Master Takagi-san 2",
+      "rarity": 88,
+      "aliases": [
+        "Karakai Jouzu no Takagi-san 2",
+        "Karakai Jozu no Takagi-san 2",
+        "Skilled Teaser Takagi-san 2",
+        "Teasing Master Takagi-san: Season 2"
+      ]
+    },
+    {
+      "name": "Teasing Master Takagi-san 3",
+      "rarity": 88,
+      "aliases": [
+        "Karakai Jouzu no Takagi-san 3",
+        "Karakai Jozu no Takagi-san 3",
+        "Skilled Teaser Takagi-san 3"
+      ]
+    },
+    {
+      "name": "Teasing Master Takagi-san movie",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Karakai Jouzu no Takagi-san"
+      ]
+    },
+    {
+      "name": "Teasing Master Takagi-san OAV",
+      "rarity": 88,
+      "aliases": [
+        "Karakai Jouzu no Takagi san OAD"
+      ]
+    },
+    {
+      "name": "Teekyu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Temple the Balloonist",
+      "rarity": 88,
+      "aliases": [
+        "Fuusen Shoujo Temple-chan",
+        "Temple e Tam-Tam"
+      ]
+    },
+    {
+      "name": "Tenchi in Tokyo - A New Start",
+      "rarity": 88,
+      "aliases": [
+        "Shin Tenchi Muyo",
+        "Shin Tenchi Muyou!",
+        "Tenchi Muyo! Tenchi in Tokyo",
+        "Tenchi en Tokyo",
+        "Tenchi in Tokyo"
+      ]
+    },
+    {
+      "name": "Tenchi Muyo! Bangai-hen: Galaxy Police Mihoshi's Space Adventure",
+      "rarity": 88,
+      "aliases": [
+        "Tenchi Muyou! Bangai-hen: Uchuu Keiji Mihoshi Ginga Daibouken"
+      ]
+    },
+    {
+      "name": "Tenchi Muyo! Ryo Ohki: Final Confrontations",
+      "rarity": 88,
+      "aliases": [
+        "Tenchi Muyo Ryo-Ohki 3 - special"
+      ]
+    },
+    {
+      "name": "Tenchi Muyo! Ryo-Ohki 2",
+      "rarity": 88,
+      "aliases": [
+        "Chi ha Bisogno di Tenchi - serie OAV 2"
+      ]
+    },
+    {
+      "name": "Tenchi Muyo! Ryo-Ohki 3",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tenchi Muyo! Ryo-Ohki Season 5",
+      "rarity": 88,
+      "aliases": [
+        "Tenchi Muyo! Ryo-Ohki Dai Go-ki",
+        "Tenchi Muyou Ryououki Dai Go ki"
+      ]
+    },
+    {
+      "name": "Tenchi Muyo! The Night Before the Carnival",
+      "rarity": 88,
+      "aliases": [
+        "Tenchi Muyo - Ryo-Ohki - Épisodes 7-8",
+        "Tenchi Muyo Special 1",
+        "Tenchi Muyo! Esperando a Ryu-Oh",
+        "Tenchi Muyo! Special 1: Troppe donne per Tenchi!",
+        "Tenchi Muyou! Ryououki: Omatsuri Zen`ya no Yoru!"
+      ]
+    },
+    {
+      "name": "Tenchi Muyou! Bangaihen: Galaxy Police Mihoshi Space Adventure",
+      "rarity": 88,
+      "aliases": [
+        "Tenchi Muyo - Mihoshi, la policière galactique",
+        "Tenchi Muyo Special 2",
+        "Tenchi Muyo! La Aventura Espacial de la Policía Galáctica Mihoshi",
+        "Tenchi Muyo! Special 2: Le avventure della detective stellare Mihoshi"
+      ]
+    },
+    {
+      "name": "Tenchi Muyou! Ryououki Dai Yon-ki",
+      "rarity": 88,
+      "aliases": [
+        "Tenchi Muyo 2016",
+        "Tenchi Muyo! Ryo-Ohki Season 4"
+      ]
+    },
+    {
+      "name": "Tenchi Universe",
+      "rarity": 88,
+      "aliases": [
+        "Tenchi Muyo! Uchu Hen"
+      ]
+    },
+    {
+      "name": "Tensai Bakavon: Yomigaeru Flanders no Inu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tentai Senshi Sunred",
+      "rarity": 88,
+      "aliases": [
+        "Tentai Senshi Sanreddo"
+      ]
+    },
+    {
+      "name": "Teppen!!!!!!!!!!!!!!! Laughing 'Til You Cry",
+      "rarity": 88,
+      "aliases": [
+        "Teppen"
+      ]
+    },
+    {
+      "name": "Tesagure! Bukatsumono",
+      "rarity": 88,
+      "aliases": [
+        "Tesagure!",
+        "Tesagure! Club Activities"
+      ]
+    },
+    {
+      "name": "Tesagure! Bukatsumono Encore",
+      "rarity": 88,
+      "aliases": [
+        "Tesagure! 2"
+      ]
+    },
+    {
+      "name": "Tetsuko's Travels",
+      "rarity": 88,
+      "aliases": [
+        "Tetsuko no Tabi"
+      ]
+    },
+    {
+      "name": "That is the Bottleneck",
+      "rarity": 88,
+      "aliases": [
+        "Ahí está el Cuello de Botella",
+        "Sore dake ga Neck"
+      ]
+    },
+    {
+      "name": "That Time I Got Reincarnated as a Slime Season 2",
+      "rarity": 88,
+      "aliases": [
+        "Tensei shitara Suraimu Datta Ken 2nd Season"
+      ]
+    },
+    {
+      "name": "The 3 Sisters in My Family film",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Uchi no 3 Shimai",
+        "Uchi no 3 Shimai film"
+      ]
+    },
+    {
+      "name": "The Abashiri Family",
+      "rarity": 88,
+      "aliases": [
+        "Abashiri Ikka"
+      ]
+    },
+    {
+      "name": "The Adult Empire Strikes Back",
+      "rarity": 88,
+      "aliases": [
+        "Crayon Shin-chan: Arashi o Yobu Mouretsu! Otona Teikoku Gyakushuu",
+        "Crayon Shin-chan: Arashi wo Yobu Mouretsu! Otona Teikoku no Gyakushuu",
+        "Crayon Shin-chan: The Storm Called: The Adult Empire Strikes Back",
+        "Crayon Shinchan Arashi wo Yobu Mouretsu Otona Teikoku Gyakushuu"
+      ]
+    },
+    {
+      "name": "The Adventures of Hutch the Honeybee",
+      "rarity": 88,
+      "aliases": [
+        "Ape Maga"
+      ]
+    },
+    {
+      "name": "The Adventures of Kid Danger",
+      "rarity": 88,
+      "aliases": [
+        "Le avventure di Kid Danger"
+      ]
+    },
+    {
+      "name": "The Adventures of Mini-Goddess",
+      "rarity": 88,
+      "aliases": [
+        "AA Megami Sama - Chicchaitte",
+        "Aa! Megami-sama! Chicchaitte Koto wa Benri Da ne!",
+        "Ah! My Mini Goddess",
+        "Mini-Göttinnen",
+        "Oh, Mia Dea! - Chicchaitte"
+      ]
+    },
+    {
+      "name": "The Adventures of Tweeny Witches",
+      "rarity": 88,
+      "aliases": [
+        "Maho Shojotai Arusu"
+      ]
+    },
+    {
+      "name": "The Ambition of Oda Nobuna",
+      "rarity": 88,
+      "aliases": [
+        "Oda Nobuna no Yabou",
+        "Oda Nobuna no Yabô"
+      ]
+    },
+    {
+      "name": "The Angel Next Door Spoils Me Rotten",
+      "rarity": 88,
+      "aliases": [
+        "Chouchouté par l’ange d’à côté",
+        "Meu Anjo de Vizinha Me Mima Demais",
+        "Otonari no Tenshi-sama ni Itsu no Ma ni ka Dame Ningen ni Sareteita Ken"
+      ]
+    },
+    {
+      "name": "The Beast Tamer Who Was Exiled from His Party Meets a Cat Girl From the Strongest Race",
+      "rarity": 88,
+      "aliases": [
+        "Beast Tamer",
+        "Yuusha Paatii wo Tsuihousareta Biisuto Teimaa, Saikyoushu no Nekomimi Shoujo to Deau",
+        "Yuusha Party o Tsuihou Sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau",
+        "Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau"
+      ]
+    },
+    {
+      "name": "The Best!! Extremely Cool Student Council President",
+      "rarity": 88,
+      "aliases": [
+        "Gokujou Mecha Mote Iinchou",
+        "Ragazze di successo"
+      ]
+    },
+    {
+      "name": "The Black Cat",
+      "rarity": 88,
+      "aliases": [
+        "Kuro Nyago"
+      ]
+    },
+    {
+      "name": "The Boy Detectives Club New",
+      "rarity": 88,
+      "aliases": [
+        "Chou Shounen Tanteidan NEO"
+      ]
+    },
+    {
+      "name": "The Brave-Tuber",
+      "rarity": 88,
+      "aliases": [
+        "Haishin Yuusha",
+        "Haishin Yūsha"
+      ]
+    },
+    {
+      "name": "The Café Terrace and Its Goddesses",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Case of Hana & Alice",
+      "rarity": 88,
+      "aliases": [
+        "Hana e Alice - Il caso di omicidio",
+        "Hana to Alice: Satsujin Jiken",
+        "Hana to Arisu Satsujin Jiken"
+      ]
+    },
+    {
+      "name": "The Case Study of Vanitas",
+      "rarity": 88,
+      "aliases": [
+        "Vanitas no Carte"
+      ]
+    },
+    {
+      "name": "The Cat Returns",
+      "rarity": 88,
+      "aliases": [
+        "Das Königreich der Katzen",
+        "Haru en el Reino de los Gatos",
+        "Katino grįžimas",
+        "Katteprinsen",
+        "Katternas rike",
+        "Kissojen Valtakunta",
+        "Království koček",
+        "Kráľovstvo mačiek",
+        "La Ricompensa del Gatto",
+        "Le royaume des chats",
+        "Loài mèo trả ơn",
+        "Macskák királysága",
+        "Narzeczona dla kota",
+        "Neko no Ongaeshi",
+        "O Reino Dos Gatos",
+        "Povratak mačke",
+        "Regatul Pisicilor",
+        "Sihirli Kedi"
+      ]
+    },
+    {
+      "name": "The Comic Artist and His Assistants",
+      "rarity": 88,
+      "aliases": [
+        "Mangaka-san to Assistant-san to THE ANIMATION"
+      ]
+    },
+    {
+      "name": "The Dangers in My Heart",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Dawn of the Witch",
+      "rarity": 88,
+      "aliases": [
+        "Mahou Tsukai Reimeiki"
+      ]
+    },
+    {
+      "name": "The Demon Girl Next Door (2022)",
+      "rarity": 88,
+      "aliases": [
+        "Machikado Mazoku 2-Choume",
+        "Machikado Mazoku 2-Chōme",
+        "Machikado Mazoku 2022",
+        "The Demon Girl Next Door 2"
+      ]
+    },
+    {
+      "name": "The Disappearance of Haruhi Suzumiya",
+      "rarity": 88,
+      "aliases": [
+        "Das Verschwinden der Haruhi Suzumiya",
+        "Haruhi Suzumiya kadumine",
+        "La Disparition de Haruhi Suzumiya",
+        "Suzumiya Haruhi no Shoushitsu",
+        "Sự biến mất của Suzumiya Haruhi"
+      ]
+    },
+    {
+      "name": "The Disappearance of Nagato Yuki-chan",
+      "rarity": 88,
+      "aliases": [
+        "La disparition de Yuki Nagato",
+        "Nagato Yuki-chan no Shoushitsu"
+      ]
+    },
+    {
+      "name": "The Disappearance of Nagato Yuki-chan: Never-ending Summer Break",
+      "rarity": 88,
+      "aliases": [
+        "Nagato Yuki-chan no Shoushitsu OVA",
+        "Nagato Yuki-chan no Shoushitsu: Owarenai Natsuyasumi",
+        "The Disappearance of Nagato Yuki-chan: I Cannot Let Summer Break End"
+      ]
+    },
+    {
+      "name": "The Disasterous Life of Saiki K.",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Disastrous Life of Saiki K. 2",
+      "rarity": 88,
+      "aliases": [
+        "Saiki Kusuo no Ψ-nan 2"
+      ]
+    },
+    {
+      "name": "The Disastrous Life of Saiki K. Conclusion",
+      "rarity": 88,
+      "aliases": [
+        "Saiki Kusuo no Psi Nan 3",
+        "Saiki Kusuo no Sainan Shinsaku"
+      ]
+    },
+    {
+      "name": "The Disastrous Life of Saiki K.: Reawakened",
+      "rarity": 88,
+      "aliases": [
+        "Saiki Kusuo no Sainan Shidou Hen"
+      ]
+    },
+    {
+      "name": "The Duke of Death and His Maid",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Dungeon of Black Company",
+      "rarity": 88,
+      "aliases": [
+        "Meikyuu Black Company",
+        "Meikyuu Burakku Kanpani"
+      ]
+    },
+    {
+      "name": "The Eccentric Family",
+      "rarity": 88,
+      "aliases": [
+        "La famille excentrique",
+        "Uchoten Kazoku",
+        "Uchouten Kazoku"
+      ]
+    },
+    {
+      "name": "The Eternity You Desire Gaiden",
+      "rarity": 88,
+      "aliases": [
+        "Akane Maniax",
+        "Kimi ga Nozomu Eien Akane Maniax"
+      ]
+    },
+    {
+      "name": "The Everyday Tales of a Cat God",
+      "rarity": 88,
+      "aliases": [
+        "Cuentos de un Gato Sagrado",
+        "Nekogami Yaoyorozu"
+      ]
+    },
+    {
+      "name": "The Genie Family",
+      "rarity": 88,
+      "aliases": [
+        "Bob Embotellado",
+        "Bob in a Bottle",
+        "Bob, der Flaschengeist",
+        "Gênio Maluco",
+        "Hakushon Daimaou",
+        "Il mago pancione Etci",
+        "Przyjaciel Bob",
+        "Robert dans la bouteille"
+      ]
+    },
+    {
+      "name": "The Genius Prince's Guide to Raising a Nation Out of Debt (Hey, How About Treason?)",
+      "rarity": 88,
+      "aliases": [
+        "Tensai Oji no Akaji Kokka Saisei Jutsu  So da Baikoku Shiyo"
+      ]
+    },
+    {
+      "name": "The Great Jahy Will Not Be Defeated!",
+      "rarity": 88,
+      "aliases": [
+        "Jahy-sama Won't Be Discouraged!",
+        "Jahy-sama wa Kujikenai"
+      ]
+    },
+    {
+      "name": "The Helpful Fox Senko-san",
+      "rarity": 88,
+      "aliases": [
+        "Sewayaki Kitsune no Senko san"
+      ]
+    },
+    {
+      "name": "The Hentai Prince and the Stony Cat",
+      "rarity": 88,
+      "aliases": [
+        "Hentai Ouji to Warawanai Neko",
+        "Hentai Ouji to Warawanai Neko (HenNeko)"
+      ]
+    },
+    {
+      "name": "The Horn is Here Again Today",
+      "rarity": 88,
+      "aliases": [
+        "Kyou mo Tsuno ga Aru"
+      ]
+    },
+    {
+      "name": "The House Spirit Tatami-chan",
+      "rarity": 88,
+      "aliases": [
+        "Zashiki-Warashi no Tatami-chan"
+      ]
+    },
+    {
+      "name": "The Ice Guy and His Cool Female Colleague",
+      "rarity": 88,
+      "aliases": [
+        "Koori Zokusei Danshi to Cool na Douryou Joshi",
+        "Koori Zokusei Danshi to Kuuru na Douryou Joshi",
+        "The Ice Guy & The Cool Girl"
+      ]
+    },
+    {
+      "name": "The Idolm@ster Cinderella Girls Theater (web)",
+      "rarity": 88,
+      "aliases": [
+        "The Idolmaster Cinderella Girls Theater web"
+      ]
+    },
+    {
+      "name": "The Idolm@ster Cinderella Girls U149",
+      "rarity": 88,
+      "aliases": [
+        "Aidorumasuta Shinderera Garuzu U149",
+        "The Idolmaster Cinderella Girls U149",
+        "Тот, кто зажигает звёзды: Золушки U149"
+      ]
+    },
+    {
+      "name": "The Idolm@ster Movie: Kagayaki no Mukougawa e!",
+      "rarity": 88,
+      "aliases": [
+        "The Idolmaster Movie",
+        "The Idolmaster Movie: Kagayaki no Mukougawa e!"
+      ]
+    },
+    {
+      "name": "The Idolmaster",
+      "rarity": 88,
+      "aliases": [
+        "Aidoru Masutaa",
+        "THE IDOLM@STER"
+      ]
+    },
+    {
+      "name": "The Idolmaster - Cinderella Girls",
+      "rarity": 88,
+      "aliases": [
+        "Aidorumasutaa shinderera gaarusu",
+        "Idolmaster Cinderella Girls",
+        "Idolmaster: Cinderella Girls (Anime)"
+      ]
+    },
+    {
+      "name": "The Idolmaster Side M",
+      "rarity": 88,
+      "aliases": [
+        "THE iDOLM@STER SideM"
+      ]
+    },
+    {
+      "name": "The Idolmaster SideM: Wake Atte Mini!",
+      "rarity": 88,
+      "aliases": [
+        "Idolmaster Side M: Wake Atte Mini!",
+        "The Idolm@ster Side M: Wakeatte Mini!"
+      ]
+    },
+    {
+      "name": "The Incredible Gyoukai Video Junk Boy",
+      "rarity": 88,
+      "aliases": [
+        "Junk Boy",
+        "THE INCREDIBLE GYÔKAI VIDEO JUNK BOY"
+      ]
+    },
+    {
+      "name": "The Journey Home",
+      "rarity": 88,
+      "aliases": [
+        "Space Bug"
+      ]
+    },
+    {
+      "name": "The Kawai Complex Guide to Manners and Hostel Behavior",
+      "rarity": 88,
+      "aliases": [
+        "Bokura wa Minna Kawai-Sou",
+        "The Kawai Complex Guide to Manors and Hostel Behavior"
+      ]
+    },
+    {
+      "name": "The Larks' Moving Day",
+      "rarity": 88,
+      "aliases": [
+        "Hibari no Yadogae"
+      ]
+    },
+    {
+      "name": "The Legend of Super Normal City Kashiwa",
+      "rarity": 88,
+      "aliases": [
+        "Chō Futsū Toshi Kashiwa Densetsu"
+      ]
+    },
+    {
+      "name": "The Legend of Super Normal City Kashiwa R",
+      "rarity": 88,
+      "aliases": [
+        "Chou Futsuu Toshi Kashiwa Densetsu R",
+        "Chō Futsū Toshi Kashiwa Densetsu R"
+      ]
+    },
+    {
+      "name": "The Legend of Super Normal City Kashiwa Z",
+      "rarity": 88,
+      "aliases": [
+        "Chou Futsuu Toshi Kashiwa Densetsu Z",
+        "Chō Futsū Toshi Kashiwa Densetsu Z"
+      ]
+    },
+    {
+      "name": "The Legend of the Legendary Heroes",
+      "rarity": 88,
+      "aliases": [
+        "Densetsu no Yuusha no Densetsu",
+        "Legend of the Legendary Heroes"
+      ]
+    },
+    {
+      "name": "The Little Lies We All Tell",
+      "rarity": 88,
+      "aliases": [
+        "4 nin wa Sorezore Uso wo Tsuku",
+        "Yonin wa Sorezore Uso o Tsuku"
+      ]
+    },
+    {
+      "name": "The Maid I Hired Recently is Mysterious",
+      "rarity": 88,
+      "aliases": [
+        "La criada que he contratado es misteriosa",
+        "Saikin Yatotta Maid ga Ayashii",
+        "Saikin Yatotta Meido ga Ayashii"
+      ]
+    },
+    {
+      "name": "The Marshmallow Times",
+      "rarity": 88,
+      "aliases": [
+        "Mashumaro Taimusu"
+      ]
+    },
+    {
+      "name": "The Master of Killing Time",
+      "rarity": 88,
+      "aliases": [
+        "Tonari no Seki-kun",
+        "Tonari no Seki-kun: The Master of Killing Time"
+      ]
+    },
+    {
+      "name": "The Master of Ragnarok & Blesser of Einherjar",
+      "rarity": 88,
+      "aliases": [
+        "Hyakuren no Haou to Seiyaku no Valkyria"
+      ]
+    },
+    {
+      "name": "The Melancholy of Haruhi Suzumiya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Melancholy of Haruhi Suzumiya (2009)",
+      "rarity": 88,
+      "aliases": [
+        "La malinconia di Haruhi Suzumiya (2009)",
+        "Suzumiya Haruhi no Yuuutsu 2009"
+      ]
+    },
+    {
+      "name": "The Mischievous Twins / The Twins at St. Clare's",
+      "rarity": 88,
+      "aliases": [
+        "As Gémeas de Santa Clara",
+        "Hanni & Nanni",
+        "LES BESSONES A ST. CLARE`S",
+        "Les jumelles de St-Clare",
+        "Ochame na Futago",
+        "Ochame na Futago: Clare Gakuin Monogatari",
+        "The Mischievous Twins",
+        "Una scuola per cambiare"
+      ]
+    },
+    {
+      "name": "The Miyakawa Family's Hunger",
+      "rarity": 88,
+      "aliases": [
+        "Miyakawa ke no Kuufuku"
+      ]
+    },
+    {
+      "name": "The Monster Next Door OVA (2013)",
+      "rarity": 88,
+      "aliases": [
+        "My Little Monster OVA",
+        "Tonari no Kaibutsu-kun OAV"
+      ]
+    },
+    {
+      "name": "The Morose Mononokean",
+      "rarity": 88,
+      "aliases": [
+        "Fukigen na Mononokean",
+        "Mononokean l'imbronciato"
+      ]
+    },
+    {
+      "name": "The Morose Mononokean II",
+      "rarity": 88,
+      "aliases": [
+        "Fukigen na Mononokean 2",
+        "Fukigen na Mononokean Tsuzuki",
+        "Mononokean l'imbronciato 2"
+      ]
+    },
+    {
+      "name": "The Night is Short Walk On, Girl",
+      "rarity": 55,
+      "aliases": [
+        "Yoru wa Mijikashi Aruke yo Otome"
+      ]
+    },
+    {
+      "name": "The Orange Alien Appears",
+      "rarity": 88,
+      "aliases": [
+        "Mikan Seijin Arawaru",
+        "Orange Alien"
+      ]
+    },
+    {
+      "name": "The Panda's Great Adventure",
+      "rarity": 88,
+      "aliases": [
+        "As Aventuras do Ursinho Panda",
+        "Las aventuras del osito panda",
+        "Les aventures de Panda",
+        "Orsetto Panda e gli amici della foresta",
+        "Panda no Daibouken",
+        "Panda seikkailee",
+        "Pandamaci kalandjai"
+      ]
+    },
+    {
+      "name": "The Pet Girl of Sakurasou",
+      "rarity": 88,
+      "aliases": [
+        "Sakura-sou no Pet na Kanojo"
+      ]
+    },
+    {
+      "name": "The Prince of Tennis - the Prince of Yakiniku",
+      "rarity": 88,
+      "aliases": [
+        "Tennis no Ouji-sama - Zenkoku Taikai hen Final 00"
+      ]
+    },
+    {
+      "name": "The Pumpkin Wine",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Quintessential Quintuplets",
+      "rarity": 88,
+      "aliases": [
+        "Go Toubun no Hanayome"
+      ]
+    },
+    {
+      "name": "The Quintessential Quintuplets 2",
+      "rarity": 88,
+      "aliases": [
+        "Go-Toubun no Hanayome 2"
+      ]
+    },
+    {
+      "name": "The Quintessential Quintuplets 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "Go-Toubun no Hanayome II",
+        "Gotoubun no Hanayome 2nd Season"
+      ]
+    },
+    {
+      "name": "The Quintessential Quintuplets the Movie",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Go Toubun no Hanayome",
+        "The Quintessential Quintuplets - La película",
+        "The Quintessential Quintuplets Movie",
+        "The Quintessential Quintuplets O Filme"
+      ]
+    },
+    {
+      "name": "The Reincarnated Sage's Alternate World Life: I Got a Second Profession, and Became the Most Powerful in the World",
+      "rarity": 88,
+      "aliases": [
+        "My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World!",
+        "Tensei Kenja no Isekai Life",
+        "Tensei Kenja no Isekai Life ~Daini no Shokugyō o Ete, Sekai Saikyō ni Narimashita~",
+        "Tensei Kenja no Isekai Life: Daini no Shokugyou o Ete, Sekai Saikyou ni Narimashita",
+        "Tensei Kenja no Isekai Raifu ~Daini no Shokugyou o Ete, Sekai Saikyou ni Narimashita~"
+      ]
+    },
+    {
+      "name": "The Round Happiness a Cat Gave",
+      "rarity": 88,
+      "aliases": [
+        "Neko ga Kureta Marui Shiawase"
+      ]
+    },
+    {
+      "name": "The Royal Tutor movie",
+      "rarity": 88,
+      "aliases": [
+        "Oushitsu Kyoushi Heine film"
+      ]
+    },
+    {
+      "name": "The Ryuo's Work is Never Done!",
+      "rarity": 88,
+      "aliases": [
+        "Ryuuou no Oshigoto",
+        "Ryûô`s Work Is Never Done!",
+        "Ryūō no oshigoto!"
+      ]
+    },
+    {
+      "name": "The Secret of Nogizaka Haruka: Purity",
+      "rarity": 88,
+      "aliases": [
+        "Nogizaka Haruka no Himitsu - Purezza",
+        "Nogizaka Haruka no Himitsu Pyuarettsua♪"
+      ]
+    },
+    {
+      "name": "The Slime Diaries: That Time I Got Reincarnated as a Slime",
+      "rarity": 88,
+      "aliases": [
+        "Tensura Nikki: Tensei shitara Suraimu Datta Ken"
+      ]
+    },
+    {
+      "name": "The Society for the Study of Modern Visual Culture",
+      "rarity": 88,
+      "aliases": [
+        "Genshiken Nidaime",
+        "Genshiken Second Generation",
+        "Genshiken Second Season"
+      ]
+    },
+    {
+      "name": "The Space Between the Sky and the Sea",
+      "rarity": 88,
+      "aliases": [
+        "Between the Sky and Sea",
+        "Sora to Umi no Aida",
+        "Space Fish: Between the Sky and Sea"
+      ]
+    },
+    {
+      "name": "The Story of Saiunkoku",
+      "rarity": 88,
+      "aliases": [
+        "Colourcloud Palace",
+        "Saiunkoku Monogatari"
+      ]
+    },
+    {
+      "name": "The Story of Saiunkoku 2nd Series",
+      "rarity": 88,
+      "aliases": [
+        "Saiunkoku Monogatari Sekando Shiizun"
+      ]
+    },
+    {
+      "name": "The Story of the Sextuplets and a Horse",
+      "rarity": 88,
+      "aliases": [
+        "Mutsugo to Ouma no Monogatari"
+      ]
+    },
+    {
+      "name": "The Tatami Galaxy",
+      "rarity": 88,
+      "aliases": [
+        "Yojouhan Shinwa Taikei"
+      ]
+    },
+    {
+      "name": "The Tatami Galaxy, Land Submarine Special",
+      "rarity": 88,
+      "aliases": [
+        "The Tatami Galaxy Special"
+      ]
+    },
+    {
+      "name": "The Three Musketeers in Boots",
+      "rarity": 88,
+      "aliases": [
+        "Continuaban llamándole El Gato con Botas",
+        "Continuavam a Chamar-lhe o Gato das Botas",
+        "Continuavano a chiamarlo il gatto con gli stivali",
+        "Csizmás Kandúr a vadnyugaton",
+        "Kocour v botách: Na divokém západě",
+        "Nagagutsu Sanjuushi",
+        "Nagagutsu Sanjyuushi",
+        "Return of Pero"
+      ]
+    },
+    {
+      "name": "The Underwater Tyrant",
+      "rarity": 88,
+      "aliases": [
+        "Kaitei no Bokun",
+        "Kaitei no Boukun"
+      ]
+    },
+    {
+      "name": "The Unlucky Butterfly",
+      "rarity": 88,
+      "aliases": [
+        "Cho no Sainan"
+      ]
+    },
+    {
+      "name": "The Vampire Dies in No Time",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Vampire Dies in No Time Season 2",
+      "rarity": 88,
+      "aliases": [
+        "Kyuuketsuki Sugu Shinu 2",
+        "The Vampire Dies in No Time 2"
+      ]
+    },
+    {
+      "name": "The Very Short Azumanga Daioh Movie",
+      "rarity": 88,
+      "aliases": [
+        "Azumanga Daiou The Animation"
+      ]
+    },
+    {
+      "name": "The Way of the Househusband (2023)",
+      "rarity": 88,
+      "aliases": [
+        "La Via Del Grembiule - Lo Yakuza Casalingo 2",
+        "La Via Del Grembiule 2"
+      ]
+    },
+    {
+      "name": "The Way of the Househusband 2",
+      "rarity": 88,
+      "aliases": [
+        "Gokushufudou 2"
+      ]
+    },
+    {
+      "name": "The Wiseman's Grandchild",
+      "rarity": 88,
+      "aliases": [
+        "Kenja no Mago",
+        "Wise Man's Grandchild"
+      ]
+    },
+    {
+      "name": "The World God only knows",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The World God Only Knows - Magical Star Kanon 100%",
+      "rarity": 88,
+      "aliases": [
+        "Kami nomi zo Shiru Sekai: Magical Star Kanon 100%",
+        "The World God Only Knows 2013 OAD",
+        "The World God Only Knows OVA: Magical Star Kanon 100%"
+      ]
+    },
+    {
+      "name": "The World God Only Knows - Tenri Arc",
+      "rarity": 88,
+      "aliases": [
+        "Kami nomi zo Shiru Sekai OVA",
+        "Kami nomi zo Shiru Sekai: Tenri Hen",
+        "The World God Only Knows - Tenri Hen",
+        "The World God Only Knows OVA: Tenri Arc"
+      ]
+    },
+    {
+      "name": "The World God Only Knows II",
+      "rarity": 88,
+      "aliases": [
+        "Kami nomi zo Shiru Sekai II",
+        "Que sa volonté soit faite saison 2"
+      ]
+    },
+    {
+      "name": "The World God only Knows OAD (2011)",
+      "rarity": 88,
+      "aliases": [
+        "Kami nomi zo shiru sekai OAD I"
+      ]
+    },
+    {
+      "name": "The World God only Knows: Goddesses Arc",
+      "rarity": 88,
+      "aliases": [
+        "Kami Nomi zo Shiru Sekai: Megami-Hen",
+        "Que sa volonté soit faite saison 3",
+        "The World God Only Knows: Goddesses",
+        "The World God only Knows III"
+      ]
+    },
+    {
+      "name": "The World of Narue",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "The Yakuza's Guide to Babysitting",
+      "rarity": 88,
+      "aliases": [
+        "Kumichou Musume to Sewagakari"
+      ]
+    },
+    {
+      "name": "The Young Innkeeper Is a Grade Schooler!",
+      "rarity": 88,
+      "aliases": [
+        "La locanda di Okko",
+        "Okkin hostinec",
+        "Okko szállója",
+        "Wakaokami wa Shougakusei"
+      ]
+    },
+    {
+      "name": "The Young Innkeeper Is a Grade Schooler! Movie",
+      "rarity": 88,
+      "aliases": [
+        "Gekijouban Wakaokami wa Shougakusei!",
+        "Okko und ihre Geisterfreunde -Der Film-",
+        "Okko, el hostal y sus fantasmas",
+        "Waka Okami wa Shogakusei film"
+      ]
+    },
+    {
+      "name": "There's a Problem With This Art Club!",
+      "rarity": 88,
+      "aliases": [
+        "Kono Bijutsubu ni wa Mondai ga Aru",
+        "This Art Club Has a Problem!"
+      ]
+    },
+    {
+      "name": "There's No Cure for My Brother Being Around Me!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "There's No Cure for My Brother Being Around Me! 3",
+      "rarity": 88,
+      "aliases": [
+        "Ani ni Tsukeru Kusuri wa Nai 3"
+      ]
+    },
+    {
+      "name": "There's No Cure for My Brother Being Around Me! 4",
+      "rarity": 88,
+      "aliases": [
+        "Ani ni Tsukeru Kusuri wa Nai 4"
+      ]
+    },
+    {
+      "name": "Thermae Romae",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Thermae Romae Novae",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "This is the Police Station in Front of Kameari Park in Katsushika Ward",
+      "rarity": 88,
+      "aliases": [
+        "Kochira Katsushika-ku Kamearikouen-mae Hashutsujo"
+      ]
+    },
+    {
+      "name": "This is the Police Station in Front of Kameari Park in Katsushika Ward The Final - Ryotsu Kankichi's last day",
+      "rarity": 88,
+      "aliases": [
+        "Kochira Katsushikaku Kameari Kouenmae Hashutsujo The Final",
+        "Kochira Katsushikaku Kameari Kouenmae Hashutsujo The Final - Ryoutsu Kakichi Saigo no Hi"
+      ]
+    },
+    {
+      "name": "This Ugly Yet Beautiful World",
+      "rarity": 88,
+      "aliases": [
+        "Kono Minikuku mo Utsukushii Sekai"
+      ]
+    },
+    {
+      "name": "Three Leaves, Three Colors",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Time Bokan",
+      "rarity": 88,
+      "aliases": [
+        "La Maquina del Tiempo",
+        "Les chevaliers du temps",
+        "Time Bokan - La macchina del tempo",
+        "TimeFighters"
+      ]
+    },
+    {
+      "name": "Time Bokan 24",
+      "rarity": 88,
+      "aliases": [
+        "Taimubokan Twenty Four"
+      ]
+    },
+    {
+      "name": "Time Bokan Series: Time Patrol Tai Otasukeman",
+      "rarity": 88,
+      "aliases": [
+        "I predatori del tempo"
+      ]
+    },
+    {
+      "name": "Tiny Old Man's Diary",
+      "rarity": 88,
+      "aliases": [
+        "Chiisana Ojisan"
+      ]
+    },
+    {
+      "name": "To Be Hero",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "To be Heroine",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "To Heart",
+      "rarity": 88,
+      "aliases": [
+        "Tu Hato"
+      ]
+    },
+    {
+      "name": "To Heart - Remember my Memories",
+      "rarity": 88,
+      "aliases": [
+        "To Heart R",
+        "Tu Haato: Remember my Memories"
+      ]
+    },
+    {
+      "name": "To Heart 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "To Heart 2 ad",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "To Heart 2 ad Plus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "To Heart 2 Dungeon Travelers",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "To Heart 2 OAV",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "To Heart Omake",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "To Love-Ru- Trouble",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "To LOVE-Ru: Trouble - Darkness 2nd",
+      "rarity": 88,
+      "aliases": [
+        "To LOVE-Ru Darkness 2nd"
+      ]
+    },
+    {
+      "name": "To Love-Ru: Trouble - Darkness OAD",
+      "rarity": 88,
+      "aliases": [
+        "To LOVE루 -트러블- 다크니스 OAD"
+      ]
+    },
+    {
+      "name": "To Love-Ru: Trouble - Multiplication - Mae kara Ushiro kara",
+      "rarity": 88,
+      "aliases": [
+        "To LOVE-Ru - Trouble 2017",
+        "To LOVE루 -트러블- Multiplication ~앞에서 뒤에서~"
+      ]
+    },
+    {
+      "name": "To LOVE-Ru: Trouble OVA",
+      "rarity": 88,
+      "aliases": [
+        "To LOVE Ru OAV"
+      ]
+    },
+    {
+      "name": "Today's Asuka Show",
+      "rarity": 88,
+      "aliases": [
+        "Kyou no Asuka Show"
+      ]
+    },
+    {
+      "name": "Today's Menu for Emiya Family",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Today's Menu for the Emiya Family",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Today, in Class 5-2",
+      "rarity": 88,
+      "aliases": [
+        "Kyou no Go no Ni / Kyou no Gononi"
+      ]
+    },
+    {
+      "name": "Toilet-bound Hanako-kun",
+      "rarity": 88,
+      "aliases": [
+        "Hanako, duch ze szkolnej toalety",
+        "Hanako-kun e os Mistérios do Colégio Kamome",
+        "Hanako-kun: El fantasma del lavabo",
+        "Jibaku Shonen Hanako-kun",
+        "Jibaku Shounen Hanako kun",
+        "Mein Schulgeist Hanako"
+      ]
+    },
+    {
+      "name": "Token Ranbu Hanamaru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tokimeki Memorial - Only Love",
+      "rarity": 88,
+      "aliases": [
+        "Tokimeki Memorial",
+        "Tokimeki Memoriaru Only Love"
+      ]
+    },
+    {
+      "name": "Tokyo 7th Sisters",
+      "rarity": 88,
+      "aliases": [
+        "Tokyo 7th Sisters: Bokura wa Aozora ni Naru"
+      ]
+    },
+    {
+      "name": "Tokyo Marble Chocolate",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tokyo Mew Mew New ♡ 2nd Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tokyo Mew Mew New~♡",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tokyo Ravens",
+      "rarity": 88,
+      "aliases": [
+        "Tokyo Reivunzu"
+      ]
+    },
+    {
+      "name": "Tokyo University Story",
+      "rarity": 88,
+      "aliases": [
+        "Tokyo Daigaku Monogatari"
+      ]
+    },
+    {
+      "name": "Tomo-chan is a Girl!",
+      "rarity": 88,
+      "aliases": [
+        "Tomo-chan est une fille !",
+        "Tomo-chan wa Onnanoko!"
+      ]
+    },
+    {
+      "name": "Tomorrow's Nadja",
+      "rarity": 88,
+      "aliases": [
+        "Ashita no Nadja",
+        "Nadja",
+        "Nadja Apple Fields",
+        "Nadja Applefield",
+        "Nadja del mañana"
+      ]
+    },
+    {
+      "name": "Tonagura!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tonari no Seki-kun OAV",
+      "rarity": 88,
+      "aliases": [
+        "Tonari no Seki-kun OAD"
+      ]
+    },
+    {
+      "name": "TONIKAWA: Over The Moon For You",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "TONIKAWA: Over The Moon For You 2",
+      "rarity": 88,
+      "aliases": [
+        "Tonikaku Kawaii Ni Ki"
+      ]
+    },
+    {
+      "name": "TONIKAWA: Over the Moon for You Season 2",
+      "rarity": 88,
+      "aliases": [
+        "tonikaku kawaii 2"
+      ]
+    },
+    {
+      "name": "Tonkatsu DJ Agetarou",
+      "rarity": 88,
+      "aliases": [
+        "Tonkatsu DJ Agetaro"
+      ]
+    },
+    {
+      "name": "Tono to Issho",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tono to issho (TV)",
+      "rarity": 88,
+      "aliases": [
+        "Tono to Issho: Ippunkan Gekijou"
+      ]
+    },
+    {
+      "name": "Too Cute Crisis",
+      "rarity": 88,
+      "aliases": [
+        "Kawaisugi Crisis",
+        "Kawaisugi Kuraishisu"
+      ]
+    },
+    {
+      "name": "Topo Gigio 1",
+      "rarity": 88,
+      "aliases": [
+        "Bentornato Topo Gigio",
+        "Topo Gigio",
+        "Topo Gigio, die Weltraummaus (1. Staffel)"
+      ]
+    },
+    {
+      "name": "Tora to Mike Animation",
+      "rarity": 88,
+      "aliases": [
+        "Tora to Mike"
+      ]
+    },
+    {
+      "name": "Toradora!",
+      "rarity": 88,
+      "aliases": [
+        "TIGER x DRAGON!",
+        "TIGER×DRAGON！"
+      ]
+    },
+    {
+      "name": "Toradora! SOS",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toradora! The True Meaning of Bentou",
+      "rarity": 88,
+      "aliases": [
+        "Toradora Special OAV  Bentou no Gokui",
+        "Toradora! Bentou no Gokui"
+      ]
+    },
+    {
+      "name": "Touken Ranbu: Hanamaru 2",
+      "rarity": 88,
+      "aliases": [
+        "Touken Ranbu Hanamaru 2018"
+      ]
+    },
+    {
+      "name": "Tower of Druaga",
+      "rarity": 88,
+      "aliases": [
+        "Druaga no Tou"
+      ]
+    },
+    {
+      "name": "Toy Box Series Episode 3: Picture Book 1936",
+      "rarity": 88,
+      "aliases": [
+        "Omocha-Bako Series",
+        "Omocha-bako Series, dai-3-wa: Ehon 1936-nen"
+      ]
+    },
+    {
+      "name": "Transforming Girls",
+      "rarity": 88,
+      "aliases": [
+        "Henkei Shoujo"
+      ]
+    },
+    {
+      "name": "Trouble Chocolate",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Troublesome Old Man",
+      "rarity": 88,
+      "aliases": [
+        "Komatta Jii-san"
+      ]
+    },
+    {
+      "name": "True Cooking Master Boy 2nd Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsubomi's Secrets",
+      "rarity": 88,
+      "aliases": [
+        "Naisho no Tsubomi"
+      ]
+    },
+    {
+      "name": "Tsugumomo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsukimonogatari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsukimonogatari: Yotsugi Doll",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsukuyomi Moon Phase",
+      "rarity": 88,
+      "aliases": [
+        "Tsukuyomi"
+      ]
+    },
+    {
+      "name": "Tsuredure Children",
+      "rarity": 88,
+      "aliases": [
+        "Tsurezure Children",
+        "Tsurezure Chirudoren"
+      ]
+    },
+    {
+      "name": "Tsuyokiss Cool x Sweet",
+      "rarity": 88,
+      "aliases": [
+        "Tsuyokiss Cool×Sweet",
+        "Tsuyokisu Kuuru Suiito"
+      ]
+    },
+    {
+      "name": "Turning Girls",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Twelve Warrior Explosive Eto Rangers",
+      "rarity": 88,
+      "aliases": [
+        "Juuni Senshi Bakuretsu Eto Ranger"
+      ]
+    },
+    {
+      "name": "Twin Angel: Twinkle Paradise",
+      "rarity": 88,
+      "aliases": [
+        "Kaito Tenshi Twin Angel ~Kyun Kyun Tokimeki Paradise!!~",
+        "Kaitou Tenshi Tsuin Enjeru Kyun Kyun Tokimeki Paradise",
+        "Kaitou Tenshi Twin Angel TV",
+        "Kaitou Tenshi Twin Angel: Kyun Kyun Tokimeki Paradise!!",
+        "Twin Angel"
+      ]
+    },
+    {
+      "name": "Twin Princesses of the Mysterious Star",
+      "rarity": 88,
+      "aliases": [
+        "As Princesas Gémeas do Planeta Maravilha",
+        "Fushigi Boshi no Futago Hime",
+        "Futago Hime",
+        "Twin Princess - Principesse Gemelle",
+        "Twin Princess of Wonder Planet"
+      ]
+    },
+    {
+      "name": "Uchi no 3 Shimai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Uchitama?! Have you seen my Tama?",
+      "rarity": 88,
+      "aliases": [
+        "Uchi Tama",
+        "Uchi Tama?! Uchi no Tama Shirimasen ka?"
+      ]
+    },
+    {
+      "name": "UFO Baby",
+      "rarity": 88,
+      "aliases": [
+        "Daa! Daa! Daa!"
+      ]
+    },
+    {
+      "name": "UFO Ultramaiden Valkyrie",
+      "rarity": 88,
+      "aliases": [
+        "UFO Princess Valkyrie",
+        "Ufo Princess Valkure",
+        "Yuufou Purinsesu Warukyuure"
+      ]
+    },
+    {
+      "name": "UFO Ultramaiden Valkyrie 2: December Nocturne",
+      "rarity": 88,
+      "aliases": [
+        "UFO Princess Valkyrie: Juunigatsu no Yasoukyoku",
+        "Ufo Princess Valkure 2"
+      ]
+    },
+    {
+      "name": "UFO Ultramaiden Valkyrie 3: Bride of Celestial Souls' Day",
+      "rarity": 88,
+      "aliases": [
+        "UFO Princess Valkyrie: Seireisetsu no Hanayome",
+        "Ufo Princess Valkure 3"
+      ]
+    },
+    {
+      "name": "UFO Ultramaiden Valkyrie 4: Banquet of Time, Dreams, and Galaxies",
+      "rarity": 88,
+      "aliases": [
+        "UFO Princess Valkyrie: Toki to Yume to Ginga no Utage",
+        "Ufo Princess Valkure 4"
+      ]
+    },
+    {
+      "name": "UFO Ultramaiden Valkyrie OVA Special: Bridal Training",
+      "rarity": 88,
+      "aliases": [
+        "UFO Princess Valkyrie - Special"
+      ]
+    },
+    {
+      "name": "UG Ultimate Girl",
+      "rarity": 88,
+      "aliases": [
+        "UG*Ultimate Girls",
+        "Ultimate Girls"
+      ]
+    },
+    {
+      "name": "Ugokie Kori no Tatehiki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ultimate Otaku Teacher",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ultimate Otaku Teacher (Web)",
+      "rarity": 88,
+      "aliases": [
+        "Denpa Kyoushi (Web)"
+      ]
+    },
+    {
+      "name": "Ultra Maniac (2003)",
+      "rarity": 88,
+      "aliases": [
+        "Streghe per Amore",
+        "Ultra Maniac",
+        "Ultra Maniac TV",
+        "Urutora Maniakku"
+      ]
+    },
+    {
+      "name": "Umayon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Umayuru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Umisea",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Unagi-Inu at Night",
+      "rarity": 88,
+      "aliases": [
+        "Yoru no Unagi Inu"
+      ]
+    },
+    {
+      "name": "Uncle From Another World",
+      "rarity": 88,
+      "aliases": [
+        "Chú tôi trở về từ dị giới",
+        "Coma héroïque dans un autre monde",
+        "Isekai Ojisan",
+        "Mi tío es de otro mundo",
+        "Másvilági nagybátyám",
+        "O Tio de Outro Mundo",
+        "Rođak s drugog svijeta",
+        "Strýček z jiného světa",
+        "Unchiul dintr-o altă lume"
+      ]
+    },
+    {
+      "name": "Undead Unluck",
+      "rarity": 88,
+      "aliases": [
+        "Andeddo Anrakku"
+      ]
+    },
+    {
+      "name": "Unko-san",
+      "rarity": 88,
+      "aliases": [
+        "Unko-san: Tsuiteru Hito ni Shika Mienai Yousei"
+      ]
+    },
+    {
+      "name": "Upotte!! OAD",
+      "rarity": 88,
+      "aliases": [
+        "Upotte!!: Measure Up! Smile!",
+        "Upotte!!: Miatte Waratte"
+      ]
+    },
+    {
+      "name": "Urahara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Uramichi Onii-san",
+      "rarity": 88,
+      "aliases": [
+        "Life Lessons with Uramichi Oniisan"
+      ]
+    },
+    {
+      "name": "Urara Meirochou",
+      "rarity": 88,
+      "aliases": [
+        "Adivina como puedas",
+        "Urara Meirocho"
+      ]
+    },
+    {
+      "name": "Urashimasakatasen's Daily Lives",
+      "rarity": 88,
+      "aliases": [
+        "Days of Urashimasakatasen",
+        "Urashimasakatasen no Nichijo",
+        "Urashimasakatasen no Nichijou"
+      ]
+    },
+    {
+      "name": "Urawa no Usagi-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Urusei Yatsura (2022)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Urusei Yatsura Movie 3: Remember My Love",
+      "rarity": 88,
+      "aliases": [
+        "Lamu - Remember my love",
+        "Urusei Yatsura 3: Remember My Love",
+        "Urusei Yatsura Movie 3"
+      ]
+    },
+    {
+      "name": "Urusei Yatsura Movie 4: Lum The Forever",
+      "rarity": 88,
+      "aliases": [
+        "Lamu - Lum the forever",
+        "Lamù - Forever",
+        "Lamù - the Forever",
+        "Urusei Yatsura 4: Lum the Forever",
+        "Urusei Yatsura Movie 4"
+      ]
+    },
+    {
+      "name": "Urusei Yatsura Movie 5: Final",
+      "rarity": 88,
+      "aliases": [
+        "Lamu - The final chapter",
+        "Lamù - Final Chapter",
+        "Lamù La ragazza nello spazio - The Movie: Final chapter",
+        "Urusei Yatsura Movie 5",
+        "Urusei Yatsura Movie 5: The Final Chapter",
+        "Urusei Yatsura: Kanketsuhen"
+      ]
+    },
+    {
+      "name": "Urusei Yatsura Movie 6 - Always My Darling",
+      "rarity": 88,
+      "aliases": [
+        "Lamu - Always my darling",
+        "Lamù - Sei sempre il mio tesoruccio",
+        "Urusei Yatsura Movie 6",
+        "Urusei Yatsura: Itsudatte My Darling"
+      ]
+    },
+    {
+      "name": "Urusei Yatsura: Beautiful Dreamer",
+      "rarity": 88,
+      "aliases": [
+        "Beautiful Dreamer",
+        "Lamu - Beautiful Dreamer",
+        "Urusei Yatsura 2: Beautiful Dreamer",
+        "Urusei Yatsura Movie 2"
+      ]
+    },
+    {
+      "name": "Urusei Yatsura: Only You",
+      "rarity": 88,
+      "aliases": [
+        "Lamu - Only You",
+        "Urusei Yatsura Movie 1",
+        "Urusei Yatsura Movie 1: Only You"
+      ]
+    },
+    {
+      "name": "Usaru-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Usavich",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Use Head Like So. Also, Use Card Like So.",
+      "rarity": 88,
+      "aliases": [
+        "Atama wa Tsukaiyo",
+        "Atama wa Tsukaiyou"
+      ]
+    },
+    {
+      "name": "Ushio and Tora",
+      "rarity": 88,
+      "aliases": [
+        "Ushio to Tora"
+      ]
+    },
+    {
+      "name": "Uta no Prince Sama Maji Love Kingdom movie",
+      "rarity": 88,
+      "aliases": [
+        "Gekijouban Uta no Prince-sama: Maji Love Kingdom",
+        "Uta no Prince sama Movie",
+        "Uta no☆Prince-sama Maji Love Kingdom"
+      ]
+    },
+    {
+      "name": "Uta no Prince-sama Maji Love 1000%",
+      "rarity": 88,
+      "aliases": [
+        "Uta no ☆ Purinsu-sama ♪ Maji Rabu 1000%"
+      ]
+    },
+    {
+      "name": "Uta no Princesama Maji Love Starish Tours",
+      "rarity": 88,
+      "aliases": [
+        "Gekijouban Uta no Prince-sama: Maji Love Starish Tours",
+        "Uta no☆Princesama♪ Maji Love ST☆RISH Tours"
+      ]
+    },
+    {
+      "name": "Uta no Princesama Maji Love Starish Tours: The Start of a Journey",
+      "rarity": 88,
+      "aliases": [
+        "Uta no Princesama Maji Love Starish Tours Tabi no Hajimari",
+        "Utano☆Princesama♪ Maji Love ST☆RISH Tours: Tabi no Hajimari"
+      ]
+    },
+    {
+      "name": "Utano☆Princesama Legend Star",
+      "rarity": 88,
+      "aliases": [
+        "Uta no Prince-sama Maji LOVE Legend Star"
+      ]
+    },
+    {
+      "name": "UtaPri 2000%",
+      "rarity": 88,
+      "aliases": [
+        "Uta no Prince Sama 2",
+        "Uta no Prince sama Maji Love 2000",
+        "Uta no ☆ Purinsu-sama ♪ Maji Rabu 2000%"
+      ]
+    },
+    {
+      "name": "UtaPri Prince-sama: Maji Love Revolutions",
+      "rarity": 88,
+      "aliases": [
+        "Uta no Prince Sama Maji Love Revolutions",
+        "Utano Princesama: Revolutions"
+      ]
+    },
+    {
+      "name": "Uzaki-chan Wants to Hang Out!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Uzaki-chan Wants to Hang Out! 2",
+      "rarity": 88,
+      "aliases": [
+        "Uzaki chan wa Asobitai 2",
+        "Uzaki-chan Wants to Hang Out! (2022)",
+        "Uzaki-chan wa Asobitai! Double"
+      ]
+    },
+    {
+      "name": "Val x Love",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Val × Love",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Vampire Holmes",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Vampiyan Kids",
+      "rarity": 88,
+      "aliases": [
+        "Banpaiyan Kizzu",
+        "I Vampiriani - Vampiri Vegetariani"
+      ]
+    },
+    {
+      "name": "Vermeil in Gold - A Magician Pushes Through the Magical World With the Strongest Disaster",
+      "rarity": 88,
+      "aliases": [
+        "Kinsou no Vermeil",
+        "Kinsou no Vermeil: Gakeppuchi Majutsushi wa Saikyou no Yakusai to Mahou Sekai o Tsukisusumu",
+        "Kinsou no Verumeiyu: Gakeppuchi Majutsushi wa Saikyou no Yakusai to Mahou Sekai wo Tsukisusumu",
+        "Vermeil in Gold",
+        "Vermeil in Gold - Il mago a rischio bocciatura e la calamità più forte si fanno strada nel mondo della magia"
+      ]
+    },
+    {
+      "name": "Very Private Lesson",
+      "rarity": 88,
+      "aliases": [
+        "Kyoukasho ni Nai"
+      ]
+    },
+    {
+      "name": "Vicky the Little Viking",
+      "rarity": 88,
+      "aliases": [
+        "Chiisana Viking Vickie",
+        "Vic le Viking",
+        "Vickie il vichingo",
+        "Vickie, o Viking",
+        "Vicky a viking",
+        "Vicky el Vikingo",
+        "Vikingler",
+        "Wickie de Viking",
+        "Wickie und die starken Männer",
+        "Wickie, syn wikingów"
+      ]
+    },
+    {
+      "name": "Video Girl Ai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Vlad Love",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wacky TV Nanana",
+      "rarity": 88,
+      "aliases": [
+        "TV Yarou Nanana"
+      ]
+    },
+    {
+      "name": "Wacky TV Nanana 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "TV Yarou Nanana 2",
+        "TV Yarou Nanana: Wakuwaku Doukutsu Lan",
+        "TV Yarou Nanana: Wakuwaku Doukutsu Land"
+      ]
+    },
+    {
+      "name": "Wacky TV Nanana: Hunt the Legendary Kraken!",
+      "rarity": 88,
+      "aliases": [
+        "TV Yarou Nanana Kaibutsu Kraken o Oe"
+      ]
+    },
+    {
+      "name": "Wagamama High Spec",
+      "rarity": 88,
+      "aliases": [
+        "Wagamama Haisupekku"
+      ]
+    },
+    {
+      "name": "Wagaya no Oinari-sama",
+      "rarity": 88,
+      "aliases": [
+        "Our Home's Fox Deity."
+      ]
+    },
+    {
+      "name": "Wagaya no Oinari-sama - Specials",
+      "rarity": 88,
+      "aliases": [
+        "Wagaya no Oinari-sama - Special"
+      ]
+    },
+    {
+      "name": "Wait for Me",
+      "rarity": 88,
+      "aliases": [
+        "Gosho Aoyama Short Stories 01"
+      ]
+    },
+    {
+      "name": "Waiting in the Summer",
+      "rarity": 88,
+      "aliases": [
+        "Ano Natsu De Matteru"
+      ]
+    },
+    {
+      "name": "Wakaba Girl",
+      "rarity": 70,
+      "aliases": [
+        "Wakaba Gaaru"
+      ]
+    },
+    {
+      "name": "Wake Up, Girls! New Chapter",
+      "rarity": 88,
+      "aliases": [
+        "Wake Up Girls Shin Shou"
+      ]
+    },
+    {
+      "name": "Wandaba Style",
+      "rarity": 88,
+      "aliases": [
+        "Mousou Kagaku Series Wandaba Style",
+        "Mousou Kagaku Series Wandaba Sutairu",
+        "Wacky Science Fiction Series Wandaba Style"
+      ]
+    },
+    {
+      "name": "Washimo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Washimo 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Washimo 3",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Washimo 4",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Washimo 8",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wasteful Days of High School Girl",
+      "rarity": 88,
+      "aliases": [
+        "Joshikousei no Mudazukai",
+        "Wasteful Days of High School Girls"
+      ]
+    },
+    {
+      "name": "Watanuki's House",
+      "rarity": 88,
+      "aliases": [
+        "Watanuki san Chi no"
+      ]
+    },
+    {
+      "name": "Watanuki-san Chi to",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "WATATEN!: an Angel Flew Down to Me",
+      "rarity": 88,
+      "aliases": [
+        "Watashi ni Tenshi ga Maiorita"
+      ]
+    },
+    {
+      "name": "WATATEN!: An Angel Flew Down To Me - Precious Friends",
+      "rarity": 88,
+      "aliases": [
+        "Watashi ni Tenshi ga Maiorita Precious Friends"
+      ]
+    },
+    {
+      "name": "Wave, Listen to Me!",
+      "rarity": 88,
+      "aliases": [
+        "Born to be on Air",
+        "Nami yo Kiite Kure"
+      ]
+    },
+    {
+      "name": "We Never Learn / We Can't Study",
+      "rarity": 88,
+      "aliases": [
+        "Bokutachi wa Benkyo ga Dekinai"
+      ]
+    },
+    {
+      "name": "We Never Learn 2 / We Can't Study 2",
+      "rarity": 88,
+      "aliases": [
+        "Bokutachi wa Benkyou ga Dekinai 2"
+      ]
+    },
+    {
+      "name": "We Never Learn OAV",
+      "rarity": 88,
+      "aliases": [
+        "Boku-tachi wa Benkyō ga Dekinai OVA",
+        "Bokutachi wa Benkyou ga Dekinai OVA"
+      ]
+    },
+    {
+      "name": "We Never Learn!: BOKUBEN Season 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "We Never Learn: BOKUBEN",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "We Rent Tsukumogami",
+      "rarity": 88,
+      "aliases": [
+        "Tsukumogami Kashimasu"
+      ]
+    },
+    {
+      "name": "Wedding Peach",
+      "rarity": 88,
+      "aliases": [
+        "Ai Tenshi Densetsu Wedding Peach",
+        "Ai Tenshi Densetsu Wedingu Piichi",
+        "Wedding Peach - I Tanti Segreti di un Cuore Innamorato"
+      ]
+    },
+    {
+      "name": "Wedding Peach Last Episode",
+      "rarity": 88,
+      "aliases": [
+        "Wedding Peach Special 3"
+      ]
+    },
+    {
+      "name": "Wedding Peach Special 4",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wedding Peach Special 5",
+      "rarity": 88,
+      "aliases": [
+        "Wedding Peach - Music Video: Virgin Love"
+      ]
+    },
+    {
+      "name": "Wee Wendy",
+      "rarity": 88,
+      "aliases": [
+        "Memole",
+        "Memole dolce Memole"
+      ]
+    },
+    {
+      "name": "Weekly Shimakou",
+      "rarity": 88,
+      "aliases": [
+        "Shuukan Shimakou"
+      ]
+    },
+    {
+      "name": "Weiss Survive",
+      "rarity": 88,
+      "aliases": [
+        "Vaisu Savaibu / Weiß Survive"
+      ]
+    },
+    {
+      "name": "Weiß Survive R",
+      "rarity": 88,
+      "aliases": [
+        "Weiss Survive R"
+      ]
+    },
+    {
+      "name": "Welcome to Demon School! Iruma-kun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Welcome to Demon School! Iruma-kun 3",
+      "rarity": 88,
+      "aliases": [
+        "Mairimashita! Iruma-kun 3"
+      ]
+    },
+    {
+      "name": "Welcome to Demon School! Iruma-kun S2",
+      "rarity": 88,
+      "aliases": [
+        "Mairimashita! Iruma-kun 2nd Season"
+      ]
+    },
+    {
+      "name": "Welcome to Demon School! Iruma-kun Season 2",
+      "rarity": 88,
+      "aliases": [
+        "Mairimashita Iruma-kun 2021"
+      ]
+    },
+    {
+      "name": "Welcome to Lodoss Island!",
+      "rarity": 88,
+      "aliases": [
+        "Youkoso Lodoss-tou e!"
+      ]
+    },
+    {
+      "name": "Welcome to Otter's Labo",
+      "rarity": 88,
+      "aliases": [
+        "Kawauso Labo"
+      ]
+    },
+    {
+      "name": "Welcome to Pia Carrot!! 2 DX",
+      "rarity": 88,
+      "aliases": [
+        "Pia Carrot 2 DX",
+        "Pia Carrot e Youkoso!! 2 DX"
+      ]
+    },
+    {
+      "name": "Welcome to Rokuhoudou Café",
+      "rarity": 88,
+      "aliases": [
+        "Rokuhoudou Yotsuiro Biyori",
+        "Yotsuiro Biyori"
+      ]
+    },
+    {
+      "name": "Welcome to the JAPARI PARK",
+      "rarity": 88,
+      "aliases": [
+        "Youkoso Japari Park"
+      ]
+    },
+    {
+      "name": "What's Michael?",
+      "rarity": 88,
+      "aliases": [
+        "Ciao, io sono Michael"
+      ]
+    },
+    {
+      "name": "When Supernatural Battles Became Commonplace",
+      "rarity": 88,
+      "aliases": [
+        "Inou Battle Within Everyday Life",
+        "Inou Battle wa Nichijou-kei no Naka de",
+        "Inou-Battle wa Nichijou-kei no Naka de (InoBato)"
+      ]
+    },
+    {
+      "name": "When the Flower of Courage Blooms - The Story of Takashi Yanase and Anpanman",
+      "rarity": 88,
+      "aliases": [
+        "Yuuki no Hana ga Hiraku Toki",
+        "Yūki no Hana ga Hiraku Toki - Yanase Takashi"
+      ]
+    },
+    {
+      "name": "Whispered Words",
+      "rarity": 88,
+      "aliases": [
+        "Sasameki Koto"
+      ]
+    },
+    {
+      "name": "Why Raeliana Ended Up At the Duke's Mansion",
+      "rarity": 88,
+      "aliases": [
+        "Comment Raeliana a survécu au manoir Wynknight",
+        "Como Raeliana Foi Parar na Mansão do Duque",
+        "Kanojo ga Koushaku tei ni Itta Riyuu",
+        "Raeliana – Warum sie die Verlobte des Dukes wurde",
+        "The Reason Why Raeliana Ended up at the Duke's Mansion"
+      ]
+    },
+    {
+      "name": "Why the hell are you here, Teacher!?",
+      "rarity": 88,
+      "aliases": [
+        "Nande Koko ni Sensei ga"
+      ]
+    },
+    {
+      "name": "Wind - A Breath of Heart",
+      "rarity": 88,
+      "aliases": [
+        "Wind - A breat of heart",
+        "Wind -a breath of heart- (2004)"
+      ]
+    },
+    {
+      "name": "Wind: A Breath of Heart OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "With a Dog and a Cat, Every Day is Fun",
+      "rarity": 88,
+      "aliases": [
+        "Con un perro y un gato, diversión para rato",
+        "Inu to Neko Docchi mo Katteru to Mainichi Tanoshii"
+      ]
+    },
+    {
+      "name": "Wolf Girl & Black Prince",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wolf Girl and Black Prince",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wolf Girl and Black Prince OVA",
+      "rarity": 88,
+      "aliases": [
+        "Ookami Shoujo to Kuro Ouji OVA",
+        "Wolf Girl & Black Prince OVA"
+      ]
+    },
+    {
+      "name": "Wooser's Hand-to-Mouth Life 2",
+      "rarity": 88,
+      "aliases": [
+        "Wooser no Sono Higurashi 2",
+        "Wooser no Sono Higurashi: Kakusei Hen",
+        "Wooser`s Hand-to-Mouth Life: Awakening Arc"
+      ]
+    },
+    {
+      "name": "Wooser's Hand-to-Mouth Life 3",
+      "rarity": 88,
+      "aliases": [
+        "Wooser no Sono Higurashi 3",
+        "Wooser no Sono Higurashi: Mugen Hen",
+        "Wooser`s Hand-to-Mouth Life: Phantasmagoric Arc"
+      ]
+    },
+    {
+      "name": "Working Buddies!",
+      "rarity": 88,
+      "aliases": [
+        "Hataraku Onii-san"
+      ]
+    },
+    {
+      "name": "Working Buddies! S2",
+      "rarity": 88,
+      "aliases": [
+        "Hataraku Onii-san! No 2!",
+        "Working Buddies! 2!"
+      ]
+    },
+    {
+      "name": "Working!! 2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Working'!!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "World Fool News",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "World Fool News (2014)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "World Fool News Part II",
+      "rarity": 88,
+      "aliases": [
+        "World Fool News Part 2"
+      ]
+    },
+    {
+      "name": "World Witches Take Off!",
+      "rarity": 88,
+      "aliases": [
+        "Warudo Wichizu Hasshin Shimasu!",
+        "World Witches Hasshin Shimasu"
+      ]
+    },
+    {
+      "name": "Wotakoi: Love is Hard for Otaku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wowser",
+      "rarity": 88,
+      "aliases": [
+        "Teodoro e l'invenzione che non va"
+      ]
+    },
+    {
+      "name": "WWW.WORKING!!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "X Maiden",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "xxxHOLiC Rei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ya Boy Kongming!",
+      "rarity": 88,
+      "aliases": [
+        "Paripi Koumei",
+        "Paripi Kōmei"
+      ]
+    },
+    {
+      "name": "Yakiniku ten Sengoku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yakitate!! Japan",
+      "rarity": 88,
+      "aliases": [
+        "Amassando Ja-pão"
+      ]
+    },
+    {
+      "name": "Yama no Susume: Omoide Present",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yama no Susume: Third Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yamada and the Seven Witches (Web)",
+      "rarity": 88,
+      "aliases": [
+        "Yamada kun to 7 nin no Majo",
+        "Yamada-kun and the Seven Witches (Web)"
+      ]
+    },
+    {
+      "name": "Yamada-kun and the Seven Witches",
+      "rarity": 88,
+      "aliases": [
+        "Yamada-kun to 7-nin no Majo / Yamada-kun to Nananin no Majo"
+      ]
+    },
+    {
+      "name": "Yamada-kun and the Seven Witches OAD",
+      "rarity": 88,
+      "aliases": [
+        "Yamada-kun to 7-nin no Majo OAD"
+      ]
+    },
+    {
+      "name": "Yasashi Sekai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "YAT - Luxury Space Tours",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "YAT - Luxury Space Tours 2",
+      "rarity": 88,
+      "aliases": [
+        "YAT - Anshin! Uchuu Ryokou 2"
+      ]
+    },
+    {
+      "name": "YAT Anshin! Luxury Space Tours",
+      "rarity": 88,
+      "aliases": [
+        "YAT",
+        "YAT Anshin! Uchu Ryokou"
+      ]
+    },
+    {
+      "name": "Yatogame-chan Kansatsu Nikki Nisatsume",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yatogame-chan Observation Diary",
+      "rarity": 88,
+      "aliases": [
+        "Yatogame chan Kansatsu Nikki"
+      ]
+    },
+    {
+      "name": "Yatogame-chan Observation Diary 2",
+      "rarity": 88,
+      "aliases": [
+        "Yatogame chan Kansatsu Nikki 2"
+      ]
+    },
+    {
+      "name": "Yatogame-chan Observation Diary 3",
+      "rarity": 88,
+      "aliases": [
+        "Yatogame chan Kansatsu Nikki 3",
+        "Yatogame-chan Kansatsu Nikki Sansatsume",
+        "Yatogame-chan Observation Diary Part 3"
+      ]
+    },
+    {
+      "name": "Yatogame-chan Observation Diary 4",
+      "rarity": 88,
+      "aliases": [
+        "Yatogame chan Kansatsu Nikki 4"
+      ]
+    },
+    {
+      "name": "Yatterman Remake",
+      "rarity": 88,
+      "aliases": [
+        "New Yatterman",
+        "Yattaaman",
+        "Yattaman Remake",
+        "Yatterman 2008"
+      ]
+    },
+    {
+      "name": "Yo-kai Watch Shadowside: The Return of the Oni King",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Youkai Watch: Shadow Side - Oni Ou no Fukkatsu",
+        "Yo-kai Watch Shadowside: Oni-o no Fukkatsu"
+      ]
+    },
+    {
+      "name": "Yo-kai Watch the Movie: Great King Enma and the 5 Stories, Meow!",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Youkai Watch: Enma Daiou to Itsutsu no Monogatari Da Nyan!",
+        "Youkai Watch Movie 2 Enma Daiou to Itsutsu no Monogatari Da Nyan"
+      ]
+    },
+    {
+      "name": "Yo-kai Watch the Movie: It's the Secret of Birth, Meow!",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Yokai Watch: Tanjō no Himitsu da Nyan!",
+        "Eiga Youkai Watch"
+      ]
+    },
+    {
+      "name": "Yo-Kai Watch! (2019)",
+      "rarity": 88,
+      "aliases": [
+        "Youkai Watch (2019)"
+      ]
+    },
+    {
+      "name": "Yoake Mae Yori Ruri Iro Na Crescent Love",
+      "rarity": 88,
+      "aliases": [
+        "Brighter Than Dawning Blue: Crescent Love",
+        "Brighter Than the Dawning Blue",
+        "Crescent Love",
+        "Yoake Mae Yori Ruri Iro Na -Kuressento Rabu-"
+      ]
+    },
+    {
+      "name": "Yoi Ko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yokai Ningen Bem G",
+      "rarity": 88,
+      "aliases": [
+        "Oretacha Yokai Ningen G",
+        "Oretacha Youkai Ningen G"
+      ]
+    },
+    {
+      "name": "Yokai Watch The Movie: The Flying Whale and the Grand Adventure of the Double Worlds, Meow!",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Yokai Watch Sora Tobu Kujira to Double no Sekai no Daiboken da Nyan",
+        "Eiga Youkai Watch: Soratobu Kujira to Double Sekai no Daibouken Da Nyan!",
+        "Yokai Watch: The Flying Whale"
+      ]
+    },
+    {
+      "name": "Yokohama Shopping Diary",
+      "rarity": 88,
+      "aliases": [
+        "Yokohama Kaidashi Kikou"
+      ]
+    },
+    {
+      "name": "Yondemasu yo, Azazel-san (2011)",
+      "rarity": 88,
+      "aliases": [
+        "Yondemasu yo Azazelsan TV"
+      ]
+    },
+    {
+      "name": "Yondemasu yo, Azazel-san. 2nd Season",
+      "rarity": 88,
+      "aliases": [
+        "Yondemasu yo Azazel san 2",
+        "Yondemasu yo, Azazel-san. Z",
+        "You`re Being Summoned, Azazel Z"
+      ]
+    },
+    {
+      "name": "Yondemasuyo, Azazel-san.",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yoshimune",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yoshinaga-san'chi no Gargoyle",
+      "rarity": 88,
+      "aliases": [
+        "Gargoyle of Yoshinaga House"
+      ]
+    },
+    {
+      "name": "Yosuga no Sora",
+      "rarity": 88,
+      "aliases": [
+        "In Solitude Where We Are Least Alone"
+      ]
+    },
+    {
+      "name": "You and Me",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "You and Me. Second Season",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "You Don't Know Gunma Yet",
+      "rarity": 88,
+      "aliases": [
+        "Omae wa Mada Gunma o Shiranai",
+        "Omae wa Mada Gunma wo Shiranai"
+      ]
+    },
+    {
+      "name": "Yousei Tin Tin",
+      "rarity": 88,
+      "aliases": [
+        "Yosei Tin Tin"
+      ]
+    },
+    {
+      "name": "Yozakura Quartet: Tsuki ni Naku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yukai na Animal Bus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuki Yuna wa Yusha Bu Shozoku",
+      "rarity": 88,
+      "aliases": [
+        "Yuuki Yuuna wa Yuusha Bu Shozoku"
+      ]
+    },
+    {
+      "name": "Yumeiro Pâtissière",
+      "rarity": 88,
+      "aliases": [
+        "Yume-iro Patishieeru"
+      ]
+    },
+    {
+      "name": "Yumekuri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yumeria",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuri Is My Job!",
+      "rarity": 88,
+      "aliases": [
+        "Café Liebe",
+        "Meu Trabalho no Café Yuri",
+        "Watashi no Yuri wa Oshigoto Desu!"
+      ]
+    },
+    {
+      "name": "Yuri Seijin Naoko-san",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuri Seijin Naoko-san (2012)",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuru Camp the movie",
+      "rarity": 88,
+      "aliases": [
+        "Beztroski kemping Film",
+        "Eiga Yuru Camp",
+        "Laid Back Camp film",
+        "Laid-Back Camp Movie",
+        "Laid-Back Camp the Movie"
+      ]
+    },
+    {
+      "name": "Yuru yuri Mini",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuru Yuri Nachuyachumi!+",
+      "rarity": 88,
+      "aliases": [
+        "Yuru Yuri Nachuyachumi Plus"
+      ]
+    },
+    {
+      "name": "Yuru Yuri San☆Hai!",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yurumates",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yurumates (2012)",
+      "rarity": 88,
+      "aliases": [
+        "Yurumates OVA 2012"
+      ]
+    },
+    {
+      "name": "Yurumates 2",
+      "rarity": 88,
+      "aliases": [
+        "Yurumates ha",
+        "Yurumates wa?"
+      ]
+    },
+    {
+      "name": "Yurumates 3D",
+      "rarity": 88,
+      "aliases": [
+        "Yurumates 3D (Yurumate3Dei)",
+        "Yurumates3Dei",
+        "Yurumates3Dei Plus"
+      ]
+    },
+    {
+      "name": "Yuruyuri 10th",
+      "rarity": 88,
+      "aliases": [
+        "Yuruyuri ten"
+      ]
+    },
+    {
+      "name": "YuruYuri 2",
+      "rarity": 88,
+      "aliases": [
+        "YuruYuri: Happy Go Lily (2012)"
+      ]
+    },
+    {
+      "name": "YuruYuri: Happy Go Lily",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yutori-chan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuuna and the Haunted Hot Springs",
+      "rarity": 88,
+      "aliases": [
+        "Yunas Geisterhaus",
+        "Yuragi sou no Yuuna san"
+      ]
+    },
+    {
+      "name": "Yuyushiki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuyushiki OVA",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yōkai Watch: Forever Friends",
+      "rarity": 88,
+      "aliases": [
+        "Eiga Youkai Watch Forever Friends"
+      ]
+    },
+    {
+      "name": "Yūki Yūna wa Yūsha de Aru Churutto!",
+      "rarity": 88,
+      "aliases": [
+        "Yuuki Yuuna wa Yuusha de Aru Churutto"
+      ]
+    },
+    {
+      "name": "Zan Sayonara Zetsubou Sensei",
+      "rarity": 88,
+      "aliases": [
+        "Zan Sayonara Zetsubou Sensei Season 3"
+      ]
+    },
+    {
+      "name": "Zan Sayonara Zetsubou Sensei Bangaichi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zatch Bell",
+      "rarity": 88,
+      "aliases": [
+        "Konjiki no Gash Bell"
+      ]
+    },
+    {
+      "name": "Zenryoku Usagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zettai Bouei Leviathan",
+      "rarity": 88,
+      "aliases": [
+        "Absolute Defense Leviathan",
+        "Leviathan: The Last Defense"
+      ]
+    },
+    {
+      "name": "Zettai Shounen",
+      "rarity": 88,
+      "aliases": [
+        "Absolute Boy",
+        "Zettai Shonen"
+      ]
+    },
+    {
+      "name": "Zoku Sayonara Zetsubou Sensei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zombie Land Saga",
+      "rarity": 88,
+      "aliases": [
+        "Zonbirando Saga"
+      ]
+    },
+    {
+      "name": "Zombieland Saga Revenge",
+      "rarity": 88,
+      "aliases": [
+        "Zonbirando Saga Ribenji"
+      ]
+    },
+    {
+      "name": "Zunda Horizon",
+      "rarity": 88,
+      "aliases": []
+    }
+  ],
+  "timed-v4-descent-14-student-council": [
+    {
+      "name": "18-kin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akemi Soryuin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Akiko Himenokouji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Albertina II",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Anastasia Nasuhara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Apollon Agana Belea",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Arashi Nikaidou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aria Shichijou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Arnoul",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Asakaze Risa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ashe R. Sakuragi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Asmodeus",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Atsunobu Hayashimizu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Azazel Ameri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Balder Hringhorni",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Beelzebub",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Belphegor",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Benio Yonomori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Celia Cumani Aintree",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chiffon Fairchild",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chihiro Uomi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chikaru Minamoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chizuru Akaba",
+      "rarity": 88,
+      "aliases": [
+        "Akaba Chizuru"
+      ]
+    },
+    {
+      "name": "Claudia Enfield",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Date Subaru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eric",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Erika Kiriya",
+      "rarity": 88,
+      "aliases": [
+        "Kiriya Erika"
+      ]
+    },
+    {
+      "name": "Erina Shindou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fumie Kotozuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fushimi Saruhiko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fushimi Yuzuru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ginbei Haruomi Sawatari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hanabishi Miki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Harue Wataru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Haruka Nanase",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hasumi Keito",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hayato Aozora",
+      "rarity": 88,
+      "aliases": [
+        "Aozora Hayato"
+      ]
+    },
+    {
+      "name": "Hayato Izumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Henriette Mystère",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hideaki Nakajima",
+      "rarity": 88,
+      "aliases": [
+        "Nakajima Hideaki"
+      ]
+    },
+    {
+      "name": "Hikigaya Komachi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Himemiya Tori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hinagiku Katsura",
+      "rarity": 88,
+      "aliases": [
+        "Katsura Hinagiku"
+      ]
+    },
+    {
+      "name": "Honjou Matsuri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ii Nishiki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Isara Mao",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Isawa Tae",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Itsukushima Takako",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Jin Kisaragi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kagami Renji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaginuki Rem",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kakei Kyoutarou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kallen Stadtfeld",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kamioka Yukari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanade Tachibana",
+      "rarity": 88,
+      "aliases": [
+        "Tachibana Kanade"
+      ]
+    },
+    {
+      "name": "Kanisawa Kinu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanna Kamiyama",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanou Sumire",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kanzaki Reito",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kaoru Saionji",
+      "rarity": 88,
+      "aliases": [
+        "Saionji Kaoru"
+      ]
+    },
+    {
+      "name": "Kaoruko Rokuonji",
+      "rarity": 88,
+      "aliases": [
+        "Rokuonji Kaoruko"
+      ]
+    },
+    {
+      "name": "Katsura Kotonoha",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazama Chikage",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kazuki Shiranui",
+      "rarity": 88,
+      "aliases": [
+        "Shiranui Kazuki"
+      ]
+    },
+    {
+      "name": "Kikukawa Yukino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kikuno Asahina",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kitamura Yuusaku",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kiyoura Setsuna",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kodachi Nagi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Konoha Suetsugi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Koshino Masayuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kotomi Shirakawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kouki Akune",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kurata Sayuri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kurusu Nono",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kusugawa Sasara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyouya Hikami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyoya Hibari",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Leviathan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lily Shiraishi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lorenzo Watanabe",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lucifer",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mafuyu Shiina",
+      "rarity": 88,
+      "aliases": [
+        "Shiina Mafuyu"
+      ]
+    },
+    {
+      "name": "Makoto Niijima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Manami Amamiya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masaomi Heike",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masaomi Ikezawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Masashi Kawahara",
+      "rarity": 88,
+      "aliases": [
+        "Kawahara Masashi"
+      ]
+    },
+    {
+      "name": "Masazumi Honda",
+      "rarity": 88,
+      "aliases": [
+        "Honda Masazumi"
+      ]
+    },
+    {
+      "name": "Mayuki Kousaka",
+      "rarity": 88,
+      "aliases": [
+        "Kousaka Mayuki"
+      ]
+    },
+    {
+      "name": "Michie Ootake",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mika Inamori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mimori Unyuu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minami Aihara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minami Kotori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minase Hatsune",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minatsu Shiina",
+      "rarity": 88,
+      "aliases": [
+        "Shiina Minatsu"
+      ]
+    },
+    {
+      "name": "Mirei Kudou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Misa Konohata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Misono Senri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mitsuki Sonoda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miyase Mihiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miyuki Rokujou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mochizuki Maho",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mogana Kikaijima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Momo Shinozuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Morizono Rikka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mouri Yakumo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Munakata Reishi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nadeshiko Kashima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nagase Jun'ichi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nagomi Yashi",
+      "rarity": 88,
+      "aliases": [
+        "Yashi Nagomi"
+      ]
+    },
+    {
+      "name": "Nao Tomori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Naoi Ayato",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Narumi Toa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Natsumezaka Shiki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Natsuo Maki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nishino Fuyuhiko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nohotoke Honne",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Oojima Yuuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Otome Asakura",
+      "rarity": 88,
+      "aliases": [
+        "Asakura Otome"
+      ]
+    },
+    {
+      "name": "Otome Kurogane",
+      "rarity": 88,
+      "aliases": [
+        "Kurogane Otome"
+      ]
+    },
+    {
+      "name": "Patricia Benpouin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pony",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "President of the student council",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rai Fudatsuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Raiki Gouriki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rani VIII",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Reika Houjou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rina Sakai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryouhei Uesaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryuudou Issei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sagara Misae",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakagami Tomoyo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakuma Rei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sakuraba Tamamo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Samesuga Shin'ichi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sarashiki Tatenashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sasuke Tsubaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Satan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Satou Yoshimi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Satsukitane Mikako",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sayori Mizushima",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Segawa Izumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sengoku Shinobu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shiina Mitsuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shino Amakusa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shinonome Satsuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shion Toumori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shioriko Mifune",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shirasaki Tsugumi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shiromeguri Meguri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shizuku Sango",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shizuru Fujino",
+      "rarity": 88,
+      "aliases": [
+        "Fujino Shizuru"
+      ]
+    },
+    {
+      "name": "Sogami Urie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sona Sitri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sonoda Umi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Soujirou Agata",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sugawara Kimie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Suzu Hagimura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Suzune Tanahashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Suzushiro Haruka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sylvia Ryuneheim",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tadase Hotori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tadasu Takahiro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takako Kakuzawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takamine Ikkei",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takatoshi Tsuda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takei Hisa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takigawa Aoi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tatsumi Moheiji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tenshouin Eichi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tetsuya Niwa",
+      "rarity": 88,
+      "aliases": [
+        "Niwa Tetsuya"
+      ]
+    },
+    {
+      "name": "Ticy Phenyl",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Totsuka Tsukito",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toussaint Neshinbara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsubasa Amaha",
+      "rarity": 88,
+      "aliases": [
+        "Amaha Tsubasa"
+      ]
+    },
+    {
+      "name": "Tsukiko Yahisa",
+      "rarity": 88,
+      "aliases": [
+        "Yahisa Tsukiko"
+      ]
+    },
+    {
+      "name": "Ui Wakana",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Unko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ushiromiya Jessica",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "William Satou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuiko Enomoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuuichi Philier Cross",
+      "rarity": 88,
+      "aliases": []
+    }
+  ],
+  "timed-v4-descent-14-magic-items": [
+    {
+      "name": "Amazon Stones",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Black Crystal",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Chibi Moon Compact",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Cosmic Heart Compact",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Crisis Moon Compact",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Crystal Star",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Deep Aqua Mirror",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Disguise Pen",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dream Mirror",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Galactica Bracelets",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Garnet Orb",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Golden Crystal",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Luna-P",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Malefic Black Crystal",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Millennium Eye",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Millennium Key",
+      "rarity": 78,
+      "aliases": [
+        "Millennium Ankh"
+      ]
+    },
+    {
+      "name": "Millennium Necklace",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Millennium Ring",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Millennium Scale",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Pink Moon Crystal",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Prism Heart Compact",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Pure Heart Crystal",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Seven Rainbow Crystals",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Space-Time Key",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Syaoran's Compass",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "The Arrow (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Arrow",
+        "Arrow Clow Card"
+      ]
+    },
+    {
+      "name": "The Big (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Big",
+        "Big Clow Card"
+      ]
+    },
+    {
+      "name": "The Bubbles (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Bubbles",
+        "Bubbles Clow Card"
+      ]
+    },
+    {
+      "name": "The Change (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Change",
+        "Change Clow Card"
+      ]
+    },
+    {
+      "name": "The Cloud (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Cloud",
+        "Cloud Clow Card"
+      ]
+    },
+    {
+      "name": "The Create (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Create",
+        "Create Clow Card"
+      ]
+    },
+    {
+      "name": "The Dark (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Dark",
+        "Dark Clow Card"
+      ]
+    },
+    {
+      "name": "The Dash (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Dash",
+        "Dash Clow Card"
+      ]
+    },
+    {
+      "name": "The Dream (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Dream",
+        "Dream Clow Card"
+      ]
+    },
+    {
+      "name": "The Earthy (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Earthy",
+        "Earthy Clow Card"
+      ]
+    },
+    {
+      "name": "The Erase (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Erase",
+        "Erase Clow Card"
+      ]
+    },
+    {
+      "name": "The Fight (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Fight",
+        "Fight Clow Card"
+      ]
+    },
+    {
+      "name": "The Firey (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Firey",
+        "Firey Clow Card"
+      ]
+    },
+    {
+      "name": "The Float (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Float",
+        "Float Clow Card"
+      ]
+    },
+    {
+      "name": "The Flower (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Flower",
+        "Flower Clow Card"
+      ]
+    },
+    {
+      "name": "The Fly (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Fly",
+        "Fly Clow Card"
+      ]
+    },
+    {
+      "name": "The Freeze (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Freeze",
+        "Freeze Clow Card"
+      ]
+    },
+    {
+      "name": "The Glow (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Glow",
+        "Glow Clow Card"
+      ]
+    },
+    {
+      "name": "The Illusion (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Illusion",
+        "Illusion Clow Card"
+      ]
+    },
+    {
+      "name": "The Jump (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Jump",
+        "Jump Clow Card"
+      ]
+    },
+    {
+      "name": "The Libra (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Libra",
+        "Libra Clow Card"
+      ]
+    },
+    {
+      "name": "The Light (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Light",
+        "Light Clow Card"
+      ]
+    },
+    {
+      "name": "The Little (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Little",
+        "Little Clow Card"
+      ]
+    },
+    {
+      "name": "The Lock (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Lock",
+        "Lock Clow Card"
+      ]
+    },
+    {
+      "name": "The Loop (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Loop",
+        "Loop Clow Card"
+      ]
+    },
+    {
+      "name": "The Maze (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Maze",
+        "Maze Clow Card"
+      ]
+    },
+    {
+      "name": "The Mirror (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Mirror",
+        "Mirror Clow Card"
+      ]
+    },
+    {
+      "name": "The Mist (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Mist",
+        "Mist Clow Card"
+      ]
+    },
+    {
+      "name": "The Move (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Move",
+        "Move Clow Card"
+      ]
+    },
+    {
+      "name": "The Nothing (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Nothing",
+        "Nothing Clow Card"
+      ]
+    },
+    {
+      "name": "The Power (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Power",
+        "Power Clow Card"
+      ]
+    },
+    {
+      "name": "The Rain (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Rain",
+        "Rain Clow Card"
+      ]
+    },
+    {
+      "name": "The Return (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Return",
+        "Return Clow Card"
+      ]
+    },
+    {
+      "name": "The Sand (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Sand",
+        "Sand Clow Card"
+      ]
+    },
+    {
+      "name": "The Shadow (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Shadow",
+        "Shadow Clow Card"
+      ]
+    },
+    {
+      "name": "The Shield (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Shield",
+        "Shield Clow Card"
+      ]
+    },
+    {
+      "name": "The Shot (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Shot",
+        "Shot Clow Card"
+      ]
+    },
+    {
+      "name": "The Silent (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Silent",
+        "Silent Clow Card"
+      ]
+    },
+    {
+      "name": "The Sleep (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Sleep",
+        "Sleep Clow Card"
+      ]
+    },
+    {
+      "name": "The Snow (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Snow",
+        "Snow Clow Card"
+      ]
+    },
+    {
+      "name": "The Song (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Song",
+        "Song Clow Card"
+      ]
+    },
+    {
+      "name": "The Storm (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Storm",
+        "Storm Clow Card"
+      ]
+    },
+    {
+      "name": "The Sweet (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Sweet",
+        "Sweet Clow Card"
+      ]
+    },
+    {
+      "name": "The Sword (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Sword",
+        "Sword Clow Card"
+      ]
+    },
+    {
+      "name": "The Through (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Through",
+        "Through Clow Card"
+      ]
+    },
+    {
+      "name": "The Thunder (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Thunder",
+        "Thunder Clow Card"
+      ]
+    },
+    {
+      "name": "The Time (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Time",
+        "Time Clow Card"
+      ]
+    },
+    {
+      "name": "The Twin (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Twin",
+        "Twin Clow Card"
+      ]
+    },
+    {
+      "name": "The Voice (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Voice",
+        "Voice Clow Card"
+      ]
+    },
+    {
+      "name": "The Watery (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Watery",
+        "Watery Clow Card"
+      ]
+    },
+    {
+      "name": "The Wave (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Wave",
+        "Wave Clow Card"
+      ]
+    },
+    {
+      "name": "The Windy (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Windy",
+        "Windy Clow Card"
+      ]
+    },
+    {
+      "name": "The Wood (Clow Card)",
+      "rarity": 65,
+      "aliases": [
+        "The Wood",
+        "Wood Clow Card"
+      ]
+    }
+  ],
+  "timed-v4-descent-14-at-sea": [
+    {
+      "name": "Mars Daybreak",
+      "rarity": 78,
+      "aliases": [
+        "Kenran Butou Sai: The Mars Daybreak"
+      ]
+    },
+    {
+      "name": "Nanatsu no Umi no Tico",
+      "rarity": 78,
+      "aliases": [
+        "Tico and Friends",
+        "Tico of the Seven Seas"
+      ]
+    },
+    {
+      "name": "Silent Service",
+      "rarity": 78,
+      "aliases": [
+        "The Silent Service",
+        "Chinmoku no Kantai"
+      ]
+    },
+    {
+      "name": "Tide-Line Blue",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Triton of the Sea",
+      "rarity": 78,
+      "aliases": [
+        "Umi no Triton"
+      ]
+    }
+  ],
+  "timed-v4-descent-14-staffs-wands": [
+    {
+      "name": "Airi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aisu Vanilla",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aladdin",
+      "rarity": 78,
+      "aliases": []
+    },
+    {
+      "name": "Alala",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Alicia Edelsia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Amil Manaflare",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Aokuchinashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Athena",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Azaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Baba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Baron Ashura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Beatrice",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Beelzebub",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Behoimi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Berry Shirayuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Blanc Neige",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Canary",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Carina Verritti",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Cato El Altestan",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chiaki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Chichiri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Cologne",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Crow Messenger Youkai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Cyprine",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dahna",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dark Magician Girl",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dark Magician Of Chaos",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Deedlit",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Dende",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Dr. Gel",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Earl Tyrant",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Elina Vance",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Emperor",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Enel",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Enkou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Enpi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eriol Hiiragizawa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Estellise Sidos Heurassein",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Eva Beatrice",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Faust",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Female Magician",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Flare Arlgrande Dioral",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Former King of Imanity",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Freya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Fukaboshi",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ged / Sparrowhawk",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Genji",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Genrousai Tanashi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ghetsis Harmonia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Gioconda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Goddess Alistia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Goku (young)",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Good Witch of the North",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Great Sage, Barron",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Grinpatch",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hagoromo Otsutsuki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Halimede",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Harmony",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hayate Yagami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Helba",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Henrietta de Tristain",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hiiragi Anri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hilda",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hina",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hounen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Hyuga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Iera Hamon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Inspector Jackson",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ion",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Irene Smirnoff",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Isuca",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Itsuka Kotori",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Iu Shindou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ixia Jun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kagesuke Shouni",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kai",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kami",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kamisaka Haruhi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kawaki",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Keisei Tagami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Keraha",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Khajiit Dale Badantel",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "King Neptune",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Kirisaki Chitoge",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kizakura Kukuri",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Klodoa",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ko Hiko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kurotabou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyaru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Kyoka Hikawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lelei la Lalena",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lilith",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Litchi Faye-Ling",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lonti Arbalest",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Lorraine",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Loux Krystas",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mage",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Magical Domiko",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Magical Ruby",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Magical Sapphire",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Maidena Ange",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Marduk",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mari Shiwasu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Marin Nijihara",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Marjoram",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Maroro",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mason Ordrosso",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Master Mage Clef / Guru Clef",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Medhi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Melty Do Granite",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Menace",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Meredy",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mikoto",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Mimi Pearlbaton",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Minky Momo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miraclerun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miroku",
+      "rarity": 30,
+      "aliases": []
+    },
+    {
+      "name": "Miruru",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Misty May",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Miu Ousawa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Monk",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Morizono Rikka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Myumyu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nakiami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nanoca Flanka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Narugami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Negi Springfield",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nina",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ninya",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Nowa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Odin",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Old Man",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Osmond",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Pai Ayanokouji",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Palace Maven Spenser",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Peirol",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Platinum the Trinity",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Poy",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Princess Aura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Prizma",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Queen Beryl",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Queen Mirage",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Raichou Hiratsuka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ram",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Ranga",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Regina Berry",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Reno",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rezo the Red Priest",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Riou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Rivalun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Roe2",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryouko Satou",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryther Bellephoenix",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryukou Mouten",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ryuna",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Saaria Wynes",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sailor Cosmos",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Sailor Pluto",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "San Sherard",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Saori Kido",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Senna",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Seraphine",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sha Gojyo",
+      "rarity": 78,
+      "aliases": [
+        "Sha Gojou",
+        "Sha Gojō"
+      ]
+    },
+    {
+      "name": "Shell",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shikimori Ibuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shiny Chariot",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Shirou Tagami",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sir Aaron",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Slayn",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sofya Obertas",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Solo",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sophie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sphintus Carmen",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sunflower King",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Sylphiette",
+      "rarity": 78,
+      "aliases": [
+        "Sylphy"
+      ]
+    },
+    {
+      "name": "Tabitha o Tabasa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Takamine Koyuki",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tayune",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tiramisu",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Titus Alexius",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Toxico Dannar",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Trebol",
+      "rarity": 65,
+      "aliases": []
+    },
+    {
+      "name": "Tsao-Lon",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Tsukasa",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Uriel",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Ushiromiya Maria",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Virgilia",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Vivaldi",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Watarase Jun",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "White Knight",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "White Mage",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Winnie",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Wohl",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Xerxes Break",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yamada's Eros Deity",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yamraiha",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yoshimori Sumimura",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yoshino Kiyotaka",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yubelluna",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yuka Tokitate",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yumiko Christina Ichinose",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Yurika Nijino",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zico",
+      "rarity": 88,
+      "aliases": []
+    },
+    {
+      "name": "Zirconia",
+      "rarity": 65,
+      "aliases": []
+    }
+  ]
+};
+for(const q of questions)if(DEC03_ANSWER_ADDITIONS[q.id])q.answers.push(...DEC03_ANSWER_ADDITIONS[q.id]);
+const DEC03_ALIAS_MERGES={};
+for(const q of questions)if(DEC03_ALIAS_MERGES[q.id])for(const [name,aliases] of Object.entries(DEC03_ALIAS_MERGES[q.id])){const a=q.answers.find(a=>a.name===name);a.aliases=[...(a.aliases||[]),...aliases];}
 if(typeof module!=='undefined')module.exports=questions;else root.PowerLevelDescentQuestions=questions;
 })(globalThis);
