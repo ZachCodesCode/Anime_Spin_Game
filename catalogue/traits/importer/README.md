@@ -310,3 +310,23 @@ it is not a fictional approval or independent verification. The historical
 approved-only expansion workflow above remains available for independently reviewed
 claims. Full-mode drafts can immediately use clear ACDB assertions without waiting
 for fact-by-fact approval; rights and final release gates remain separate.
+
+## Reviewed daily entities beyond characters
+
+`approved-daily.py` extends the same private knowledge SQLite with typed entities
+for characters, anime works, real people, species, power systems and organizations.
+It stores approved classifications, aliases, anime and manga relationships,
+original evidence, source rights and production holds. Matching ACDB characters
+link to existing canonical identities without merging people who only share a name.
+The import does not set publication permission.
+
+```sh
+python3 catalogue/traits/importer/approved-daily.py \
+  --csv /absolute/private/scored-integration.csv \
+  --database /absolute/private/existing-knowledge.sqlite
+```
+
+The scored CSV and SQLite remain private. Repeating the import adds no duplicate
+entities, aliases, assertions or evidence. Query the `approved_daily_entities`,
+`approved_daily_assertions` and `approved_daily_links` tables to reuse these typed
+relationships for future question research while retaining their review state.
