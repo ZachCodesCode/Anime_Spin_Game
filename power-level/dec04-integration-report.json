@@ -12,10 +12,10 @@
     "projected": 403,
     "tiers": {
       "Fodder": 5,
-      "Side Character": 43,
-      "Rare": 61,
+      "Side Character": 45,
+      "Rare": 63,
       "Limit Break": 1,
-      "Deep Cut": 293
+      "Deep Cut": 289
     },
     "baseline_hash": "d4300a3a04b29acebde8c70dcd7e25b877ad464729d440b3016b9aa5134eff8b",
     "owner_reviewed_additions": 0
@@ -160,8 +160,8 @@
     "tiers": {
       "Fodder": 6,
       "Side Character": 162,
-      "Rare": 121,
-      "Deep Cut": 482
+      "Rare": 122,
+      "Deep Cut": 481
     },
     "baseline_hash": "feac7963197005885dd71eedcaad6703eccbe826beb9c502b10990551baec10c",
     "owner_reviewed_additions": 0

@@ -47044,5 +47044,8 @@ const DEC04_ANSWER_ADDITIONS={
 for(const q of questions)if(DEC04_ANSWER_ADDITIONS[q.id])q.answers.push(...DEC04_ANSWER_ADDITIONS[q.id]);
 const DEC04_ALIAS_MERGES={"timed-v4-descent-15-crime":{"Katekyo Hitman Reborn!":["REBORN!","Kateikyoushi Hitman Reborn!","Tutor Hitman Reborn!"],"Bungo Stray Dogs":["Bungou Stray Dogs","Bungou Sutorei Doggusu"],"Yakuza Fiancé":["Yakuza Fiancé: Raise wa Tanin ga Ii","Raise wa Tanin ga Ii"],"Akagi":["The Legend of Mahjong: Akagi","Touhai Densetsu Akagi: Yami ni Maiorita Tensai"]}};
 for(const q of questions)if(DEC04_ALIAS_MERGES[q.id])for(const [name,aliases] of Object.entries(DEC04_ALIAS_MERGES[q.id])){const a=q.answers.find(a=>a.name===name);a.aliases=[...(a.aliases||[]),...aliases];}
+// Identity-verified Anime-Planet popularity pilot; see private comparison report.
+const DEC04_POPULARITY_RARITY={"timed-v4-descent-15-immortals":{"Ackman":75,"Adolf K. Weismann":30,"Wolverine":45}};
+for(const q of questions)if(q.since==='2026-12-04'&&DEC04_POPULARITY_RARITY[q.id])for(const [name,rarity] of Object.entries(DEC04_POPULARITY_RARITY[q.id])){const answer=q.answers.find(a=>a.name===name);if(!answer)throw Error('Missing December 4 popularity answer: '+name);answer.rarity=rarity;}
 if(typeof module!=='undefined')module.exports=questions;else root.PowerLevelDescentQuestions=questions;
 })(globalThis);

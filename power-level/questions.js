@@ -117473,5 +117473,8 @@ const DEC04_OWNER_REVIEWED_ADDITIONS={
 for(const q of bank)if(DEC04_OWNER_REVIEWED_ADDITIONS[q.id])q.answers.push(...DEC04_OWNER_REVIEWED_ADDITIONS[q.id]);
 const DEC04_ALIAS_MERGES={};
 for(const q of bank)if(DEC04_ALIAS_MERGES[q.id])for(const [name,aliases] of Object.entries(DEC04_ALIAS_MERGES[q.id])){const a=q.answers.find(a=>a.name===name);a.aliases=[...(a.aliases||[]),...aliases];}
+// Identity-verified Anime-Planet popularity pilot; see private comparison report.
+const DEC04_POPULARITY_RARITY={"timed-v4-wide-ascent-24-riders":{"Charles":85,"Crow Hogan":45,"Cynthia B. Rogers":75,"Mink":45,"Mitsuomi Takayanagi":45,"Riki":45,"Tamako Harakawa":75,"Yuusei Fudou":30,"Ryuuko Matoi":20,"Minene Uryuu":20,"Twelve":20,"Benedict Blue":30,"Otabek Altin":30,"Mondo Oowada":30,"Tsumugu Kinagase":30,"Shinichiro Sano":45,"Jack Atlas":45,"Tsubasa Kazanari":45,"Wolverine":45,"Yuuya Fungami":45,"Subaru Mimasaka":45,"Leila":45,"Bruno":75}};
+for(const q of bank)if(q.since==="2026-12-04"&&DEC04_POPULARITY_RARITY[q.id])for(const [name,rarity] of Object.entries(DEC04_POPULARITY_RARITY[q.id])){const answer=q.answers.find(a=>a.name===name);if(!answer)throw Error("Missing December 4 popularity answer: "+name);answer.rarity=rarity;}
 return bank;})();
 if(typeof module!=="undefined")module.exports=POWER_LEVEL_QUESTIONS;

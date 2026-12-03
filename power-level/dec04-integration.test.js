@@ -39,3 +39,29 @@ test('browser banks and Toronto midnight rollover use December 4 without alterin
  for(const [time,date] of [['2026-12-04T04:59:59Z','2026-12-03'],['2026-12-04T05:00:00Z','2026-12-04'],['2026-12-04T05:00:01Z','2026-12-04']])assert.equal(browser.PowerLevelCore.dateKey(new Date(time)),date);
  const prior=require('./dec03-integration-report.json');assert.deepEqual(R.select(A,'2026-12-03'),prior.filter(x=>x.mode==='ascent').map(x=>x.id));assert.deepEqual(D.select(all,'2026-12-03'),prior.filter(x=>x.mode==='descent').map(x=>x.id));
 });
+
+test('December 4 popularity pilot uses the same accepted answers and points in browser and server',()=>{
+ const context=vm.createContext({globalThis:{}});
+ for(const filename of ['core.js','run.js','descent-assignments.js','descent.js','questions.js','descent-questions.js'])vm.runInContext(fs.readFileSync(require('node:path').join(__dirname,filename),'utf8'),context,{filename});
+ const browser=context.globalThis,ascent=vm.runInContext('POWER_LEVEL_QUESTIONS',context),descent=browser.PowerLevelDescentQuestions;
+ const checks=[
+  ['ascent','timed-v4-wide-ascent-24-riders','Ryuuko Matoi',20,30],
+  ['ascent','timed-v4-wide-ascent-24-riders','Minene Uryuu',20,30],
+  ['ascent','timed-v4-wide-ascent-24-riders','Madoka Akimoto',85,85],
+  ['descent','timed-v4-descent-15-immortals','Adolf K. Weismann',30,60],
+  ['descent','timed-v4-descent-15-immortals','Ackman',75,10],
+ ];
+ for(const [mode,id,name,rawRarity,expectedPoints] of checks){
+  const serverRaw=(mode==='ascent'?A:B).find(q=>q.id===id);
+  const browserRaw=(mode==='ascent'?ascent:descent).find(q=>q.id===id);
+  assert.equal(serverRaw.answers.find(a=>a.name===name)?.rarity,rawRarity);
+  assert.equal(browserRaw.answers.find(a=>a.name===name)?.rarity,rawRarity);
+  const serverPlayable=mode==='descent'?D.bank(all).find(q=>q.id===id):serverRaw;
+  const browserPlayable=mode==='descent'?browser.PowerLevelDescent.bank([...ascent,...descent]).find(q=>q.id===id):browserRaw;
+  for(const [core,question] of [[C,serverPlayable],[browser.PowerLevelCore,browserPlayable]]){
+   const answer=core.validate(question,name).answer;
+   assert.equal(answer?.name,name);
+   assert.equal(core.points(answer),expectedPoints);
+  }
+ }
+});
