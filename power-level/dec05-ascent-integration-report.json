@@ -1,0 +1,928 @@
+{
+  "date": "2026-12-05",
+  "scope": "Anime Ascent only",
+  "source_approval": "Owner-approved private master; no private source rows published",
+  "source_master_records": 10740,
+  "source_question_associations": 11093,
+  "new_playable_answers": 10982,
+  "questions": {
+    "timed-v4-wide-ascent-25-size-change": {
+      "original_answers": 21,
+      "approved_source_associations": 1137,
+      "existing_form_matches": 1,
+      "same_name_same_franchise_duplicates": 0,
+      "demonstrably_ineligible": 0,
+      "qualified_name_collisions": 17,
+      "new_playable_answers": 1136,
+      "final_playable_answers": 1157,
+      "new_aliases": 0,
+      "skipped_alias_collisions": 0,
+      "matched_examples": [
+        {
+          "candidate": "Mahito",
+          "existing": "Mahito",
+          "reason": "existing canonical"
+        }
+      ],
+      "qualified_examples": [
+        {
+          "candidate": "Kuro",
+          "playable": "Kuro (Servamp)",
+          "franchise": "Servamp"
+        },
+        {
+          "candidate": "Kuro",
+          "playable": "Kuro (Restaurant to Another World)",
+          "franchise": "Restaurant to Another World"
+        },
+        {
+          "candidate": "Kuro",
+          "playable": "Kuro (An Observation Log of My Fiancée Who Calls Herself a Villainess)",
+          "franchise": "An Observation Log of My Fiancée Who Calls Herself a Villainess"
+        },
+        {
+          "candidate": "Lily",
+          "playable": "Lily (An Adventurer's Daily Grind at Age 29)",
+          "franchise": "An Adventurer's Daily Grind at Age 29"
+        },
+        {
+          "candidate": "Loki",
+          "playable": "Loki (The Most Notorious \"Talker\" Runs the World's Greatest Clan)",
+          "franchise": "The Most Notorious \"Talker\" Runs the World's Greatest Clan"
+        },
+        {
+          "candidate": "Kaito",
+          "playable": "Kaito (UQ Holder!)",
+          "franchise": "UQ Holder!"
+        },
+        {
+          "candidate": "Elsa",
+          "playable": "Elsa (Brand New Animal)",
+          "franchise": "Brand New Animal"
+        },
+        {
+          "candidate": "Leon",
+          "playable": "Leon (The Third: The Girl with the Blue Eye)",
+          "franchise": "The Third: The Girl with the Blue Eye"
+        },
+        {
+          "candidate": "Greed",
+          "playable": "Greed (The Strongest Tank’s Labyrinth Raids: A Tank with a Rare 9999 Resistance Skill Got Ki)",
+          "franchise": "The Strongest Tank’s Labyrinth Raids: A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero’s Party"
+        },
+        {
+          "candidate": "Snow",
+          "playable": "Snow (Promise of Wizard)",
+          "franchise": "Promise of Wizard"
+        },
+        {
+          "candidate": "Snow",
+          "playable": "Snow (Blassreiter)",
+          "franchise": "Blassreiter"
+        },
+        {
+          "candidate": "Kirin",
+          "playable": "Kirin (Shangri-La Frontier)",
+          "franchise": "Shangri-La Frontier"
+        },
+        {
+          "candidate": "Komori",
+          "playable": "Komori (Urusei Yatsura)",
+          "franchise": "Urusei Yatsura"
+        },
+        {
+          "candidate": "Buu",
+          "playable": "Buu (Chimimo)",
+          "franchise": "Chimimo"
+        },
+        {
+          "candidate": "Lu Ya",
+          "playable": "Lu Ya (Big Brother)",
+          "franchise": "Big Brother"
+        },
+        {
+          "candidate": "Ura",
+          "playable": "Ura (Demon Lord Dante)",
+          "franchise": "Demon Lord Dante"
+        },
+        {
+          "candidate": "Kitsune",
+          "playable": "Kitsune (Noah's Animal Clinic Animation Theater)",
+          "franchise": "Noah's Animal Clinic Animation Theater"
+        }
+      ],
+      "same_context_duplicate_examples": [],
+      "ineligible_examples": []
+    },
+    "timed-v4-wide-ascent-25-fangs": {
+      "original_answers": 29,
+      "approved_source_associations": 745,
+      "existing_form_matches": 8,
+      "same_name_same_franchise_duplicates": 1,
+      "demonstrably_ineligible": 0,
+      "qualified_name_collisions": 6,
+      "new_playable_answers": 736,
+      "final_playable_answers": 765,
+      "new_aliases": 0,
+      "skipped_alias_collisions": 0,
+      "matched_examples": [
+        {
+          "candidate": "Ryuk",
+          "existing": "Ryuk",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Eijiro KIRISHIMA",
+          "existing": "Eijiro Kirishima",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Denji",
+          "existing": "Denji",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Power",
+          "existing": "Power",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Himiko TOGA",
+          "existing": "Himiko Toga",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Kisame HOSHIGAKI",
+          "existing": "Kisame Hoshigaki",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Suigetsu HOZUKI",
+          "existing": "Suigetsu Hozuki",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Arlong",
+          "existing": "Arlong",
+          "reason": "existing canonical"
+        }
+      ],
+      "qualified_examples": [
+        {
+          "candidate": "Giriko",
+          "playable": "Giriko (The Family Circumstances of the Irregular Witch)",
+          "franchise": "The Family Circumstances of the Irregular Witch"
+        },
+        {
+          "candidate": "Demon Lord",
+          "playable": "Demon Lord (The Unaware Atelier Meister)",
+          "franchise": "The Unaware Atelier Meister"
+        },
+        {
+          "candidate": "Ouroboros",
+          "playable": "Ouroboros (I've Somehow Gotten Stronger When I Improved My Farm-Related Skills)",
+          "franchise": "I've Somehow Gotten Stronger When I Improved My Farm-Related Skills"
+        },
+        {
+          "candidate": "Wolf",
+          "playable": "Wolf (The Duke of Death and His Maid 2nd Season)",
+          "franchise": "The Duke of Death and His Maid 2nd Season"
+        },
+        {
+          "candidate": "Basilisk",
+          "playable": "Basilisk (Getter Robo Arc)",
+          "franchise": "Getter Robo Arc"
+        },
+        {
+          "candidate": "Clara VALAC",
+          "playable": "Clara VALAC (Welcome to Demon School! Iruma-kun: IruMafia Edition)",
+          "franchise": "Welcome to Demon School! Iruma-kun: IruMafia Edition"
+        }
+      ],
+      "same_context_duplicate_examples": [
+        {
+          "candidate": "Berserker",
+          "existing": "Berserker",
+          "reason": "same normalized name and franchise"
+        }
+      ],
+      "ineligible_examples": []
+    },
+    "timed-v4-wide-ascent-25-sci-fi": {
+      "original_answers": 51,
+      "approved_source_associations": 4549,
+      "existing_form_matches": 27,
+      "same_name_same_franchise_duplicates": 2,
+      "demonstrably_ineligible": 0,
+      "qualified_name_collisions": 3,
+      "new_playable_answers": 4520,
+      "final_playable_answers": 4571,
+      "new_aliases": 21108,
+      "skipped_alias_collisions": 1182,
+      "matched_examples": [
+        {
+          "candidate": "Akira",
+          "existing": "Akira",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Aldnoah.Zero",
+          "existing": "Aldnoah.Zero",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Cowboy Bebop",
+          "existing": "Cowboy Bebop",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Darling in the FranXX",
+          "existing": "Darling in the Franxx",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Dr. Stone",
+          "existing": "Dr. Stone",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Ergo Proxy",
+          "existing": "Ergo Proxy",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Kanata no Astra",
+          "existing": "Astra Lost in Space",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Pluto",
+          "existing": "Pluto",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Serial Experiments Lain",
+          "existing": "Serial Experiments Lain",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Shinsekai yori",
+          "existing": "From the New World",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Sonny Boy",
+          "existing": "Sonny Boy",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Steins;Gate",
+          "existing": "Steins;Gate",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Tengen Toppa Gurren Lagann",
+          "existing": "Gurren Lagann",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Toki wo Kakeru Shoujo",
+          "existing": "The Girl Who Leapt Through Time",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Trigun",
+          "existing": "Trigun",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Vivy: Fluorite Eye's Song",
+          "existing": "Vivy: Fluorite Eye's Song",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Dimension W",
+          "existing": "Dimension W",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Gunnm",
+          "existing": "Battle Angel",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Heroic Age",
+          "existing": "Heroic Age",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Kaiba",
+          "existing": "Kaiba",
+          "reason": "existing canonical"
+        }
+      ],
+      "qualified_examples": [
+        {
+          "candidate": "Ginga Eiyuu Densetsu",
+          "playable": "GED",
+          "franchise": "1988"
+        },
+        {
+          "candidate": "Macross Δ",
+          "playable": "MacrossD",
+          "franchise": "2016"
+        },
+        {
+          "candidate": "Uchuu Kyoudai",
+          "playable": "Space Bros",
+          "franchise": "2012"
+        }
+      ],
+      "same_context_duplicate_examples": [
+        {
+          "candidate": "Gaiking: Legend of Daikū-maryū",
+          "existing": "Gaiking: Legend of Daiku-Maryu",
+          "reason": "same normalized name and franchise"
+        },
+        {
+          "candidate": "Fight Da!! Pyuta",
+          "existing": "Fight Da!! Pyūta",
+          "reason": "same normalized name and franchise"
+        }
+      ],
+      "ineligible_examples": []
+    },
+    "timed-v4-wide-ascent-25-knives": {
+      "original_answers": 22,
+      "approved_source_associations": 537,
+      "existing_form_matches": 6,
+      "same_name_same_franchise_duplicates": 1,
+      "demonstrably_ineligible": 0,
+      "qualified_name_collisions": 11,
+      "new_playable_answers": 530,
+      "final_playable_answers": 552,
+      "new_aliases": 137,
+      "skipped_alias_collisions": 6,
+      "matched_examples": [
+        {
+          "candidate": "Himiko TOGA",
+          "existing": "Himiko Toga",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Juuzou SUZUYA",
+          "existing": "Juuzou Suzuya",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Silica",
+          "existing": "Silica",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Felt",
+          "existing": "Felt",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Shenhua",
+          "existing": "Shenhua",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Chris",
+          "existing": "Chris",
+          "reason": "existing canonical"
+        }
+      ],
+      "qualified_examples": [
+        {
+          "candidate": "Gin",
+          "playable": "Gin (Bungo Stray Dogs)",
+          "franchise": "Bungo Stray Dogs"
+        },
+        {
+          "candidate": "Jack the Ripper",
+          "playable": "Jack the Ripper (JoJo's Bizarre Adventure (2012))",
+          "franchise": "JoJo's Bizarre Adventure (2012)"
+        },
+        {
+          "candidate": "Sasuke SARUTOBI",
+          "playable": "Sasuke SARUTOBI (Sengoku Night Blood)",
+          "franchise": "Sengoku Night Blood"
+        },
+        {
+          "candidate": "Assassin",
+          "playable": "Assassin (Fate/Grand Carnival)",
+          "franchise": "Fate/Grand Carnival"
+        },
+        {
+          "candidate": "Jack the RIPPER",
+          "playable": "Jack the RIPPER (Phantom in the Twilight)",
+          "franchise": "Phantom in the Twilight"
+        },
+        {
+          "candidate": "Assassin",
+          "playable": "Assassin (Sorcerous Stabber Orphen)",
+          "franchise": "Sorcerous Stabber Orphen"
+        },
+        {
+          "candidate": "Assassin",
+          "playable": "Assassin (assassin fategrand order from lost belt)",
+          "franchise": "Fate/Grand Carnival"
+        },
+        {
+          "candidate": "Sara",
+          "playable": "Sara (Yu-Gi-Oh! GX)",
+          "franchise": "Yu-Gi-Oh! GX"
+        },
+        {
+          "candidate": "Nana",
+          "playable": "Nana (Soul Land II: The Peerless Tang Clan)",
+          "franchise": "Soul Land II: The Peerless Tang Clan"
+        },
+        {
+          "candidate": "Robber",
+          "playable": "Robber (Acro Trip)",
+          "franchise": "Acro Trip"
+        },
+        {
+          "candidate": "Robber",
+          "playable": "Robber (Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé)",
+          "franchise": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé"
+        }
+      ],
+      "same_context_duplicate_examples": [
+        {
+          "candidate": "Assassin",
+          "existing": "Assassin",
+          "reason": "same normalized name and franchise"
+        }
+      ],
+      "ineligible_examples": []
+    },
+    "timed-v4-wide-ascent-25-ships-vehicles": {
+      "original_answers": 39,
+      "approved_source_associations": 253,
+      "existing_form_matches": 27,
+      "same_name_same_franchise_duplicates": 0,
+      "demonstrably_ineligible": 2,
+      "qualified_name_collisions": 0,
+      "new_playable_answers": 224,
+      "final_playable_answers": 263,
+      "new_aliases": 7,
+      "skipped_alias_collisions": 0,
+      "matched_examples": [
+        {
+          "candidate": "Bebop",
+          "existing": "Bebop",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Going Merry",
+          "existing": "Going Merry",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Thousand Sunny",
+          "existing": "Thousand Sunny",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Moby Dick",
+          "existing": "Moby Dick",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Arcadia",
+          "existing": "Arcadia",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Baratie",
+          "existing": "Baratie",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Mach 5",
+          "existing": "Mach 5",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Oro Jackson",
+          "existing": "Oro Jackson",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Polar Tang",
+          "existing": "Polar Tang",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Red Force",
+          "existing": "Red Force",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Swordfish II",
+          "existing": "Swordfish II",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "White Base",
+          "existing": "White Base",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Yamato",
+          "existing": "Space Battleship Yamato",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Archangel",
+          "existing": "Archangel",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Argama",
+          "existing": "Argama",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Dai-Gurren",
+          "existing": "Dai-Gurren",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Hammerhead",
+          "existing": "Hammerhead",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Nautilus",
+          "existing": "Nautilus",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Queen Mama Chanter",
+          "existing": "Queen Mama Chanter",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Red Tail",
+          "existing": "Red Tail",
+          "reason": "existing canonical"
+        }
+      ],
+      "qualified_examples": [],
+      "same_context_duplicate_examples": [],
+      "ineligible_examples": [
+        {
+          "candidate": "Adaleigh",
+          "reason": "No qualifying anime vehicle evidence; source is a game character or Western animation"
+        },
+        {
+          "candidate": "Skuttlebutt",
+          "reason": "No qualifying anime vehicle evidence; source is a game character or Western animation"
+        }
+      ]
+    },
+    "timed-v4-wide-ascent-25-novel-adaptations": {
+      "original_answers": 31,
+      "approved_source_associations": 844,
+      "existing_form_matches": 19,
+      "same_name_same_franchise_duplicates": 1,
+      "demonstrably_ineligible": 0,
+      "qualified_name_collisions": 2,
+      "new_playable_answers": 824,
+      "final_playable_answers": 855,
+      "new_aliases": 5279,
+      "skipped_alias_collisions": 409,
+      "matched_examples": [
+        {
+          "candidate": "Paprika",
+          "existing": "Paprika",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Shinsekai yori",
+          "existing": "From the New World",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Toki wo Kakeru Shoujo",
+          "existing": "The Girl Who Leapt Through Time",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Hotaru no Haka",
+          "existing": "Grave of the Fireflies",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Perfect Blue",
+          "existing": "Perfect Blue",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Shiki",
+          "existing": "Shiki",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Yojouhan Shinwa Taikei",
+          "existing": "The Tatami Galaxy",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Akage no Anne",
+          "existing": "Anne of Green Gables",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Fune wo Amu",
+          "existing": "The Great Passage",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Gankutsuou",
+          "existing": "Gankutsuou",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Kaze ga Tsuyoku Fuiteiru",
+          "existing": "Run with the Wind",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Kemono no Souja Erin",
+          "existing": "The Beast Player Erin",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Omoide no Marnie",
+          "existing": "When Marnie Was There",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Seirei no Moribito",
+          "existing": "Moribito: Guardian of the Spirit",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Uchouten Kazoku",
+          "existing": "The Eccentric Family",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Yoru wa Mijikashi Arukeyo Otome",
+          "existing": "The Night Is Short, Walk On Girl",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Araiguma Rascal",
+          "existing": "Rascal the Raccoon",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Flanders no Inu",
+          "existing": "A Dog of Flanders",
+          "reason": "existing alias of same title/vehicle"
+        },
+        {
+          "candidate": "Les Misérables: Shoujo Cosette",
+          "existing": "Les Misérables: Shoujo Cosette",
+          "reason": "existing canonical"
+        }
+      ],
+      "qualified_examples": [
+        {
+          "candidate": "Ginga Eiyuu Densetsu",
+          "playable": "GED",
+          "franchise": "1988"
+        },
+        {
+          "candidate": "Boku wa Robot-goshi no Kimi ni Koi wo Suru",
+          "playable": "Bokurobo",
+          "franchise": "2017"
+        }
+      ],
+      "same_context_duplicate_examples": [
+        {
+          "candidate": "Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou",
+          "existing": "Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou",
+          "reason": "same normalized name and franchise"
+        }
+      ],
+      "ineligible_examples": []
+    },
+    "timed-v4-wide-ascent-25-pointed-ears": {
+      "original_answers": 21,
+      "approved_source_associations": 3028,
+      "existing_form_matches": 16,
+      "same_name_same_franchise_duplicates": 0,
+      "demonstrably_ineligible": 0,
+      "qualified_name_collisions": 151,
+      "new_playable_answers": 3012,
+      "final_playable_answers": 3033,
+      "new_aliases": 492,
+      "skipped_alias_collisions": 26,
+      "matched_examples": [
+        {
+          "candidate": "Piccolo",
+          "existing": "Piccolo",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Emilia",
+          "existing": "Emilia",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Frieren",
+          "existing": "Frieren",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Sylphiette",
+          "existing": "Sylphiette",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Aura BELLA FIORA",
+          "existing": "Aura Bella Fiora",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Mare BELLO FIORE",
+          "existing": "Mare Bello Fiore",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Marcille DONATO",
+          "existing": "Marcille Donato",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Dende",
+          "existing": "Dende",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Kami",
+          "existing": "Kami",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Nail",
+          "existing": "Nail",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Deedlit",
+          "existing": "Deedlit",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Licht",
+          "existing": "Licht",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Kibito",
+          "existing": "Kibito",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Zamasu",
+          "existing": "Zamasu",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Pirotess",
+          "existing": "Pirotess",
+          "reason": "existing canonical"
+        },
+        {
+          "candidate": "Gowasu",
+          "existing": "Gowasu",
+          "reason": "existing canonical"
+        }
+      ],
+      "qualified_examples": [
+        {
+          "candidate": "Elf",
+          "playable": "Elf (Uncle from Another World)",
+          "franchise": "Uncle from Another World"
+        },
+        {
+          "candidate": "Beelzebub",
+          "playable": "Beelzebub (Rage of Bahamut: Genesis)",
+          "franchise": "Rage of Bahamut: Genesis"
+        },
+        {
+          "candidate": "Demon King",
+          "playable": "Demon King (Fruits Basket 1st Season)",
+          "franchise": "Fruits Basket 1st Season"
+        },
+        {
+          "candidate": "Demon Lord",
+          "playable": "Demon Lord (The Unaware Atelier Meister)",
+          "franchise": "The Unaware Atelier Meister"
+        },
+        {
+          "candidate": "Amanda",
+          "playable": "Amanda (YU-NO: A Girl Who Chants Love at the Bound of This World)",
+          "franchise": "YU-NO: A Girl Who Chants Love at the Bound of This World"
+        },
+        {
+          "candidate": "Leviathan",
+          "playable": "Leviathan (Leviathan: The Last Defense)",
+          "franchise": "Leviathan: The Last Defense"
+        },
+        {
+          "candidate": "Beelzebub",
+          "playable": "Beelzebub (Seven Mortal Sins)",
+          "franchise": "Seven Mortal Sins"
+        },
+        {
+          "candidate": "Beelzebub",
+          "playable": "Beelzebub (Record of Ragnarok II)",
+          "franchise": "Record of Ragnarok II"
+        },
+        {
+          "candidate": "Suzaku",
+          "playable": "Suzaku (Shounen Onmyouji)",
+          "franchise": "Shounen Onmyouji"
+        },
+        {
+          "candidate": "Paimon",
+          "playable": "Paimon (Welcome to Demon School, Iruma-kun)",
+          "franchise": "Welcome to Demon School, Iruma-kun"
+        },
+        {
+          "candidate": "Elma",
+          "playable": "Elma (Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!)",
+          "franchise": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!"
+        },
+        {
+          "candidate": "Mariabelle",
+          "playable": "Mariabelle (Yandere Dark Elf: She Chased Me All the Way From Another World!)",
+          "franchise": "Yandere Dark Elf: She Chased Me All the Way From Another World!"
+        },
+        {
+          "candidate": "Succubus Receptionist",
+          "playable": "Succubus Receptionist (Interspecies Reviewers)",
+          "franchise": "Interspecies Reviewers"
+        },
+        {
+          "candidate": "Tiamat",
+          "playable": "Tiamat (Fate/Grand Order: Absolute Demonic Front - Babylonia)",
+          "franchise": "Fate/Grand Order: Absolute Demonic Front - Babylonia"
+        },
+        {
+          "candidate": "Beelzebub",
+          "playable": "Beelzebub (Sand Land)",
+          "franchise": "Sand Land"
+        },
+        {
+          "candidate": "Echidna",
+          "playable": "Echidna (Even Given the Worthless \"Appraiser\" Class, I'm Actually the Strongest)",
+          "franchise": "Even Given the Worthless \"Appraiser\" Class, I'm Actually the Strongest"
+        },
+        {
+          "candidate": "Maou",
+          "playable": "Maou (Love Tyrant)",
+          "franchise": "Love Tyrant"
+        },
+        {
+          "candidate": "Aria",
+          "playable": "Aria (No Longer Allowed in Another World)",
+          "franchise": "No Longer Allowed in Another World"
+        },
+        {
+          "candidate": "Guild Receptionist",
+          "playable": "Guild Receptionist (Chillin' in Another World with Level 2 Super Cheat Powers)",
+          "franchise": "Chillin' in Another World with Level 2 Super Cheat Powers"
+        },
+        {
+          "candidate": "Alice",
+          "playable": "Alice (Restaurant to Another World 2)",
+          "franchise": "Restaurant to Another World 2"
+        }
+      ],
+      "same_context_duplicate_examples": [],
+      "ineligible_examples": []
+    }
+  },
+  "scoring": "Use master rarity directly, preserve original answer scores and all seven existing Limit Breaks",
+  "alias_policy": "Existing names and aliases win; new aliases with cross-answer collisions are omitted; distinct same-name candidates receive a franchise-qualified form when possible.",
+  "validation": {
+    "full_suite": "400 passed, 0 failed after npm ci in isolated worktree",
+    "production_build": "passed",
+    "release_integrity": "passed",
+    "legacy_release_check": "blocked on pre-existing unreviewed 2026-11-24 draft entries; release plan unchanged",
+    "dec05_browser_node_api": "passed sampled acceptance and scoring",
+    "descent_modified": false
+  }
+}
