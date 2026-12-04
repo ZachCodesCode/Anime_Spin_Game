@@ -9,13 +9,30 @@ const points = answer => grade(answer).points;
 const tier = value => (TIERS.find(t=>t.points===value) || [...TIERS].reverse().find(t=>t.name!=='Too Clever'&&value>=t.points) || TIERS[0]).name;
 const normalize = value => String(value).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
 const words = value => String(value).normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+const exactCache=new WeakMap();
+function exactAnswer(question,key,forms){
+ const answers=question.answers;
+ if(answers.length<=2000)return answers.find(a=>forms(a).some(v=>normalize(v)===key));
+ // The signature also detects same-length edits to names or aliases during a live correction.
+ const signature=answers.map(a=>a.name+'\u0000'+(a.aliases||[]).join('\u0000')).join('\u0001');
+ let cached=exactCache.get(question);
+ if(!cached||cached.answers!==answers||cached.signature!==signature){
+  const lookup=new Map();
+  for(const a of answers)for(const form of forms(a)){const normalized=normalize(form);if(!lookup.has(normalized))lookup.set(normalized,a);}
+  cached={answers,signature,lookup};exactCache.set(question,cached);
+ }
+ return cached.lookup.get(key);
+}
 const dateKey = (date=new Date()) => new Intl.DateTimeFormat('en-CA',{timeZone:'America/Toronto',year:'numeric',month:'2-digit',day:'2-digit'}).format(date);
 function daily(bank,date=dateKey()){let hash=2166136261;for(const c of date) hash=Math.imul(hash^c.charCodeAt(0),16777619);return bank[(hash>>>0)%bank.length];}
 function distance(a,b){let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]!==b[j-1]));row=next;}return row[b.length];}
 function validate(question,value,guesses=[]){
 const n=normalize(value),forms=a=>[a.name,...(a.aliases||[])];
+// Large daily banks need exact names and aliases to resolve before the broader word search.
+const exact=exactAnswer(question,n,forms);
+if(exact)return {status:guesses.includes(exact.name)?'repeat':'valid',answer:exact};
 const typed=words(value),partial=typed.length&&typed.every(w=>w.length>=3)?question.answers.filter(a=>!a.formRequired&&forms(a).some(v=>{const parts=words(v);return typed.every(w=>parts.includes(w));})):[];
-const answer=question.answers.find(a=>forms(a).some(v=>normalize(v)===n))||(partial.length===1?partial[0]:null);
+const answer=partial.length===1?partial[0]:null;
 if(answer)return {status:guesses.includes(answer.name)?'repeat':'valid',answer};
 // A shared family name fits several answers, and listing them would give away the rare ones.
 if(partial.length>1)return {status:'ambiguous',suggestions:[]};
