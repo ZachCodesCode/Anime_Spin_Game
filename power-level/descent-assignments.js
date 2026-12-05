@@ -19,7 +19,8 @@ const assignments={
  "2026-12-02":["timed-v4-descent-13-dual-swords","timed-v4-descent-13-undead","timed-v4-descent-13-one-word-titles","timed-v4-descent-13-blood-powers","timed-v4-descent-13-worlds","timed-v4-descent-13-superheroes","timed-v4-descent-13-sound-powers"],
  "2026-12-03":["timed-v4-descent-14-plant-powers","timed-v4-descent-14-spiky-hair","timed-v4-descent-14-comedy","timed-v4-descent-14-student-council","timed-v4-descent-14-magic-items","timed-v4-descent-14-at-sea","timed-v4-descent-14-staffs-wands"],
  "2026-12-04":["timed-v4-descent-15-immortals","timed-v4-descent-15-mind-readers","timed-v4-descent-15-racing","timed-v4-descent-15-wolves","timed-v4-descent-15-companies","timed-v4-descent-15-crime","timed-v4-descent-15-kimono"],
- "2026-12-05":["timed-v4-descent-16-big-eaters","timed-v4-descent-16-geniuses","timed-v4-descent-16-seinen","timed-v4-descent-16-merfolk","timed-v4-descent-16-kingdoms","timed-v4-descent-16-magic-schools","timed-v4-descent-16-split-personality"]
+ "2026-12-05":["timed-v4-descent-16-big-eaters","timed-v4-descent-16-geniuses","timed-v4-descent-16-seinen","timed-v4-descent-16-merfolk","timed-v4-descent-16-kingdoms","timed-v4-descent-16-magic-schools","timed-v4-descent-16-split-personality"],
+ "2026-12-06":["timed-v4-descent-17-gloves","timed-v4-descent-17-twin-tails","timed-v4-descent-17-adult-cast","timed-v4-descent-17-shields","timed-v4-descent-17-merchants","timed-v4-descent-17-question-mark","timed-v4-descent-17-tails"]
 };
 const reuse={}; // Future date -> question ID -> {approvedBy, reviewedAt, runs, acceptedRate, topRate, evidence}
 const policy={minRuns:30,maxAcceptedRate:0.60,maxTopRate:0.30};
