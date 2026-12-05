@@ -12,10 +12,14 @@ const words = value => String(value).normalize('NFKD').replace(/[̀-ͯ]/g,'').to
 const exactCache=new WeakMap();
 function exactAnswer(question,key,forms){
  const answers=question.answers;
- if(answers.length<=2000)return answers.find(a=>forms(a).some(v=>normalize(v)===key));
+ if(answers.length<=200)return answers.find(a=>forms(a).some(v=>normalize(v)===key));
+ let cached=exactCache.get(question);
+ // A confirmed exact hit remains valid without rescanning the entire large bank.
+ // Misses and removed forms still rebuild below, so live corrections are detected.
+ const hit=cached?.answers===answers&&cached.lookup.get(key);
+ if(hit&&forms(hit).some(v=>normalize(v)===key))return hit;
  // The signature also detects same-length edits to names or aliases during a live correction.
  const signature=answers.map(a=>a.name+'\u0000'+(a.aliases||[]).join('\u0000')).join('\u0001');
- let cached=exactCache.get(question);
  if(!cached||cached.answers!==answers||cached.signature!==signature){
   const lookup=new Map();
   for(const a of answers)for(const form of forms(a)){const normalized=normalize(form);if(!lookup.has(normalized))lookup.set(normalized,a);}
