@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-05",
+  "mode": "descent",
+  "source_approved_rows": 1628,
+  "score_policy": "Owner-directed provisional half 60 / half 85 for blank new Descent candidates; stable SHA-256 row identity order within each question, not measured familiarity; existing CSV rarities preserved",
+  "questions": [
+    {
+      "id": "timed-v4-descent-16-big-eaters",
+      "question": "Name any anime character known for eating huge amounts.",
+      "original": 20,
+      "approved_rows": 125,
+      "existing_matches": 20,
+      "added": 105,
+      "excluded": 0,
+      "final": 125,
+      "top_answer": "Monkey D. Luffy",
+      "rarity_distribution_added": {
+        "60": 53,
+        "85": 52
+      },
+      "aliases_added": 54,
+      "aliases_omitted": {}
+    },
+    {
+      "id": "timed-v4-descent-16-geniuses",
+      "question": "Name any anime character with genius-level intelligence.",
+      "original": 32,
+      "approved_rows": 81,
+      "existing_matches": 32,
+      "added": 49,
+      "excluded": 0,
+      "final": 81,
+      "top_answer": "L",
+      "rarity_distribution_added": {
+        "85": 25,
+        "60": 24
+      },
+      "aliases_added": 17,
+      "aliases_omitted": {}
+    },
+    {
+      "id": "timed-v4-descent-16-seinen",
+      "question": "Name any seinen anime.",
+      "original": 31,
+      "approved_rows": 1099,
+      "existing_matches": 31,
+      "added": 1068,
+      "excluded": 0,
+      "final": 1099,
+      "top_answer": "Berserk",
+      "rarity_distribution_added": {
+        "60": 534,
+        "85": 534
+      },
+      "aliases_added": 5694,
+      "aliases_omitted": {
+        "not_typeable_or_too_short": 2741,
+        "alias_collision": 149,
+        "preflagged_conflict": 27,
+        "canonical_collision": 15
+      }
+    },
+    {
+      "id": "timed-v4-descent-16-merfolk",
+      "question": "Name any anime fish-person, merperson or sea creature character.",
+      "original": 22,
+      "approved_rows": 108,
+      "existing_matches": 22,
+      "added": 86,
+      "excluded": 0,
+      "final": 108,
+      "top_answer": "Jinbe",
+      "rarity_distribution_added": {
+        "60": 43,
+        "85": 43
+      },
+      "aliases_added": 6,
+      "aliases_omitted": {}
+    },
+    {
+      "id": "timed-v4-descent-16-kingdoms",
+      "question": "Name any fictional kingdom, empire or country from an anime.",
+      "original": 32,
+      "approved_rows": 104,
+      "existing_matches": 32,
+      "added": 72,
+      "excluded": 0,
+      "final": 104,
+      "top_answer": "Wano Country",
+      "rarity_distribution_added": {
+        "85": 36,
+        "60": 36
+      },
+      "aliases_added": 38,
+      "aliases_omitted": {}
+    },
+    {
+      "id": "timed-v4-descent-16-magic-schools",
+      "question": "Name any anime set at a school of magic.",
+      "original": 15,
+      "approved_rows": 69,
+      "existing_matches": 15,
+      "added": 54,
+      "excluded": 0,
+      "final": 69,
+      "top_answer": "Little Witch Academia",
+      "rarity_distribution_added": {
+        "60": 27,
+        "85": 27
+      },
+      "aliases_added": 360,
+      "aliases_omitted": {
+        "not_typeable_or_too_short": 293
+      }
+    },
+    {
+      "id": "timed-v4-descent-16-split-personality",
+      "question": "Name any anime character with a split personality or second self.",
+      "original": 10,
+      "approved_rows": 42,
+      "existing_matches": 10,
+      "added": 32,
+      "excluded": 0,
+      "final": 42,
+      "top_answer": "Yugi Muto",
+      "rarity_distribution_added": {
+        "60": 16,
+        "85": 16
+      },
+      "aliases_added": 47,
+      "aliases_omitted": {}
+    }
+  ],
+  "source_data_committed": false,
+  "schedule_changed": false,
+  "top_answers_changed": false,
+  "owner_directed_provisional_rarity": {
+    "60": 733,
+    "85": 733,
+    "meaning": "Stable even allocation for formerly blank new rows; not measured popularity"
+  },
+  "validation": {
+    "full_suite": "404 passed, 0 failed",
+    "production_build": "passed",
+    "release_integrity": "passed",
+    "legacy_release_check": "blocked by pre-existing unreviewed 2026-11-24 draft entries; release plan unchanged",
+    "browser_node_api_scoring": "passed",
+    "ascent_bank_modified": false
+  },
+  "alias_omissions_total": {
+    "not_typeable_or_too_short": 3034,
+    "alias_collision": 149,
+    "preflagged_conflict": 27,
+    "canonical_collision": 15
+  }
+}
