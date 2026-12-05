@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-05",
+  "mode": "descent",
+  "source_approved_rows": 1628,
+  "score_policy": "Evidence-based raw Descent obscurity: verified AniList audience-list thresholds 100000/10000/1000 and Tenrai/MAL member thresholds 500000/30000/3000 map to 10/30/60/85; verified character favorites thresholds 10000/1000/100 use the same tiers. Existing measured Dec05 Ascent entity scores reused. Rows without a direct metric use marked editorial story/format/series evidence. Descent engine alone flips raw rarity for gameplay.",
+  "questions": [
+    {
+      "id": "timed-v4-descent-16-big-eaters",
+      "question": "Name any anime character known for eating huge amounts.",
+      "original": 20,
+      "approved_rows": 125,
+      "existing_matches": 20,
+      "added": 105,
+      "excluded": 0,
+      "final": 138,
+      "top_answer": "Monkey D. Luffy",
+      "rarity_distribution_added": {
+        "10": 10,
+        "30": 28,
+        "60": 26,
+        "85": 41
+      },
+      "aliases_added": 54,
+      "aliases_omitted": {},
+      "main_answers_after_snorlax_restore": 44,
+      "csv_new_already_on_main": 11,
+      "csv_new_added_by_pr": 94,
+      "additional_main_only_answers": 13
+    },
+    {
+      "id": "timed-v4-descent-16-geniuses",
+      "question": "Name any anime character with genius-level intelligence.",
+      "original": 32,
+      "approved_rows": 81,
+      "existing_matches": 32,
+      "added": 49,
+      "excluded": 0,
+      "final": 121,
+      "top_answer": "L",
+      "rarity_distribution_added": {
+        "85": 17,
+        "30": 16,
+        "60": 9,
+        "10": 7
+      },
+      "aliases_added": 16,
+      "aliases_omitted": {
+        "conflicts_with_main": 1
+      },
+      "main_answers_after_snorlax_restore": 80,
+      "csv_new_already_on_main": 8,
+      "csv_new_added_by_pr": 41,
+      "additional_main_only_answers": 40
+    },
+    {
+      "id": "timed-v4-descent-16-seinen",
+      "question": "Name any seinen anime.",
+      "original": 31,
+      "approved_rows": 1099,
+      "existing_matches": 31,
+      "added": 1068,
+      "excluded": 0,
+      "final": 1121,
+      "top_answer": "Berserk",
+      "rarity_distribution_added": {
+        "85": 176,
+        "60": 387,
+        "10": 29,
+        "30": 476
+      },
+      "aliases_added": 5687,
+      "aliases_omitted": {
+        "not_typeable_or_too_short": 2741,
+        "alias_collision": 149,
+        "preflagged_conflict": 27,
+        "canonical_collision": 15,
+        "conflicts_with_main": 7
+      },
+      "main_answers_after_snorlax_restore": 67,
+      "csv_new_already_on_main": 14,
+      "csv_new_added_by_pr": 1054,
+      "additional_main_only_answers": 22
+    },
+    {
+      "id": "timed-v4-descent-16-merfolk",
+      "question": "Name any anime fish-person, merperson or sea creature character.",
+      "original": 22,
+      "approved_rows": 108,
+      "existing_matches": 22,
+      "added": 86,
+      "excluded": 0,
+      "final": 122,
+      "top_answer": "Jinbe",
+      "rarity_distribution_added": {
+        "85": 65,
+        "60": 11,
+        "30": 10
+      },
+      "aliases_added": 6,
+      "aliases_omitted": {},
+      "main_answers_after_snorlax_restore": 52,
+      "csv_new_already_on_main": 16,
+      "csv_new_added_by_pr": 70,
+      "additional_main_only_answers": 14
+    },
+    {
+      "id": "timed-v4-descent-16-kingdoms",
+      "question": "Name any fictional kingdom, empire or country from an anime.",
+      "original": 32,
+      "approved_rows": 104,
+      "existing_matches": 32,
+      "added": 72,
+      "excluded": 0,
+      "final": 161,
+      "top_answer": "Wano Country",
+      "rarity_distribution_added": {
+        "30": 12,
+        "60": 27,
+        "85": 33
+      },
+      "aliases_added": 32,
+      "aliases_omitted": {
+        "conflicts_with_main": 6
+      },
+      "main_answers_after_snorlax_restore": 108,
+      "csv_new_already_on_main": 19,
+      "csv_new_added_by_pr": 53,
+      "additional_main_only_answers": 57
+    },
+    {
+      "id": "timed-v4-descent-16-magic-schools",
+      "question": "Name any anime set at a school of magic.",
+      "original": 15,
+      "approved_rows": 69,
+      "existing_matches": 15,
+      "added": 54,
+      "excluded": 0,
+      "final": 81,
+      "top_answer": "Little Witch Academia",
+      "rarity_distribution_added": {
+        "10": 9,
+        "60": 6,
+        "30": 38,
+        "85": 1
+      },
+      "aliases_added": 357,
+      "aliases_omitted": {
+        "not_typeable_or_too_short": 293,
+        "conflicts_with_main": 3
+      },
+      "main_answers_after_snorlax_restore": 30,
+      "csv_new_already_on_main": 3,
+      "csv_new_added_by_pr": 51,
+      "additional_main_only_answers": 12
+    },
+    {
+      "id": "timed-v4-descent-16-split-personality",
+      "question": "Name any anime character with a split personality or second self.",
+      "original": 10,
+      "approved_rows": 42,
+      "existing_matches": 10,
+      "added": 32,
+      "excluded": 0,
+      "final": 66,
+      "top_answer": "Yugi Muto",
+      "rarity_distribution_added": {
+        "30": 8,
+        "85": 17,
+        "60": 7
+      },
+      "aliases_added": 47,
+      "aliases_omitted": {},
+      "main_answers_after_snorlax_restore": 36,
+      "csv_new_already_on_main": 2,
+      "csv_new_added_by_pr": 30,
+      "additional_main_only_answers": 24
+    }
+  ],
+  "source_data_committed": false,
+  "schedule_changed": false,
+  "top_answers_changed": false,
+  "owner_directed_provisional_rarity": false,
+  "scoring": {
+    "candidate_count": 1466,
+    "method_counts": {
+      "tenrai_character_favorites_verified_anime": 218,
+      "tenrai_alternate_name_verified_anime": 7,
+      "preserved_verified_character_rank": 17,
+      "editorial_character_series_proxy": 29,
+      "editorial_existing_bank_consistency": 1,
+      "tenrai_mal_members": 918,
+      "preserved_measured_anime_popularity": 180,
+      "editorial_related_anime_audience": 19,
+      "cached_anilist_popularity": 1,
+      "tenrai_title_search_members": 3,
+      "editorial_source_record_only": 1,
+      "editorial_country_story_prominence": 72
+    },
+    "confidence_counts": {
+      "high": 1344,
+      "low": 44,
+      "medium": 78
+    },
+    "rarity_distribution": {
+      "10": 55,
+      "30": 588,
+      "60": 473,
+      "85": 350
+    },
+    "mal_member_threshold_calibration": {
+      "reference": "30 previously measured anime titles with both Dec05 AniList score and private MAL audience count",
+      "thresholds": [
+        500000,
+        30000,
+        3000
+      ],
+      "discordant_reference_scores": 0
+    },
+    "measured_or_preserved": 1344,
+    "editorial_review": 122,
+    "policy": "Evidence-based raw Descent obscurity: verified AniList audience-list thresholds 100000/10000/1000 and Tenrai/MAL member thresholds 500000/30000/3000 map to 10/30/60/85; verified character favorites thresholds 10000/1000/100 use the same tiers. Existing measured Dec05 Ascent entity scores reused. Rows without a direct metric use marked editorial story/format/series evidence. Descent engine alone flips raw rarity for gameplay.",
+    "private_evidence_audit_committed": false,
+    "per_question": {
+      "timed-v4-descent-16-big-eaters": {
+        "count": 105,
+        "methods": {
+          "tenrai_character_favorites_verified_anime": 90,
+          "tenrai_alternate_name_verified_anime": 5,
+          "preserved_verified_character_rank": 4,
+          "editorial_character_series_proxy": 6
+        },
+        "rarity": {
+          "10": 10,
+          "30": 28,
+          "60": 26,
+          "85": 41
+        }
+      },
+      "timed-v4-descent-16-geniuses": {
+        "count": 49,
+        "methods": {
+          "tenrai_character_favorites_verified_anime": 44,
+          "editorial_character_series_proxy": 3,
+          "preserved_verified_character_rank": 1,
+          "editorial_existing_bank_consistency": 1
+        },
+        "rarity": {
+          "85": 17,
+          "30": 16,
+          "60": 9,
+          "10": 7
+        }
+      },
+      "timed-v4-descent-16-kingdoms": {
+        "count": 72,
+        "methods": {
+          "editorial_country_story_prominence": 72
+        },
+        "rarity": {
+          "30": 12,
+          "60": 27,
+          "85": 33
+        }
+      },
+      "timed-v4-descent-16-magic-schools": {
+        "count": 54,
+        "methods": {
+          "tenrai_mal_members": 46,
+          "preserved_measured_anime_popularity": 8
+        },
+        "rarity": {
+          "10": 9,
+          "60": 6,
+          "30": 38,
+          "85": 1
+        }
+      },
+      "timed-v4-descent-16-merfolk": {
+        "count": 86,
+        "methods": {
+          "editorial_character_series_proxy": 19,
+          "tenrai_character_favorites_verified_anime": 54,
+          "preserved_verified_character_rank": 12,
+          "tenrai_alternate_name_verified_anime": 1
+        },
+        "rarity": {
+          "85": 65,
+          "60": 11,
+          "30": 10
+        }
+      },
+      "timed-v4-descent-16-seinen": {
+        "count": 1068,
+        "methods": {
+          "tenrai_mal_members": 872,
+          "preserved_measured_anime_popularity": 172,
+          "editorial_related_anime_audience": 19,
+          "cached_anilist_popularity": 1,
+          "tenrai_title_search_members": 3,
+          "editorial_source_record_only": 1
+        },
+        "rarity": {
+          "85": 176,
+          "60": 387,
+          "10": 29,
+          "30": 476
+        }
+      },
+      "timed-v4-descent-16-split-personality": {
+        "count": 32,
+        "methods": {
+          "tenrai_character_favorites_verified_anime": 30,
+          "tenrai_alternate_name_verified_anime": 1,
+          "editorial_character_series_proxy": 1
+        },
+        "rarity": {
+          "30": 8,
+          "85": 17,
+          "60": 7
+        }
+      }
+    }
+  },
+  "validation": {
+    "full_suite": "404 passed, 0 failed",
+    "production_build": "passed",
+    "release_integrity": "passed",
+    "legacy_release_check": "blocked by pre-existing unreviewed 2026-11-24 draft entries; release plan unchanged",
+    "browser_node_api_scoring": "passed",
+    "ascent_bank_modified": false
+  },
+  "alias_omissions_total": {
+    "conflicts_with_main": 17,
+    "not_typeable_or_too_short": 3034,
+    "alias_collision": 149,
+    "preflagged_conflict": 27,
+    "canonical_collision": 15
+  },
+  "main_commit_reconciled": "30eed1a49f1ad78b863689511f4f0a4edfb9fc4b",
+  "main_only_answers_preserved": 182,
+  "csv_rows_retained": 1628,
+  "snorlax_restored_per_owner_direction": true,
+  "main_aliases_reassigned_to_distinct_csv_canonicals": [
+    {
+      "question_id": "timed-v4-descent-16-seinen",
+      "prior_owner": "Erased",
+      "alias": "Boku dake ga Inai Machi",
+      "canonical_owner": "Boku dake ga Inai Machi"
+    },
+    {
+      "question_id": "timed-v4-descent-16-seinen",
+      "prior_owner": "Land of the Lustrous",
+      "alias": "Houseki no Kuni",
+      "canonical_owner": "Houseki no Kuni"
+    },
+    {
+      "question_id": "timed-v4-descent-16-seinen",
+      "prior_owner": "Ya Boy Kongming!",
+      "alias": "Paripi Koumei",
+      "canonical_owner": "Paripi Koumei"
+    },
+    {
+      "question_id": "timed-v4-descent-16-seinen",
+      "prior_owner": "Blade of the Immortal",
+      "alias": "Mugen no Juunin",
+      "canonical_owner": "Mugen no Juunin"
+    },
+    {
+      "question_id": "timed-v4-descent-16-merfolk",
+      "prior_owner": "Mero",
+      "alias": "Meroune Lorelei",
+      "canonical_owner": "Meroune Lorelei"
+    },
+    {
+      "question_id": "timed-v4-descent-16-kingdoms",
+      "prior_owner": "Vollachia Empire",
+      "alias": "Vollachia",
+      "canonical_owner": "Vollachia"
+    },
+    {
+      "question_id": "timed-v4-descent-16-kingdoms",
+      "prior_owner": "NGL",
+      "alias": "Neo-Green Life",
+      "canonical_owner": "Neo-Green Life"
+    },
+    {
+      "question_id": "timed-v4-descent-16-magic-schools",
+      "prior_owner": "The Strongest Sage with the Weakest Crest",
+      "alias": "Shikkakumon no Saikyou Kenja",
+      "canonical_owner": "Shikkakumon no Saikyou Kenja"
+    }
+  ]
+}
