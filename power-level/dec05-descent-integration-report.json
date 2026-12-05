@@ -2,7 +2,7 @@
   "date": "2026-12-05",
   "mode": "descent",
   "source_approved_rows": 1628,
-  "score_policy": "Owner-directed provisional half 60 / half 85 for blank new Descent candidates; stable SHA-256 row identity order within each question, not measured familiarity; existing CSV rarities preserved",
+  "score_policy": "Evidence-based raw Descent obscurity: verified AniList audience-list thresholds 100000/10000/1000 and Tenrai/MAL member thresholds 500000/30000/3000 map to 10/30/60/85; verified character favorites thresholds 10000/1000/100 use the same tiers. Existing measured Dec05 Ascent entity scores reused. Rows without a direct metric use marked editorial story/format/series evidence. Descent engine alone flips raw rarity for gameplay.",
   "questions": [
     {
       "id": "timed-v4-descent-16-big-eaters",
@@ -15,8 +15,10 @@
       "final": 125,
       "top_answer": "Monkey D. Luffy",
       "rarity_distribution_added": {
-        "60": 53,
-        "85": 52
+        "10": 10,
+        "30": 28,
+        "60": 26,
+        "85": 41
       },
       "aliases_added": 54,
       "aliases_omitted": {}
@@ -32,8 +34,10 @@
       "final": 81,
       "top_answer": "L",
       "rarity_distribution_added": {
-        "85": 25,
-        "60": 24
+        "85": 17,
+        "30": 16,
+        "60": 9,
+        "10": 7
       },
       "aliases_added": 17,
       "aliases_omitted": {}
@@ -49,8 +53,10 @@
       "final": 1099,
       "top_answer": "Berserk",
       "rarity_distribution_added": {
-        "60": 534,
-        "85": 534
+        "85": 176,
+        "60": 387,
+        "10": 29,
+        "30": 476
       },
       "aliases_added": 5694,
       "aliases_omitted": {
@@ -71,8 +77,9 @@
       "final": 108,
       "top_answer": "Jinbe",
       "rarity_distribution_added": {
-        "60": 43,
-        "85": 43
+        "85": 65,
+        "60": 11,
+        "30": 10
       },
       "aliases_added": 6,
       "aliases_omitted": {}
@@ -88,8 +95,9 @@
       "final": 104,
       "top_answer": "Wano Country",
       "rarity_distribution_added": {
-        "85": 36,
-        "60": 36
+        "30": 12,
+        "60": 27,
+        "85": 33
       },
       "aliases_added": 38,
       "aliases_omitted": {}
@@ -105,8 +113,10 @@
       "final": 69,
       "top_answer": "Little Witch Academia",
       "rarity_distribution_added": {
-        "60": 27,
-        "85": 27
+        "10": 9,
+        "60": 6,
+        "30": 38,
+        "85": 1
       },
       "aliases_added": 360,
       "aliases_omitted": {
@@ -124,8 +134,9 @@
       "final": 42,
       "top_answer": "Yugi Muto",
       "rarity_distribution_added": {
-        "60": 16,
-        "85": 16
+        "30": 8,
+        "85": 17,
+        "60": 7
       },
       "aliases_added": 47,
       "aliases_omitted": {}
@@ -134,10 +145,147 @@
   "source_data_committed": false,
   "schedule_changed": false,
   "top_answers_changed": false,
-  "owner_directed_provisional_rarity": {
-    "60": 733,
-    "85": 733,
-    "meaning": "Stable even allocation for formerly blank new rows; not measured popularity"
+  "owner_directed_provisional_rarity": false,
+  "scoring": {
+    "candidate_count": 1466,
+    "method_counts": {
+      "tenrai_character_favorites_verified_anime": 218,
+      "tenrai_alternate_name_verified_anime": 7,
+      "preserved_verified_character_rank": 17,
+      "editorial_character_series_proxy": 29,
+      "editorial_existing_bank_consistency": 1,
+      "tenrai_mal_members": 918,
+      "preserved_measured_anime_popularity": 180,
+      "editorial_related_anime_audience": 19,
+      "cached_anilist_popularity": 1,
+      "tenrai_title_search_members": 3,
+      "editorial_source_record_only": 1,
+      "editorial_country_story_prominence": 72
+    },
+    "confidence_counts": {
+      "high": 1344,
+      "low": 44,
+      "medium": 78
+    },
+    "rarity_distribution": {
+      "10": 55,
+      "30": 588,
+      "60": 473,
+      "85": 350
+    },
+    "mal_member_threshold_calibration": {
+      "reference": "30 previously measured anime titles with both Dec05 AniList score and private MAL audience count",
+      "thresholds": [
+        500000,
+        30000,
+        3000
+      ],
+      "discordant_reference_scores": 0
+    },
+    "measured_or_preserved": 1344,
+    "editorial_review": 122,
+    "policy": "Evidence-based raw Descent obscurity: verified AniList audience-list thresholds 100000/10000/1000 and Tenrai/MAL member thresholds 500000/30000/3000 map to 10/30/60/85; verified character favorites thresholds 10000/1000/100 use the same tiers. Existing measured Dec05 Ascent entity scores reused. Rows without a direct metric use marked editorial story/format/series evidence. Descent engine alone flips raw rarity for gameplay.",
+    "private_evidence_audit_committed": false,
+    "per_question": {
+      "timed-v4-descent-16-big-eaters": {
+        "count": 105,
+        "methods": {
+          "tenrai_character_favorites_verified_anime": 90,
+          "tenrai_alternate_name_verified_anime": 5,
+          "preserved_verified_character_rank": 4,
+          "editorial_character_series_proxy": 6
+        },
+        "rarity": {
+          "10": 10,
+          "30": 28,
+          "60": 26,
+          "85": 41
+        }
+      },
+      "timed-v4-descent-16-geniuses": {
+        "count": 49,
+        "methods": {
+          "tenrai_character_favorites_verified_anime": 44,
+          "editorial_character_series_proxy": 3,
+          "preserved_verified_character_rank": 1,
+          "editorial_existing_bank_consistency": 1
+        },
+        "rarity": {
+          "85": 17,
+          "30": 16,
+          "60": 9,
+          "10": 7
+        }
+      },
+      "timed-v4-descent-16-kingdoms": {
+        "count": 72,
+        "methods": {
+          "editorial_country_story_prominence": 72
+        },
+        "rarity": {
+          "30": 12,
+          "60": 27,
+          "85": 33
+        }
+      },
+      "timed-v4-descent-16-magic-schools": {
+        "count": 54,
+        "methods": {
+          "tenrai_mal_members": 46,
+          "preserved_measured_anime_popularity": 8
+        },
+        "rarity": {
+          "10": 9,
+          "60": 6,
+          "30": 38,
+          "85": 1
+        }
+      },
+      "timed-v4-descent-16-merfolk": {
+        "count": 86,
+        "methods": {
+          "editorial_character_series_proxy": 19,
+          "tenrai_character_favorites_verified_anime": 54,
+          "preserved_verified_character_rank": 12,
+          "tenrai_alternate_name_verified_anime": 1
+        },
+        "rarity": {
+          "85": 65,
+          "60": 11,
+          "30": 10
+        }
+      },
+      "timed-v4-descent-16-seinen": {
+        "count": 1068,
+        "methods": {
+          "tenrai_mal_members": 872,
+          "preserved_measured_anime_popularity": 172,
+          "editorial_related_anime_audience": 19,
+          "cached_anilist_popularity": 1,
+          "tenrai_title_search_members": 3,
+          "editorial_source_record_only": 1
+        },
+        "rarity": {
+          "85": 176,
+          "60": 387,
+          "10": 29,
+          "30": 476
+        }
+      },
+      "timed-v4-descent-16-split-personality": {
+        "count": 32,
+        "methods": {
+          "tenrai_character_favorites_verified_anime": 30,
+          "tenrai_alternate_name_verified_anime": 1,
+          "editorial_character_series_proxy": 1
+        },
+        "rarity": {
+          "30": 8,
+          "85": 17,
+          "60": 7
+        }
+      }
+    }
   },
   "validation": {
     "full_suite": "404 passed, 0 failed",

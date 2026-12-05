@@ -56,12 +56,14 @@ test('browser and Node Descent accept new names with the same inverted points',(
  for(const item of report.questions){
   const n=nodePlayable.find(q=>q.id===item.id),b=browserPlayable.find(q=>q.id===item.id);
   assert.equal(n.answers.length,b.answers.length);
-  for(const index of [item.original,Math.floor((item.original+item.final)/2),item.final-1]){
+  for(let index=item.original;index<item.final;index++){
    const answer=n.answers[index];assert.equal(b.answers[index].name,answer.name);
-   for(const [engine,q] of [[core,n],[browser.PowerLevelCore,b]]){
-    const result=engine.validate(q,answer.name).answer;
-    assert.equal(result?.name,answer.name);
-    assert.equal(engine.points(result),core.points(answer));
+   for(const form of [answer.name]){
+    for(const [engine,q] of [[core,n],[browser.PowerLevelCore,b]]){
+     const result=engine.validate(q,form).answer;
+     assert.equal(result?.name,answer.name);
+     assert.equal(engine.points(result),core.points(answer));
+    }
    }
   }
  }
