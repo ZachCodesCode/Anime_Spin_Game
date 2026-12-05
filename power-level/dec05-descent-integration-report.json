@@ -12,7 +12,7 @@
       "existing_matches": 20,
       "added": 105,
       "excluded": 0,
-      "final": 125,
+      "final": 138,
       "top_answer": "Monkey D. Luffy",
       "rarity_distribution_added": {
         "10": 10,
@@ -21,7 +21,11 @@
         "85": 41
       },
       "aliases_added": 54,
-      "aliases_omitted": {}
+      "aliases_omitted": {},
+      "main_answers_after_snorlax_restore": 44,
+      "csv_new_already_on_main": 11,
+      "csv_new_added_by_pr": 94,
+      "additional_main_only_answers": 13
     },
     {
       "id": "timed-v4-descent-16-geniuses",
@@ -31,7 +35,7 @@
       "existing_matches": 32,
       "added": 49,
       "excluded": 0,
-      "final": 81,
+      "final": 121,
       "top_answer": "L",
       "rarity_distribution_added": {
         "85": 17,
@@ -39,8 +43,14 @@
         "60": 9,
         "10": 7
       },
-      "aliases_added": 17,
-      "aliases_omitted": {}
+      "aliases_added": 16,
+      "aliases_omitted": {
+        "conflicts_with_main": 1
+      },
+      "main_answers_after_snorlax_restore": 80,
+      "csv_new_already_on_main": 8,
+      "csv_new_added_by_pr": 41,
+      "additional_main_only_answers": 40
     },
     {
       "id": "timed-v4-descent-16-seinen",
@@ -50,7 +60,7 @@
       "existing_matches": 31,
       "added": 1068,
       "excluded": 0,
-      "final": 1099,
+      "final": 1121,
       "top_answer": "Berserk",
       "rarity_distribution_added": {
         "85": 176,
@@ -58,13 +68,18 @@
         "10": 29,
         "30": 476
       },
-      "aliases_added": 5694,
+      "aliases_added": 5687,
       "aliases_omitted": {
         "not_typeable_or_too_short": 2741,
         "alias_collision": 149,
         "preflagged_conflict": 27,
-        "canonical_collision": 15
-      }
+        "canonical_collision": 15,
+        "conflicts_with_main": 7
+      },
+      "main_answers_after_snorlax_restore": 67,
+      "csv_new_already_on_main": 14,
+      "csv_new_added_by_pr": 1054,
+      "additional_main_only_answers": 22
     },
     {
       "id": "timed-v4-descent-16-merfolk",
@@ -74,7 +89,7 @@
       "existing_matches": 22,
       "added": 86,
       "excluded": 0,
-      "final": 108,
+      "final": 122,
       "top_answer": "Jinbe",
       "rarity_distribution_added": {
         "85": 65,
@@ -82,7 +97,11 @@
         "30": 10
       },
       "aliases_added": 6,
-      "aliases_omitted": {}
+      "aliases_omitted": {},
+      "main_answers_after_snorlax_restore": 52,
+      "csv_new_already_on_main": 16,
+      "csv_new_added_by_pr": 70,
+      "additional_main_only_answers": 14
     },
     {
       "id": "timed-v4-descent-16-kingdoms",
@@ -92,15 +111,21 @@
       "existing_matches": 32,
       "added": 72,
       "excluded": 0,
-      "final": 104,
+      "final": 161,
       "top_answer": "Wano Country",
       "rarity_distribution_added": {
         "30": 12,
         "60": 27,
         "85": 33
       },
-      "aliases_added": 38,
-      "aliases_omitted": {}
+      "aliases_added": 32,
+      "aliases_omitted": {
+        "conflicts_with_main": 6
+      },
+      "main_answers_after_snorlax_restore": 108,
+      "csv_new_already_on_main": 19,
+      "csv_new_added_by_pr": 53,
+      "additional_main_only_answers": 57
     },
     {
       "id": "timed-v4-descent-16-magic-schools",
@@ -110,7 +135,7 @@
       "existing_matches": 15,
       "added": 54,
       "excluded": 0,
-      "final": 69,
+      "final": 81,
       "top_answer": "Little Witch Academia",
       "rarity_distribution_added": {
         "10": 9,
@@ -118,10 +143,15 @@
         "30": 38,
         "85": 1
       },
-      "aliases_added": 360,
+      "aliases_added": 357,
       "aliases_omitted": {
-        "not_typeable_or_too_short": 293
-      }
+        "not_typeable_or_too_short": 293,
+        "conflicts_with_main": 3
+      },
+      "main_answers_after_snorlax_restore": 30,
+      "csv_new_already_on_main": 3,
+      "csv_new_added_by_pr": 51,
+      "additional_main_only_answers": 12
     },
     {
       "id": "timed-v4-descent-16-split-personality",
@@ -131,7 +161,7 @@
       "existing_matches": 10,
       "added": 32,
       "excluded": 0,
-      "final": 42,
+      "final": 66,
       "top_answer": "Yugi Muto",
       "rarity_distribution_added": {
         "30": 8,
@@ -139,7 +169,11 @@
         "60": 7
       },
       "aliases_added": 47,
-      "aliases_omitted": {}
+      "aliases_omitted": {},
+      "main_answers_after_snorlax_restore": 36,
+      "csv_new_already_on_main": 2,
+      "csv_new_added_by_pr": 30,
+      "additional_main_only_answers": 24
     }
   ],
   "source_data_committed": false,
@@ -296,9 +330,64 @@
     "ascent_bank_modified": false
   },
   "alias_omissions_total": {
+    "conflicts_with_main": 17,
     "not_typeable_or_too_short": 3034,
     "alias_collision": 149,
     "preflagged_conflict": 27,
     "canonical_collision": 15
-  }
+  },
+  "main_commit_reconciled": "30eed1a49f1ad78b863689511f4f0a4edfb9fc4b",
+  "main_only_answers_preserved": 182,
+  "csv_rows_retained": 1628,
+  "snorlax_restored_per_owner_direction": true,
+  "main_aliases_reassigned_to_distinct_csv_canonicals": [
+    {
+      "question_id": "timed-v4-descent-16-seinen",
+      "prior_owner": "Erased",
+      "alias": "Boku dake ga Inai Machi",
+      "canonical_owner": "Boku dake ga Inai Machi"
+    },
+    {
+      "question_id": "timed-v4-descent-16-seinen",
+      "prior_owner": "Land of the Lustrous",
+      "alias": "Houseki no Kuni",
+      "canonical_owner": "Houseki no Kuni"
+    },
+    {
+      "question_id": "timed-v4-descent-16-seinen",
+      "prior_owner": "Ya Boy Kongming!",
+      "alias": "Paripi Koumei",
+      "canonical_owner": "Paripi Koumei"
+    },
+    {
+      "question_id": "timed-v4-descent-16-seinen",
+      "prior_owner": "Blade of the Immortal",
+      "alias": "Mugen no Juunin",
+      "canonical_owner": "Mugen no Juunin"
+    },
+    {
+      "question_id": "timed-v4-descent-16-merfolk",
+      "prior_owner": "Mero",
+      "alias": "Meroune Lorelei",
+      "canonical_owner": "Meroune Lorelei"
+    },
+    {
+      "question_id": "timed-v4-descent-16-kingdoms",
+      "prior_owner": "Vollachia Empire",
+      "alias": "Vollachia",
+      "canonical_owner": "Vollachia"
+    },
+    {
+      "question_id": "timed-v4-descent-16-kingdoms",
+      "prior_owner": "NGL",
+      "alias": "Neo-Green Life",
+      "canonical_owner": "Neo-Green Life"
+    },
+    {
+      "question_id": "timed-v4-descent-16-magic-schools",
+      "prior_owner": "The Strongest Sage with the Weakest Crest",
+      "alias": "Shikkakumon no Saikyou Kenja",
+      "canonical_owner": "Shikkakumon no Saikyou Kenja"
+    }
+  ]
 }

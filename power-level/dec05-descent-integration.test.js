@@ -11,26 +11,29 @@ const descent=require('./descent');
 const core=require('./core');
 const report=require('./dec05-descent-integration-report.json');
 const originals={
- 'timed-v4-descent-16-big-eaters':'08138a009b747511695e3780b8eb4eb224a4cc43e5b7c9e1a0dd941ced9cf28b',
- 'timed-v4-descent-16-geniuses':'3f75f92bfccbcab3202c39d7bd2e884825179ef9b5676ba2a78319f14d6ec330',
- 'timed-v4-descent-16-seinen':'418d19fec782f6263bac120d810c69e1a76cf0f81f5b69f23be9df2c8a5dd876',
- 'timed-v4-descent-16-merfolk':'38f73c742423ed19695b87b7f16b3168ea55598f30c8e42cc1fa760eb8930a27',
- 'timed-v4-descent-16-kingdoms':'cb2404f74f5e329bac4d20295d4f906a62e5bc34190c0b50de133c36bf75f04c',
- 'timed-v4-descent-16-magic-schools':'25475a253ffc59f6696aa21ddfb18e6700268e7f3abaf3a74c2528cc0e5cfbf1',
- 'timed-v4-descent-16-split-personality':'b6fb27a29e8066af6907a6e4f46096b87b4a12bb566777a8282b0538357dddee',
+ 'timed-v4-descent-16-big-eaters':'5976ec32063f04bb7262d6f56e1ebd2565d8156bb91c56a8314db83984b6536d',
+ 'timed-v4-descent-16-geniuses':'88cbc79d2ced981b51acdf2d27d75138982863106bdd4ffdc60fdf9a006ba7a4',
+ 'timed-v4-descent-16-seinen':'71926760f582147f4fabae6f4102cc2af521f3a1113e25a1d4993f88d05ac5f1',
+ 'timed-v4-descent-16-merfolk':'34cd260ff1e697e7f9d05f44e2e71266d9d761a70dde6853ad2d11e30e3bcbde',
+ 'timed-v4-descent-16-kingdoms':'2e3d3bdb38e38b54b024e05cee9cfff025987dbc60417c49d684eed803ed426b',
+ 'timed-v4-descent-16-magic-schools':'1794088d36edd1374fcbd609f61c2eb490b2b477bdec30fd70aa6920feb6c89b',
+ 'timed-v4-descent-16-split-personality':'0b85f8b1021754882037db89fa3513ecc35671758e668a01ccbb3a7c79fce0b1',
 };
 const digest=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
 
 test('December 5 Descent preserves schedule, originals and all Top Answers',()=>{
  assert.deepEqual(descent.select([...ascent,...raw],'2026-12-05'),report.questions.map(x=>x.id));
  assert.equal(report.source_approved_rows,1628);
+ assert.equal(report.csv_rows_retained,1628);
+ assert.equal(report.main_only_answers_preserved,182);
  assert.equal(report.questions.reduce((n,x)=>n+x.added,0),1466);
  for(const item of report.questions){
   const q=raw.find(q=>q.id===item.id);
   assert.ok(q,item.id);
   assert.equal(q.answers.length,item.final);
   assert.equal(item.approved_rows,item.existing_matches+item.added+item.excluded);
-  assert.equal(digest(q.answers.slice(0,item.original)),originals[item.id]);
+  assert.equal(item.final,item.original+item.added+item.additional_main_only_answers);
+  assert.equal(digest(q.answers.slice(0,item.original).map(a=>[a.name,a.rarity])),originals[item.id]);
   assert.equal(q.top,item.top_answer);
   const forms=new Map();
   for(const answer of q.answers)for(const form of [answer.name,...answer.aliases||[]]){
