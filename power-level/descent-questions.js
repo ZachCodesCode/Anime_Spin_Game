@@ -47047,5 +47047,64 @@ for(const q of questions)if(DEC04_ALIAS_MERGES[q.id])for(const [name,aliases] of
 // Identity-verified Anime-Planet popularity pilot; see private comparison report.
 const DEC04_POPULARITY_RARITY={"timed-v4-descent-15-immortals":{"Ackman":75,"Adolf K. Weismann":30,"Wolverine":45}};
 for(const q of questions)if(q.since==='2026-12-04'&&DEC04_POPULARITY_RARITY[q.id])for(const [name,rarity] of Object.entries(DEC04_POPULARITY_RARITY[q.id])){const answer=q.answers.find(a=>a.name===name);if(!answer)throw Error('Missing December 4 popularity answer: '+name);answer.rarity=rarity;}
+// Review of Descent #16 (Dec 5 2026), the day before release: the submitted banks were short (10-32 answers each).
+// Adds answers players will reach for and a few short spellings; drops Snorlax (Pokémon creatures are kept out).
+// Source scores (low = common; D.bank flips them). Top Answers are unchanged.
+{
+ const kD=v=>String(v).normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+ const d=(name,rarity,...aliases)=>({name,rarity,aliases});
+ const Q=id=>{const q=questions.find(x=>x.id==='timed-v4-descent-16-'+id);if(!q)throw Error('Unknown Dec 5 Descent question: '+id);return q;};
+ const DROP={'big-eaters':['Snorlax']};
+ for(const [id,names] of Object.entries(DROP)){const q=Q(id);for(const n of names){const i=q.answers.findIndex(a=>a.name===n);if(i<0)throw Error('Missing '+n);q.answers.splice(i,1);}}
+ const ALIAS={'big-eaters':{"Choji Akimichi":["Chouji","Chouji Akimichi"],"Majin Buu":["Kid Buu","Fat Buu"]},'merfolk':{"Camie":["Keimi"],"Hatchan":["Octopus Hatchan"]},
+  'kingdoms':{"Ryugu Kingdom":["Fishman Island","Fish-Man Island"],"Eldia":["Paradis","Paradis Island"]},'split-personality':{"Yuji Itadori":["Itadori"]}};
+ const MORE={
+  'big-eaters':[d("Charlotte Linlin",28,"Big Mom"),d("Jewelry Bonney",28,"Bonney"),d("Kyojuro Rengoku",28,"Rengoku"),d("No-Face",28,"Kaonashi","No Face"),d("Charmy Pappitson",28,"Charmy"),
+   d("Itsuki Nakano",28,"Itsuki"),d("Beerus",48),d("Rimuru Tempest",48,"Rimuru"),d("Kirby",48),d("Fat Gum",48),d("Yui Hirasawa",48,"Yui"),d("Lina Inverse",48,"Lina"),d("Gourry Gabriev",48,"Gourry"),
+   d("Holo",48),d("Goten",48,"Son Goten"),d("Trunks",48),d("Whis",48),d("Wapol",48),d("Kanna Kamui",55,"Kanna"),d("Shinobu Oshino",55),d("Hina",55),d("Killua Zoldyck",55,"Killua"),d("Pan",55),d("Ash Ketchum",55,"Ash")],
+  'geniuses':[d("Kiyotaka Ayanokoji",28,"Ayanokoji","Ayanokouji"),d("Kongming",28,"Zhuge Liang","Shokatsu Ryo"),d("Kaguya Shinomiya",28,"Kaguya"),d("Rintaro Okabe",28,"Okabe","Hououin Kyouma"),
+   d("Child Emperor",28,"Doji Ojo"),d("William James Moriarty",28,"Moriarty","William Moriarty"),d("Osamu Dazai",28,"Dazai"),d("Ranpo Edogawa",28,"Ranpo"),d("Akihiko Kayaba",28,"Kayaba","Heathcliff"),
+   d("Itachi Uchiha",48,"Itachi"),d("Kakashi Hatake",48,"Kakashi"),d("Minato Namikaze",48,"Minato"),d("Kurapika",48),d("Dr. Gero",48,"Gero"),d("Kenzo Tenma",48,"Tenma"),d("Akagi",48,"Shigeru Akagi"),
+   d("Demiurge",48),d("Shiroe",48),d("Yang Wen-li",48,"Yang Wenli"),d("Reinhard von Lohengramm",48,"Reinhard"),d("Dr. Genus",48,"Genus"),d("Metal Knight",48,"Bofoi","Dr. Bofoi"),d("Caesar Clown",48,"Caesar"),
+   d("Kaito Kid",48,"Kaitou Kid"),d("Fyodor Dostoevsky",48,"Fyodor"),d("Byakuya Togami",48,"Togami"),d("Izuru Kamukura",48,"Kamukura"),d("Kyoko Kirigiri",48,"Kirigiri"),d("Karma Akabane",48,"Karma"),
+   d("Isabella",48),d("Echidna",48),d("Chrome",48),d("Xeno Houston Wingfield",48,"Xeno"),d("Shogo Makishima",48,"Makishima"),d("Tatsuya Shiba",48,"Tatsuya"),d("Schneizel el Britannia",48,"Schneizel"),
+   d("Seto Kaiba",48,"Kaiba"),d("Senbei Norimaki",48),d("Zeke Yeager",55,"Zeke"),d("Nami",55),d("Gendo Ikari",55,"Gendo"),d("Itaru Hashida",55,"Daru"),d("Dr. Brief",55),d("Rei Kiriyama",55),
+   d("Aqua Hoshino",55,"Aqua"),d("Ryusui Nanami",55,"Ryusui"),d("Mori Ogai",55,"Ogai Mori"),d("Teru Mikami",55,"Mikami")],
+  'seinen':[d("My Dress-Up Darling",28,"Dress-Up Darling","Dress Up Darling","Sono Bisque Doll"),d("Erased",28,"Boku dake ga Inai Machi"),d("Bungo Stray Dogs",28,"BSD"),d("Initial D",28),d("Elfen Lied",28),d("Prison School",28),
+   d("Land of the Lustrous",28,"Houseki no Kuni"),d("Trigun",28,"Trigun Stampede"),d("Bocchi the Rock!",48,"Bocchi the Rock","Bocchi"),d("K-On!",48,"K-On"),d("Laid-Back Camp",48,"Yuru Camp"),
+   d("Azumanga Daioh",48),d("Battle Angel",48,"Battle Angel Alita","Gunnm"),d("Chobits",48),d("xxxHolic",48),d("Btooom!",48,"Btooom"),d("Inuyashiki",48),d("Terra Formars",48),d("Kengan Ashura",48),
+   d("Ya Boy Kongming!",48,"Paripi Koumei"),d("Blame!",48,"Blame"),d("Knights of Sidonia",48),d("Ah! My Goddess",48,"Oh My Goddess"),d("Blade of the Immortal",48,"Mugen no Juunin"),
+   d("Cells at Work! Code Black",48,"Code Black"),d("Shadows House",48),d("Gleipnir",48),d("Junji Ito Collection",48),d("Lucky Star",55),d("Genshiken",55),d("Wave, Listen to Me!",55),
+   d("Giant Killing",55),d("Rozen Maiden",55),d("Ichi the Killer",55),d("Moyashimon",55),d("Bartender",55)],
+  'merfolk':[d("Kisame Hoshigaki",10,"Kisame"),d("Fisher Tiger",28,"Tiger"),d("Dagon",28),d("Aquarius",28),d("Gang Orca",28),d("Sun Seto",28,"San Seto"),d("Tier Harribel",48,"Harribel","Halibel"),
+   d("Mero",48,"Meroune Lorelei"),d("Laboon",48),d("Charlotte Praline",48,"Praline"),d("Pappug",48),d("Gyokko",48),d("Fujimoto",48),d("Macro",55),d("Ikaros Much",55),d("Zeo",55),d("Daruma",55),
+   d("Dosun",55),d("Hyozo",55),d("Den",55),d("Aladine",55),d("Surume",55),d("Megalo",55),d("Ishilly",55),d("Grand Fisher",55),d("Isobu",55,"Three-Tails"),d("Fuguki Suikazan",55,"Fuguki"),
+   d("Coco",55),d("Noelle",55),d("Karen",55)],
+  'kingdoms':[d("Land of Fire",28,"Fire Country","Hi no Kuni"),d("Lugunica",28,"Kingdom of Lugunica"),d("Laputa",28),d("Principality of Zeon",28,"Zeon"),d("Earth Federation",28),d("Germa Kingdom",28,"Germa","Germa 66"),
+   d("Totto Land",28),d("Skypiea",28),d("Re-Estize Kingdom",28,"Re-Estize"),d("Sorcerous Kingdom",28),d("Asura Kingdom",28,"Asura"),d("Camelot",28),d("Kou Empire",28,"Kou"),d("Sindria",28),
+   d("Kouka Kingdom",28,"Kouka"),d("Moon Kingdom",28,"Silver Millennium"),d("Elkia",28),d("Kakin Empire",28,"Kakin"),d("East Gorteau",28),d("Land of Wind",48,"Wind Country"),d("Land of Water",48,"Water Country"),
+   d("Land of Lightning",48,"Lightning Country"),d("Land of Earth",48,"Earth Country"),d("Hizuru",48),d("Ishval",48,"Ishbal"),d("Cselkcess",48,"Xerxes"),d("Area 11",48),d("Chinese Federation",48),
+   d("Danafor",48),d("Tudor Empire",48,"Tudor"),d("Falconia",48),d("Kararagi",48),d("Vollachia Empire",48,"Vollachia"),d("Dwargon",48),d("Falmuth Kingdom",48,"Falmuth"),d("Siltvelt",48),
+   d("Baharuth Empire",48,"Baharuth"),d("Slane Theocracy",48,"Slane"),d("Milis",48,"Holy Country of Milis"),d("Shirone Kingdom",48,"Shirone"),d("Belzerg Kingdom",48,"Belzerg"),d("Edolas",48),
+   d("Balbadd",48),d("Reim Empire",48,"Reim"),d("Parthevia",48),d("Kai Empire",48),d("Clarines",48),d("Dark Kingdom",48),d("Tolmekia",48),d("Valley of the Wind",48),d("Ingary",48),
+   d("Fanelia",48),d("Zaibach Empire",48,"Zaibach"),d("Orb Union",48,"Orb"),d("Galactic Empire",48),d("Free Planets Alliance",48),d("NGL",48,"Neo-Green Life"),d("Lulusia Kingdom",48,"Lulusia"),
+   d("Kamabakka Kingdom",48,"Kamabakka"),d("Mokomo Dukedom",48,"Zou"),d("E.U.",55,"Euro Universe"),d("Hino Country",55),d("Gusteko",55),d("Blumund",55),d("Eurazania",55),d("Faubrey",55),
+   d("Q'ten Lo",55),d("Bosco",55),d("Heliohapt",55),d("Tanbarun",55),d("Pejite",55),d("Sanc Kingdom",55),d("Prodence",55),d("Sorbet Kingdom",55),d("Ilusia Kingdom",55),d("Elegia",55)],
+  'magic-schools':[d("Jujutsu Kaisen",10,"JJK","Tokyo Jujutsu High"),d("My Hero Academia",28,"Boku no Hero Academia","MHA","U.A. High School"),d("Soul Eater",28,"DWMA"),
+   d("A Certain Scientific Railgun",28,"Railgun","Toaru Kagaku no Railgun"),d("Tokyo Ravens",48),d("Rosario + Vampire",48,"Rosario Vampire"),d("A Certain Magical Index",48,"Index","Toaru Majutsu no Index"),
+   d("Magi: The Kingdom of Magic",48,"Magi"),d("Mushoku Tensei: Jobless Reincarnation",48,"Mushoku Tensei"),d("The Strongest Sage with the Weakest Crest",48,"Shikkakumon no Saikyou Kenja"),
+   d("The Eminence in Shadow",55,"Eminence in Shadow"),d("Seirei Gensouki: Spirit Chronicles",55,"Seirei Gensouki"),d("Undefeated Bahamut Chronicle",55),d("The Demon Sword Master of Excalibur Academy",55),
+   d("The Iceblade Sorcerer Shall Rule the World",55)],
+  'split-personality':[d("Twice",28,"Jin Bubaigawara"),d("Tsubasa Hanekawa",28,"Black Hanekawa","Hanekawa"),d("Asta",28),d("Alluka Zoldyck",28,"Alluka","Nanika"),d("Naruto Uzumaki",28,"Naruto"),
+   d("Suguru Geto",28,"Geto"),d("Gyutaro",28),d("Kaguya Shinomiya",48,"Kaguya","Ice Kaguya"),d("Killer Bee",48,"Bee"),d("Gaara",48),d("Rimuru Tempest",48,"Rimuru"),d("Ryomen Sukuna",48,"Sukuna"),
+   d("Kenjaku",48),d("Daki",48),d("Hantengu",48),d("Tomura Shigaraki",48,"Shigaraki"),d("Akira Fudo",48,"Akira"),d("Seras Victoria",48,"Seras"),d("Allen Walker",48,"Allen"),d("Yuya Sakaki",48,"Yuya"),
+   d("Jaden Yuki",48,"Judai Yuki","Jaden"),d("Izuku Midoriya",55,"Deku"),d("Megumi Fushiguro",55,"Megumi"),d("Tohka Yatogami",55,"Tohka"),d("Sakura Matou",55),d("Shiro",55)],
+ };
+ for(const [id,map] of Object.entries(ALIAS)){const q=Q(id);const seen=new Set(q.answers.flatMap(y=>[y.name,...(y.aliases||[])]).map(kD));
+  for(const [n,als] of Object.entries(map)){const x=q.answers.find(y=>y.name===n);if(!x)throw Error('Missing '+n+' in '+id);for(const al of als){if(seen.has(kD(al)))continue;seen.add(kD(al));x.aliases=[...(x.aliases||[]),al];}}}
+ for(const [id,extra] of Object.entries(MORE)){const q=Q(id);const seen=new Set(q.answers.flatMap(y=>[y.name,...(y.aliases||[])]).map(kD));
+  for(const e of extra){const same=q.answers.find(y=>kD(y.name)===kD(e.name));if(same){for(const al of e.aliases)if(!seen.has(kD(al))){seen.add(kD(al));same.aliases=[...(same.aliases||[]),al];}continue;}
+   const keep=[];for(const f of [e.name,...e.aliases])if(!seen.has(kD(f))){seen.add(kD(f));keep.push(f);}if(!keep.length||keep[0]!==e.name)continue;q.answers.push({name:e.name,rarity:e.rarity,aliases:keep.slice(1)});}}
+}
 if(typeof module!=='undefined')module.exports=questions;else root.PowerLevelDescentQuestions=questions;
 })(globalThis);
