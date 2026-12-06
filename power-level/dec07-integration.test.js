@@ -27,6 +27,15 @@ test('December 7 schedule, approved counts and Descent Top Answers',()=>{
   assert.equal(q.answers.length-originalDescentCounts[index],[66,87,7,42,0,2,0][index],id);
   assert.deepEqual(D.bank([q])[0].answers.filter(a=>a.rarity===100).map(a=>a.name),[q.top],id);
  }
+ const newScores=descentIds.flatMap((id,index)=>descent.find(q=>q.id===id).answers.slice(originalDescentCounts[index]).map(a=>a.rarity));
+ assert.deepEqual(Object.fromEntries([10,30,60,85].map(score=>[score,newScores.filter(value=>value===score).length])),{10:3,30:35,60:88,85:78});
+ for(const [id,name,rarity] of [
+  [descentIds[0],'Mikasa Ackerman',30],
+  [descentIds[1],'Chelsea',10],
+  [descentIds[1],'Mephisto Pheles',10],
+  [descentIds[3],'Little Witch Academia (TV)',10],
+  [descentIds[3],'Bureau of Proto Society',60],
+ ])assert.equal(descent.find(q=>q.id===id).answers.find(a=>a.name===name)?.rarity,rarity,id+': '+name);
 });
 
 test('December 7 Descent forms resolve uniquely with matching browser and server scores',()=>{
