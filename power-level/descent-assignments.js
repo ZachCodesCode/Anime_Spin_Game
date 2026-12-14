@@ -27,7 +27,8 @@ const assignments={
  "2026-12-10":["timed-v4-descent-21-freckles","timed-v4-descent-21-university","timed-v4-descent-21-flower-names","timed-v4-descent-21-fighting","timed-v4-descent-21-production-ig","timed-v4-descent-21-shaft","timed-v4-descent-21-pokemon-trainers"],
  "2026-12-11":["timed-v4-descent-22-cloverworks","timed-v4-descent-22-raised-by-animals","timed-v4-descent-22-martial-arts","timed-v4-descent-22-baseball","timed-v4-descent-22-lazy","timed-v4-descent-22-bandages","timed-v4-descent-22-non-japanese"],
  "2026-12-12":["timed-v4-descent-23-tokyo","timed-v4-descent-23-money","timed-v4-descent-23-talking-animals","timed-v4-descent-23-teachers","timed-v4-descent-23-delinquents","timed-v4-descent-23-remakes","timed-v4-descent-23-villain-lead"],
- "2026-12-13":["timed-v4-descent-24-basketball","timed-v4-descent-24-samurai","timed-v4-descent-24-demons","timed-v4-descent-24-dragons","timed-v4-descent-24-crushes","timed-v4-descent-24-cowards","timed-v4-descent-24-reincarnated"]
+ "2026-12-13":["timed-v4-descent-24-basketball","timed-v4-descent-24-samurai","timed-v4-descent-24-demons","timed-v4-descent-24-dragons","timed-v4-descent-24-crushes","timed-v4-descent-24-cowards","timed-v4-descent-24-reincarnated"],
+ "2026-12-14":["timed-v4-descent-25-rezero-characters","timed-v4-descent-25-sao-characters","timed-v4-descent-25-jojo-characters","timed-v4-descent-25-earrings","timed-v4-descent-25-kuudere","timed-v4-descent-25-death-dead-title","timed-v4-descent-25-clamp"]
 };
 const reuse={}; // Future date -> question ID -> {approvedBy, reviewedAt, runs, acceptedRate, topRate, evidence}
 const policy={minRuns:30,maxAcceptedRate:0.60,maxTopRate:0.30};
