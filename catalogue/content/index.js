@@ -26,7 +26,7 @@ function trustedBank(ref='HEAD'){
  // Only an explicitly selected tracked repository bank is executable, never a submitted JS file.
  const commit=cp.execFileSync('git',['rev-parse','--verify',ref+'^{commit}'],{cwd:repo,encoding:'utf8'}).trim();
  const text=cp.execFileSync('git',['show',commit+':power-level/questions.js'],{cwd:repo,encoding:'utf8',maxBuffer:32*1024*1024});
- const sandbox=Object.create(null);sandbox.module={exports:null};vm.runInNewContext(text,sandbox,{timeout:5000,contextCodeGeneration:{strings:false,wasm:false}});
+ const sandbox=Object.create(null);sandbox.module={exports:null};vm.runInNewContext(text,sandbox,{timeout:20000,contextCodeGeneration:{strings:false,wasm:false}});
  return {bank:JSON.parse(JSON.stringify(sandbox.module.exports)),revision:commit,sourceHash:hash(text)};
 }
 function release(directory){
